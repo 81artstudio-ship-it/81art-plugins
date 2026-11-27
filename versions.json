@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.2",
+      "version": "1.8.3",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.2.rbz",
-      "sha256": "c0ef01ef67c37a7f6da166981a61e53ab82f00efcc1bae3fa88f07a6eaa6819b",
-      "size": 105947,
-      "notes": "Bảng tài khoản chỉ có Đăng nhập/Đăng xuất cho người dùng thường. Nút quản lý chỉ hiện với tài khoản chủ sở hữu; máy chủ kiểm tra quyền quản trị. Khởi động lại SketchUp sau cài. Chưa thử trực tiếp trên Windows."
+      "filename": "81ART_Tools_v1.8.3_DarkMode_Preview.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.3_DarkMode_Preview.rbz",
+      "sha256": "c79d126e9a98e7ca6500a086f74092c8c2125b344cb8fd271ff75350273be542",
+      "size": 106132,
+      "notes": "Preview từ Tools 1.8.2: ngoại lệ offline theo ID Dark Mode; các công cụ khác và dịch vụ chung vẫn xác thực. Chưa thử SketchUp Windows; cần mở lại sau cài."
     },
     {
       "id": "styles",
@@ -209,14 +209,26 @@
     {
       "id": "render_sync",
       "name": "81ART Render Sync",
-      "version": "1.2.1",
+      "version": "1.2.0",
       "loader": "art81_render_sync.rb",
-      "filename": "81ART_Render_Sync_Integrated_v1.2.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Render_Sync_Integrated_v1.2.1.rbz",
-      "sha256": "85f0e6079d7991994ac779267087cffbab44f3c3369f9feccf3c3d852a39fd08",
-      "size": 11084,
+      "filename": "81ART_Render_Sync_Integrated_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Render_Sync_Integrated_v1.2.0.rbz",
+      "sha256": "40a23d941b467b4919dabe2184ed9b4dbb88a72c69952037fff9e89e82cd4f67",
+      "size": 11049,
       "min_core": "1.8.2",
-      "notes": "Sửa cấu trúc RBZ để tương thích cập nhật theo plugin: đưa hướng dẫn vào thư mục art81_render_sync. Nút mở web có kiểm tra tài khoản. Cần Tools 1.8.2+ và khởi động lại. Chưa thử trực tiếp trên SketchUp Windows."
+      "notes": "Nút Render Sync kiểm tra tài khoản và mở website 81ART Render Sync. Yêu cầu Tools 1.8.2+; cài lõi trước rồi khởi động lại. Giữ công cụ chuẩn bị/xuất ảnh trong menu Extensions. Chưa thử trực tiếp trên SketchUp Windows."
+    },
+    {
+      "id": "dark_mode",
+      "name": "81ART Dark Mode (Preview)",
+      "version": "1.0.1",
+      "loader": "art81_dark_mode.rb",
+      "filename": "81ART_Dark_Mode_v1.0.1_Preview.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v1.0.1_Preview.rbz",
+      "sha256": "487e9a8742c8ffe5d95e6c5edd1fea139ea486e961fa9c70f08ae7befcacadca",
+      "size": 8229,
+      "min_core": "1.8.3",
+      "notes": "Sửa chặn xác thực với lõi 1.8.3. Thanh tiêu đề DWM và nền model; chưa hỗ trợ menu/toolbar/tray Qt."
     }
   ]
 }
