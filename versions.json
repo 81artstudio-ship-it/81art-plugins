@@ -245,14 +245,14 @@
     {
       "id": "planter_layout",
       "name": "81ART Bố trí & Thống kê chậu hoa",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "loader": "art81_planter_layout.rb",
-      "filename": "81ART_Planter_Layout_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Planter_Layout_v1.1.0.rbz",
-      "sha256": "dbb63750f501319d2d7b39745ef3e324b7fcb218c22b0898ced4b2aab41baf61",
-      "size": 30484,
+      "filename": "81ART_Planter_Layout_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Planter_Layout_v1.2.0.rbz",
+      "sha256": "bf7fa8f7cb4e3cdc91710de31993ca139e1a3c3e8cbf0c9b98a7f88f4de23909",
+      "size": 38316,
       "min_core": "1.8.2",
-      "notes": "PREVIEW: đọc nhiều Face tô màu trong một lần, mỗi RGB gán một loại chậu/Ø/khoảng hở/Component riêng. Xếp đúng từng vùng, giữ mặt gốc, kiểm tra khoảng cách giữa loại khác Ø. Xem trước theo màu và đếm riêng từng loại; lưu khai báo màu trong model sau Tạo. Tối đa 16 màu/128 mặt/4.000 đỉnh; tổng 5.000 ký hiệu hoặc 1.000 mẫu. Một Undo cả đợt, CSV thực tế và tính năng cũ giữ lại. Cần Tools 1.8.2+ / SU2022+. Đã thử thuật toán, mock SDK, UI và gói; chưa thử native Windows. Mở lại SketchUp sau cài."
+      "notes": "PREVIEW: sửa dải hở đường chia bằng biên ngoài chung, cùng cỡ/khoảng cách dùng chung lưới, gán loại theo tâm chậu; giữ lỗ thật/khoảng trống. Có lựa chọn giữ trọn chậu trong từng màu. Thêm xếp chéo, đồng tâm, bám viền nhiều lớp, ngẫu nhiên có mã lặp lại; tổng 7 kiểu cùng đường dẫn cũ, dịch mốc X/Y. Giữ gán Component từng màu, một Undo và thống kê/CSV thực tế. Đã thử chia xiên/nút T/lỗ, bồn cong mặt bằng, nhiều Ø, mô phỏng SDK, UI và gói. Chưa kiểm thử trực tiếp SketchUp Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "finish_panels",
