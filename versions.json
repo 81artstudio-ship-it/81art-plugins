@@ -245,14 +245,14 @@
     {
       "id": "planter_layout",
       "name": "81ART Bố trí & Thống kê chậu hoa",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "loader": "art81_planter_layout.rb",
-      "filename": "81ART_Planter_Layout_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Planter_Layout_v1.2.0.rbz",
-      "sha256": "bf7fa8f7cb4e3cdc91710de31993ca139e1a3c3e8cbf0c9b98a7f88f4de23909",
-      "size": 38316,
+      "filename": "81ART_Planter_Layout_v1.3.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Planter_Layout_v1.3.0.rbz",
+      "sha256": "882a5e9f884616036e82337e8b52ed7c26069c958b2f1a04a5dfc0cca1ea3570",
+      "size": 46982,
       "min_core": "1.8.2",
-      "notes": "PREVIEW: sửa dải hở đường chia bằng biên ngoài chung, cùng cỡ/khoảng cách dùng chung lưới, gán loại theo tâm chậu; giữ lỗ thật/khoảng trống. Có lựa chọn giữ trọn chậu trong từng màu. Thêm xếp chéo, đồng tâm, bám viền nhiều lớp, ngẫu nhiên có mã lặp lại; tổng 7 kiểu cùng đường dẫn cũ, dịch mốc X/Y. Giữ gán Component từng màu, một Undo và thống kê/CSV thực tế. Đã thử chia xiên/nút T/lỗ, bồn cong mặt bằng, nhiều Ø, mô phỏng SDK, UI và gói. Chưa kiểm thử trực tiếp SketchUp Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+      "notes": "PREVIEW: thêm Bậc theo bản đồ màu: đọc bản đồ XY, chọn cả cụm bậc, gán màu theo tâm để tạo dải chéo qua nhiều cao độ. Canh hàng theo chiều dài bậc hoặc lưới chung, giữ cả chậu trong mặt bậc, bỏ phần bị bậc cao che. Hai góc xem, số lượng từng bậc/loại và CSV thực tế; giữ 7 kiểu xếp, nguồn và Component mẫu. Tối đa 128 mặt bậc/64 cao độ, tổng 5.000 ký hiệu hoặc 1.000 mẫu. Đã thử mô phỏng 20 bậc, hình học, UI và bộ kiểm tra gói; chưa kiểm thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "finish_panels",
