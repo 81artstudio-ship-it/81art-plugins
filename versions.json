@@ -221,26 +221,26 @@
     {
       "id": "dark_mode",
       "name": "81ART Dark Mode",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "loader": "art81_dark_mode.rb",
-      "filename": "81ART_Dark_Mode_v2.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v2.0.1.rbz",
-      "sha256": "d3c047a87b87b2e055c26b805a63c04c053f1673b6c0ae55396998273304b318",
-      "size": 30005,
+      "filename": "81ART_Dark_Mode_v2.0.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v2.0.2.rbz",
+      "sha256": "1681fe2ec13b83e6d3d29d28beb4b8e416106f67197333f0f3c4a3ab3286ac97",
+      "size": 15787,
       "min_core": "1.8.2",
-      "notes": "Preview Windows 64-bit / SketchUp 2024–2026 Qt 6; yêu cầu Tools 1.8.2+. Sửa kiểm tra tương thích trước Qt, trạng thái khi bật lỗi, observer trùng và cấu trúc gói cập nhật. Có menu khôi phục sáng, toolbar chung và nền vùng vẽ tùy chọn mặc định tắt. Dùng API Qt nội bộ; chưa thử trực tiếp trên Windows; không đảm bảo đổi tối bảng bên thứ ba. Giữ giấy phép MIT upstream."
+      "notes": "RECOVERY sau báo cáo BugSplat 2.0.1: tạm ngừng đổi tối menu/toolbar/tray/thanh tiêu đề. Loại bộ gọi Qt/DWM/Fiddle, không tự áp giao diện hay sửa model lúc khởi động. Sao lưu và tắt cấu hình bật tối cũ. Có menu khôi phục nền nếu model có bản lưu, một Undo. Cần Tools 1.8.2+. Lưu model và mở lại SketchUp sau cài để bỏ mã native cũ. Đã thử bằng mô phỏng/kiểm tra gói; chưa thử native Windows, chưa xác nhận nguyên nhân qua crash dump."
     },
     {
       "id": "image_cut",
       "name": "81ART Image Cut — Cắt viền ảnh",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "loader": "art81_image_cut.rb",
-      "filename": "81ART_Image_Cut_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.0.0.rbz",
-      "sha256": "53dbd814f90fd4d28124e43797224ae99145bfdf44c0e380ff9c8c492c921ac9",
-      "size": 15347,
+      "filename": "81ART_Image_Cut_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.0.1.rbz",
+      "sha256": "814855a1351991941d6d690de8169c1c5c5558aebebf8f53aacffd46874e17ee",
+      "size": 17110,
       "min_core": "1.8.2",
-      "notes": "Bản thử nghiệm: chọn PNG/WebP có alpha, xem trước viền, giữ lỗ trong suốt, tạo mặt có vật liệu và độ dày nhập mm. Độ dày 0 để tự Push/Pull. Tạo Group mới, một Undo, từ chối tạo khi đang sửa Component. Dùng toolbar chung/Runtime 81ART, xử lý tại máy, không API. Cần SketchUp 2022+ và Tools 1.8.2+. Giới hạn số vùng/điểm để giảm tải. Đã kiểm tra thuật toán, giao diện, hợp đồng gói; chưa thử tạo hình native Windows. Lưu model và mở lại SketchUp sau cài."
+      "notes": "Sửa tạo xong không thấy hình: bấm Tạo rồi click chọn góc dưới bên trái; mặc định dựng đứng, Esc hủy không tạo hình. Đặt xong tự chọn, đổi góc nhìn và zoom tới tấm. Thêm Extensions > 81ART Image Cut — Tìm hình vừa tạo, tìm được cả tấm v1.0.0. Giữ cắt alpha/khoét lỗ/tạo độ dày/một Undo và Runtime chung. Cần Tools 1.8.2+ / SU 2022+. Đã kiểm tra thuật toán, giao diện, điều khiển bằng mô phỏng và gói cập nhật; chưa thử tương tác native Windows. Lưu model và mở lại SketchUp sau cài."
     }
   ]
 }
