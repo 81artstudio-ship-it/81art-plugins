@@ -253,6 +253,18 @@
       "size": 30484,
       "min_core": "1.8.2",
       "notes": "PREVIEW: đọc nhiều Face tô màu trong một lần, mỗi RGB gán một loại chậu/Ø/khoảng hở/Component riêng. Xếp đúng từng vùng, giữ mặt gốc, kiểm tra khoảng cách giữa loại khác Ø. Xem trước theo màu và đếm riêng từng loại; lưu khai báo màu trong model sau Tạo. Tối đa 16 màu/128 mặt/4.000 đỉnh; tổng 5.000 ký hiệu hoặc 1.000 mẫu. Một Undo cả đợt, CSV thực tế và tính năng cũ giữ lại. Cần Tools 1.8.2+ / SU2022+. Đã thử thuật toán, mock SDK, UI và gói; chưa thử native Windows. Mở lại SketchUp sau cài."
+    },
+    {
+      "id": "finish_panels",
+      "name": "81ART Tạo lớp áo",
+      "version": "1.0.0",
+      "loader": "art81_finish_panels.rb",
+      "filename": "81ART_Finish_Panels_v1.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Finish_Panels_v1.0.0.rbz",
+      "sha256": "248264fa180d443370e011f621c76d870d47c447dad239114e4ebcde9d19a181",
+      "size": 26281,
+      "min_core": "1.8.2",
+      "notes": "PREVIEW: chọn khối/mặt phẳng, chọn nhanh mặt cần bọc hoặc click trực tiếp, dày chung/riêng 0,5–200 mm. Áo ngoài/trong, ghép chồng/lọt/vát theo góc, xem trước và tạo từng Group/Component riêng; giữ lõi gốc, một Undo, CSV danh sách dự kiến. Mặt xiên/lỗ; giới hạn 128 mặt/3.000 đỉnh. Áo trong chưa tự cắt lõi; chưa hỗ trợ mặt cong/CNC. Đã thử thuật toán, SDK mô phỏng, UI và bộ kiểm tra gói; chưa thử SketchUp Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     }
   ]
 }
