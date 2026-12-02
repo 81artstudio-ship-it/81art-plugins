@@ -223,12 +223,24 @@
       "name": "81ART Dark Mode",
       "version": "2.0.1",
       "loader": "art81_dark_mode.rb",
-      "filename": "81ART_Dark_Mode_v2.0.1_Preview.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v2.0.1_Preview.rbz",
+      "filename": "81ART_Dark_Mode_v2.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v2.0.1.rbz",
       "sha256": "d3c047a87b87b2e055c26b805a63c04c053f1673b6c0ae55396998273304b318",
       "size": 30005,
       "min_core": "1.8.2",
       "notes": "Preview Windows 64-bit / SketchUp 2024–2026 Qt 6; yêu cầu Tools 1.8.2+. Sửa kiểm tra tương thích trước Qt, trạng thái khi bật lỗi, observer trùng và cấu trúc gói cập nhật. Có menu khôi phục sáng, toolbar chung và nền vùng vẽ tùy chọn mặc định tắt. Dùng API Qt nội bộ; chưa thử trực tiếp trên Windows; không đảm bảo đổi tối bảng bên thứ ba. Giữ giấy phép MIT upstream."
+    },
+    {
+      "id": "image_cut",
+      "name": "81ART Image Cut — Cắt viền ảnh",
+      "version": "1.0.0",
+      "loader": "art81_image_cut.rb",
+      "filename": "81ART_Image_Cut_v1.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.0.0.rbz",
+      "sha256": "53dbd814f90fd4d28124e43797224ae99145bfdf44c0e380ff9c8c492c921ac9",
+      "size": 15347,
+      "min_core": "1.8.2",
+      "notes": "Bản thử nghiệm: chọn PNG/WebP có alpha, xem trước viền, giữ lỗ trong suốt, tạo mặt có vật liệu và độ dày nhập mm. Độ dày 0 để tự Push/Pull. Tạo Group mới, một Undo, từ chối tạo khi đang sửa Component. Dùng toolbar chung/Runtime 81ART, xử lý tại máy, không API. Cần SketchUp 2022+ và Tools 1.8.2+. Giới hạn số vùng/điểm để giảm tải. Đã kiểm tra thuật toán, giao diện, hợp đồng gói; chưa thử tạo hình native Windows. Lưu model và mở lại SketchUp sau cài."
     }
   ]
 }
