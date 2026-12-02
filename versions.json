@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.3",
+      "version": "1.8.2",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.3_DarkMode_Preview.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.3_DarkMode_Preview.rbz",
-      "sha256": "c79d126e9a98e7ca6500a086f74092c8c2125b344cb8fd271ff75350273be542",
-      "size": 106132,
-      "notes": "Preview từ Tools 1.8.2: ngoại lệ offline theo ID Dark Mode; các công cụ khác và dịch vụ chung vẫn xác thực. Chưa thử SketchUp Windows; cần mở lại sau cài."
+      "filename": "81ART_Tools_v1.8.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.2.rbz",
+      "sha256": "c0ef01ef67c37a7f6da166981a61e53ab82f00efcc1bae3fa88f07a6eaa6819b",
+      "size": 105947,
+      "notes": "Bảng tài khoản chỉ có Đăng nhập/Đăng xuất cho người dùng thường. Nút quản lý chỉ hiện với tài khoản chủ sở hữu; máy chủ kiểm tra quyền quản trị. Khởi động lại SketchUp sau cài. Chưa thử trực tiếp trên Windows."
     },
     {
       "id": "styles",
@@ -220,15 +220,15 @@
     },
     {
       "id": "dark_mode",
-      "name": "81ART Dark Mode (Preview)",
-      "version": "1.0.1",
+      "name": "81ART Dark Mode",
+      "version": "2.0.1",
       "loader": "art81_dark_mode.rb",
-      "filename": "81ART_Dark_Mode_v1.0.1_Preview.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v1.0.1_Preview.rbz",
-      "sha256": "487e9a8742c8ffe5d95e6c5edd1fea139ea486e961fa9c70f08ae7befcacadca",
-      "size": 8229,
-      "min_core": "1.8.3",
-      "notes": "Sửa chặn xác thực với lõi 1.8.3. Thanh tiêu đề DWM và nền model; chưa hỗ trợ menu/toolbar/tray Qt."
+      "filename": "81ART_Dark_Mode_v2.0.1_Preview.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Dark_Mode_v2.0.1_Preview.rbz",
+      "sha256": "d3c047a87b87b2e055c26b805a63c04c053f1673b6c0ae55396998273304b318",
+      "size": 30005,
+      "min_core": "1.8.2",
+      "notes": "Preview Windows 64-bit / SketchUp 2024–2026 Qt 6; yêu cầu Tools 1.8.2+. Sửa kiểm tra tương thích trước Qt, trạng thái khi bật lỗi, observer trùng và cấu trúc gói cập nhật. Có menu khôi phục sáng, toolbar chung và nền vùng vẽ tùy chọn mặc định tắt. Dùng API Qt nội bộ; chưa thử trực tiếp trên Windows; không đảm bảo đổi tối bảng bên thứ ba. Giữ giấy phép MIT upstream."
     }
   ]
 }
