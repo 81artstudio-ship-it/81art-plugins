@@ -233,14 +233,14 @@
     {
       "id": "image_cut",
       "name": "81ART Image Cut — Cắt viền ảnh",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "loader": "art81_image_cut.rb",
-      "filename": "81ART_Image_Cut_v1.0.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.0.2.rbz",
-      "sha256": "db7e24f73e17c304d412b107ab816e5e7b307315ca63f02907655fad8983eaa4",
-      "size": 19321,
+      "filename": "81ART_Image_Cut_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.1.0.rbz",
+      "sha256": "a98afed3c2cde8a992febb985de13d90741dd4ab9e8d8ae9c20accf42a6da48a",
+      "size": 25536,
       "min_core": "1.8.2",
-      "notes": "Sửa lỗi Quá 128 vùng/khoảng rỗng cho ảnh lưới: cho 1.024 đường biên, 128 mảnh rời, 12.000 điểm. Kiểm tra giao cắt bằng chỉ mục không gian ở JS/Ruby; giữ lỗ. Nhận viền bằng Worker cục bộ, có Hủy/giới hạn thời gian; lỗi/hủy xóa số liệu cũ và khóa Tạo. Giữ click điểm đặt/zoom/tìm lại từ 1.0.1. Đã thử lưới mô phỏng 256/961 lỗ, Worker, hủy/thử lại, bộ kiểm tra gói; chưa thử PNG lưới gốc hoặc dựng khối nhiều lỗ native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+      "notes": "Thêm làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "planter_layout",
