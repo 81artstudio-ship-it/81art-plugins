@@ -245,14 +245,14 @@
     {
       "id": "planter_layout",
       "name": "81ART Bố trí & Thống kê chậu hoa",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "loader": "art81_planter_layout.rb",
-      "filename": "81ART_Planter_Layout_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Planter_Layout_v1.0.0.rbz",
-      "sha256": "fbec3f2207f32889bc6cce0a27d3423c35c3b1132801ced9f15cf5aebab826dc",
-      "size": 23843,
+      "filename": "81ART_Planter_Layout_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Planter_Layout_v1.1.0.rbz",
+      "sha256": "dbb63750f501319d2d7b39745ef3e324b7fcb218c22b0898ced4b2aab41baf61",
+      "size": 30484,
       "min_core": "1.8.2",
-      "notes": "PREVIEW: chọn mặt vùng ngang hoặc chuỗi cạnh, xếp hàng/so le/theo đường, xem trước số chậu. Ký hiệu 2D, khối nhẹ hoặc Component mẫu giữ liên kết. Có mã vùng/loại, Ø/khoảng hở/chừa mép/góc xoay. Đếm instance thực tế, cập nhật sau sao chép/xóa, chọn phạm vi/ẩn/dự phòng, CSV Excel. Một Undo/lần tạo hoặc đánh dấu. Tối đa 5.000 ký hiệu/1.000 mẫu/lần; giới hạn quét/tính. Theo chuẩn Runtime/toolbar chung; không Qt/Fiddle. Cần Tools 1.8.2+ / SU 2022+. Đã kiểm tra thuật toán, mock SDK, UI, gói; chưa thử native Windows. Mở lại SketchUp sau cài."
+      "notes": "PREVIEW: đọc nhiều Face tô màu trong một lần, mỗi RGB gán một loại chậu/Ø/khoảng hở/Component riêng. Xếp đúng từng vùng, giữ mặt gốc, kiểm tra khoảng cách giữa loại khác Ø. Xem trước theo màu và đếm riêng từng loại; lưu khai báo màu trong model sau Tạo. Tối đa 16 màu/128 mặt/4.000 đỉnh; tổng 5.000 ký hiệu hoặc 1.000 mẫu. Một Undo cả đợt, CSV thực tế và tính năng cũ giữ lại. Cần Tools 1.8.2+ / SU2022+. Đã thử thuật toán, mock SDK, UI và gói; chưa thử native Windows. Mở lại SketchUp sau cài."
     }
   ]
 }
