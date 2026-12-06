@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.2",
+      "version": "1.8.4",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.2.rbz",
-      "sha256": "c0ef01ef67c37a7f6da166981a61e53ab82f00efcc1bae3fa88f07a6eaa6819b",
-      "size": 105947,
-      "notes": "Bảng tài khoản chỉ có Đăng nhập/Đăng xuất cho người dùng thường. Nút quản lý chỉ hiện với tài khoản chủ sở hữu; máy chủ kiểm tra quyền quản trị. Khởi động lại SketchUp sau cài. Chưa thử trực tiếp trên Windows."
+      "filename": "81ART_Tools_v1.8.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.4.rbz",
+      "sha256": "04386841bdb5a2cb8bf2e00554bdf8cbb592b9d7e573d019fa445569f457bcfc",
+      "size": 109336,
+      "notes": "Tích hợp nút Đánh số view KT vào toolbar/menu 81ART Tools. Tất cả Scene theo thứ tự tab: KT-01, KT-02…; giữ tên riêng, bỏ Scene/Canh/Cảnh mặc định và tiền tố cũ 2–3 chữ hoa. Bấm lại không chồng tiền tố; đổi tên tạm tránh trùng khi đảo thứ tự, một Undo, lỗi hoàn tác; khóa khi xuất Scene. Không đổi camera. Chưa thử native Windows. Lưu model, mở lại SketchUp sau cài."
     },
     {
       "id": "styles",
