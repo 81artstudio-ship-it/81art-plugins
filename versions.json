@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.4",
+      "version": "1.8.5",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.4.rbz",
-      "sha256": "04386841bdb5a2cb8bf2e00554bdf8cbb592b9d7e573d019fa445569f457bcfc",
-      "size": 109336,
-      "notes": "Tích hợp nút Đánh số view KT vào toolbar/menu 81ART Tools. Tất cả Scene theo thứ tự tab: KT-01, KT-02…; giữ tên riêng, bỏ Scene/Canh/Cảnh mặc định và tiền tố cũ 2–3 chữ hoa. Bấm lại không chồng tiền tố; đổi tên tạm tránh trùng khi đảo thứ tự, một Undo, lỗi hoàn tác; khóa khi xuất Scene. Không đổi camera. Chưa thử native Windows. Lưu model, mở lại SketchUp sau cài."
+      "filename": "81ART_Tools_v1.8.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.5.rbz",
+      "sha256": "1355ff0e4331820a6d8622cbbbbb0f1272a66a09c91647cf98cbedd7f96d4b11",
+      "size": 116443,
+      "notes": "Tích hợp bảng Đặt tên view/Scene: sửa tiền tố, số bắt đầu/số chữ số và tên riêng từng Scene, xem trước; hoặc tên tự do không đánh số. Giữ nút/ID chung và lệnh đánh nhanhKT. Chặn tên rỗng/trùng, nguồn thay đổi/đang xuất; giao dịch Undo và rollback. Không cập nhật camera/nội dung Scene. Đã thử SDK mô phỏng/Chromium/gói; chưa thử trực tiếp Windows. Lưu model và mở lại SketchUp sau cài."
     },
     {
       "id": "styles",
@@ -233,14 +233,14 @@
     {
       "id": "image_cut",
       "name": "81ART Image Cut — Cắt viền ảnh",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "loader": "art81_image_cut.rb",
-      "filename": "81ART_Image_Cut_v1.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.1.1.rbz",
-      "sha256": "a4ee69ac4c791ef7c4a83ab476e8a62f6864a50c0bc94c3e1bbd3ad571206a6c",
-      "size": 25775,
+      "filename": "81ART_Image_Cut_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.2.0.rbz",
+      "sha256": "f78c7db635441acb22c2040eed4f2262ec5139153c57e60d3f3916cfa22b6dff",
+      "size": 28251,
       "min_core": "1.8.2",
-      "notes": "Thêm làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Ảnh trên cả hai mặt trước/sau, kể cả tấm phẳng 0 mm. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+      "notes": "Thêm chế độ Nắn đường cong đều: lấy mẫu đều và khớp đa thức cục bộ để bỏ gãy pixel, giữ góc/lỗ; vùng nắn32px, lệch6px mặc định khi chọn. Gộp viền trước/sau thành Curve. Không phải cung R chính xác hoặc bo mép3D; có thể lệch ảnh, cần xem trước. Giữ các mức làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Ảnh trên cả hai mặt trước/sau, kể cả tấm phẳng 0 mm. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "planter_layout",
