@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.2.0.rbz",
-      "sha256": "0b516ea9a19349e63e5b44ef4a8fc7b624adf90b2d7b1c5edf0af919286652e9",
-      "size": 25630,
+      "filename": "81ART_Tile_v1.3.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.3.0.rbz",
+      "sha256": "95812a3194ca15c66aecd0feee4527ad19c67cec0f5d753bf1d4b9704b9e39fa",
+      "size": 32728,
       "min_core": "1.6.2",
-      "notes": "Thêm ốp nhiều mặt phẳng cùng cấp, tối đa24 mặt, hướng/mốc tự động riêng, một Undo; chưa nối ron/vân hoặc vát góc tường. Thay xóa cạnh + Push/Pull từng mặt bằng mesh kiểm tra trước; giảm tam giác dư của viên nguyên, cache nét xem trước, chống nhấn lặp, hoàn tác toàn lượt nếu lỗi. Tổng tối đa800 viên dày hoặc1200 viên2D và30000 mặt mesh; vùng phức tạp bị từ chối sớm. Mục tiêu SketchUp2022/2023/2026; đã thử thuật toán/Chromium/SDK giả lập, chưa native Windows và chưa xác nhận hết BugSplat. Giữ9 kiểu lát,19 preset và nhập số, mốc click khi một mặt, UV ngẫu nhiên, giữ nguồn. Cần Tools1.6.2+, lưu và mở lại SketchUp sau cài."
+      "notes": "Thêm WC: mốc click chung cao độ, tự xếp chuỗi/vòng tường đứng chữ nhật, pha lát nối qua góc và cân hai đầu toàn dải;4 kiểu thẳng/so le/caro góc0. Thêm phương án cắt chữ nhật, hao lưỡi cắt, giữ chiều vân mặc định, tái dùng cạnh cắt khi bật, ngưỡng lưu phần dư; biên phức tạp dự trù riêng. CSV có viên nguồn/kích thước/vị trí cắt/phần dư; lưu phương án vào Group khi tạo. Không bảo đảm tối ưu nhất, chưa CNC, chưa nối ảnh vân/vát45 quanh góc. Giữ mesh trực tiếp/9 kiểu/19 preset và một Undo; tối đa800 viên dày hoặc1200 viên2D. Đã thử thuật toán/Chromium/SDK mô phỏng22/23/26, chưa native Windows; không chứng nhận hết BugSplat. Cần Tools1.6.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "unfillet",
