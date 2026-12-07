@@ -269,14 +269,14 @@
     {
       "id": "steel_frame",
       "name": "81ART Tạo khung sắt",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "loader": "art81_steel_frame.rb",
-      "filename": "81ART_Steel_Frame_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Steel_Frame_v1.0.0.rbz",
-      "sha256": "893dd47bb47266027ffaa95e61e3f5f53c0db7df96e0adb76a56b8c8c1ff4442",
-      "size": 16197,
+      "filename": "81ART_Steel_Frame_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Steel_Frame_v1.1.0.rbz",
+      "sha256": "f1ca7da5a1cd22dd185dcd55d48812025026f566f1c8d52ca288e50e8b5d7153",
+      "size": 21472,
       "min_core": "1.8.2",
-      "notes": "PREVIEW: nhập rộng/cao/sâu phủ bì, tiết diện hộp và dày thành; chia theo số cột/hàng ô hoặc khoảng cách tim tối đa, giằng chéo/X, xoay hướng, click đặt và Esc hủy. Hoặc chọn đường tim/nhóm chỉ có cạnh để tạo hộp thẳng 3D, giữ nguồn. Từng thanh Group riêng, CSV chiều dài mô hình/số lượng/tổng mét, một Undo, kiểm tra kín/nguồn thay đổi/giới hạn500thanh12giây. Đầu phẳng; chưa tự cắt mối nối/vát/hao hụt/tính chịu lực. Đã thử thuật toán/SDK mô phỏng/UI; chưa thử native Windows. Cần Tools1.8.2+, mở lại sau cài."
+      "notes": "PREVIEW1.1: chọn trực tiếp một mặt phẳng, kể cả trong Group/Component; lưới thanh thẳng cắt trong đường bao và chừa cửa/lỗ, kiểm tra cả bề rộng hộp. Cách mép/cách mặt/đảo phía, xem trước viền thiết kế, tạo đúng vị trí và giữ nguồn. Chưa uốn ống/bám bao cong liên tục/cắt mối nối hoặc tính chịu lực. Giữ nhập rộng/cao/sâu phủ bì, tiết diện hộp và dày thành; chia theo số cột/hàng ô hoặc khoảng cách tim tối đa, giằng chéo/X, xoay hướng, click đặt và Esc hủy. Hoặc chọn đường tim/nhóm chỉ có cạnh để tạo hộp thẳng 3D, giữ nguồn. Từng thanh Group riêng, CSV chiều dài mô hình/số lượng/tổng mét, một Undo, kiểm tra kín/nguồn thay đổi/giới hạn500thanh12giây. Đầu phẳng; chưa tự cắt mối nối/vát/hao hụt/tính chịu lực. Đã thử thuật toán/SDK mô phỏng/UI; chưa thử native Windows. Cần Tools1.8.2+, mở lại sau cài."
     }
   ]
 }
