@@ -265,6 +265,18 @@
       "size": 26281,
       "min_core": "1.8.2",
       "notes": "PREVIEW: chọn khối/mặt phẳng, chọn nhanh mặt cần bọc hoặc click trực tiếp, dày chung/riêng 0,5–200 mm. Áo ngoài/trong, ghép chồng/lọt/vát theo góc, xem trước và tạo từng Group/Component riêng; giữ lõi gốc, một Undo, CSV danh sách dự kiến. Mặt xiên/lỗ; giới hạn 128 mặt/3.000 đỉnh. Áo trong chưa tự cắt lõi; chưa hỗ trợ mặt cong/CNC. Đã thử thuật toán, SDK mô phỏng, UI và bộ kiểm tra gói; chưa thử SketchUp Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+    },
+    {
+      "id": "steel_frame",
+      "name": "81ART Tạo khung sắt",
+      "version": "1.0.0",
+      "loader": "art81_steel_frame.rb",
+      "filename": "81ART_Steel_Frame_v1.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Steel_Frame_v1.0.0.rbz",
+      "sha256": "893dd47bb47266027ffaa95e61e3f5f53c0db7df96e0adb76a56b8c8c1ff4442",
+      "size": 16197,
+      "min_core": "1.8.2",
+      "notes": "PREVIEW: nhập rộng/cao/sâu phủ bì, tiết diện hộp và dày thành; chia theo số cột/hàng ô hoặc khoảng cách tim tối đa, giằng chéo/X, xoay hướng, click đặt và Esc hủy. Hoặc chọn đường tim/nhóm chỉ có cạnh để tạo hộp thẳng 3D, giữ nguồn. Từng thanh Group riêng, CSV chiều dài mô hình/số lượng/tổng mét, một Undo, kiểm tra kín/nguồn thay đổi/giới hạn500thanh12giây. Đầu phẳng; chưa tự cắt mối nối/vát/hao hụt/tính chịu lực. Đã thử thuật toán/SDK mô phỏng/UI; chưa thử native Windows. Cần Tools1.8.2+, mở lại sau cài."
     }
   ]
 }
