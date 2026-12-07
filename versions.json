@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.1.0.rbz",
-      "sha256": "2d1d538c31c41b8756626440f5fb18472acf99491168824f9baa8571b6e24dcb",
-      "size": 24155,
+      "filename": "81ART_Tile_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.2.0.rbz",
+      "sha256": "0b516ea9a19349e63e5b44ef4a8fc7b624adf90b2d7b1c5edf0af919286652e9",
+      "size": 25630,
       "min_core": "1.6.2",
-      "notes": "Thêm Chọn mốc lát: click một điểm trên mặt/cạnh/đỉnh để lấy mốc viên đầu tiên, tự xem trước; X/Y dịch từ mốc. Có Mốc tự động, Esc hủy; đổi mặt/component không dùng nhầm mốc. Giữ 9 kiểu lát, 19 kích thước và tự nhập, cùng sửa lỗi sàn ngang 1.0.1. Cần Tools 1.6.2; mở lại SketchUp sau cập nhật."
+      "notes": "Thêm ốp nhiều mặt phẳng cùng cấp, tối đa24 mặt, hướng/mốc tự động riêng, một Undo; chưa nối ron/vân hoặc vát góc tường. Thay xóa cạnh + Push/Pull từng mặt bằng mesh kiểm tra trước; giảm tam giác dư của viên nguyên, cache nét xem trước, chống nhấn lặp, hoàn tác toàn lượt nếu lỗi. Tổng tối đa800 viên dày hoặc1200 viên2D và30000 mặt mesh; vùng phức tạp bị từ chối sớm. Mục tiêu SketchUp2022/2023/2026; đã thử thuật toán/Chromium/SDK giả lập, chưa native Windows và chưa xác nhận hết BugSplat. Giữ9 kiểu lát,19 preset và nhập số, mốc click khi một mặt, UV ngẫu nhiên, giữ nguồn. Cần Tools1.6.2+, lưu và mở lại SketchUp sau cài."
     },
     {
       "id": "unfillet",
