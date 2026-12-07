@@ -233,14 +233,14 @@
     {
       "id": "image_cut",
       "name": "81ART Image Cut — Cắt viền ảnh",
-      "version": "1.2.0",
+      "version": "1.1.1",
       "loader": "art81_image_cut.rb",
-      "filename": "81ART_Image_Cut_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.2.0.rbz",
-      "sha256": "f78c7db635441acb22c2040eed4f2262ec5139153c57e60d3f3916cfa22b6dff",
-      "size": 28251,
+      "filename": "81ART_Image_Cut_v1.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.1.1.rbz",
+      "sha256": "a4ee69ac4c791ef7c4a83ab476e8a62f6864a50c0bc94c3e1bbd3ad571206a6c",
+      "size": 25775,
       "min_core": "1.8.2",
-      "notes": "Thêm chế độ Nắn đường cong đều: lấy mẫu đều và khớp đa thức cục bộ để bỏ gãy pixel, giữ góc/lỗ; vùng nắn32px, lệch6px mặc định khi chọn. Gộp viền trước/sau thành Curve. Không phải cung R chính xác hoặc bo mép3D; có thể lệch ảnh, cần xem trước. Giữ các mức làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Ảnh trên cả hai mặt trước/sau, kể cả tấm phẳng 0 mm. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+      "notes": "Thêm làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Ảnh trên cả hai mặt trước/sau, kể cả tấm phẳng 0 mm. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "planter_layout",
