@@ -233,14 +233,14 @@
     {
       "id": "image_cut",
       "name": "81ART Image Cut — Cắt viền ảnh",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "loader": "art81_image_cut.rb",
-      "filename": "81ART_Image_Cut_v1.2.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.2.1.rbz",
-      "sha256": "d19389e97e46072d81147a80a689f45ba76d19809c1e2dce8bde60d249e1b4d7",
-      "size": 28917,
+      "filename": "81ART_Image_Cut_v1.2.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Image_Cut_v1.2.2.rbz",
+      "sha256": "00d54a877119b0728a78365808aefc96dc6a650bc2081f1abcbc094c5c56a535",
+      "size": 29015,
       "min_core": "1.8.2",
-      "notes": "Mặc định tạo mặt2D có ảnh hai phía, kể cả khi đọc khối cũ; tạo dày3D là tùy chọn. Sửa viền nắn quá nhiều điểm: rút gọn 0,12px có kiểm tra topology; chặn trên2500 điểm trước dựng native. Thêm chế độ Nắn đường cong đều: lấy mẫu đều và khớp đa thức cục bộ để bỏ gãy pixel, giữ góc/lỗ; vùng nắn32px, lệch6px mặc định khi chọn. Gộp viền trước/sau thành Curve. Không phải cung R chính xác hoặc bo mép3D; có thể lệch ảnh, cần xem trước. Giữ các mức làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Ảnh trên cả hai mặt trước/sau, kể cả tấm phẳng 0 mm. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+      "notes": "Tự động nối từng vòng viền thành một Curve sau khi tạo và kiểm tra toàn bộ cạnh thuộc cùng Curve. Hoàn tác nếu SketchUp chưa nối trọn vòng. Mặc định tạo mặt2D có ảnh hai phía, kể cả khi đọc khối cũ; tạo dày3D là tùy chọn. Sửa viền nắn quá nhiều điểm: rút gọn 0,12px có kiểm tra topology; chặn trên2500 điểm trước dựng native. Thêm chế độ Nắn đường cong đều: lấy mẫu đều và khớp đa thức cục bộ để bỏ gãy pixel, giữ góc/lỗ; vùng nắn32px, lệch6px mặc định khi chọn. Gộp viền trước/sau thành Curve. Không phải cung R chính xác hoặc bo mép3D; có thể lệch ảnh, cần xem trước. Giữ các mức làm mượt đường bao thật (nhẹ/vừa/mạnh), giữ góc nhọn/lỗ, làm mềm thành bên theo góc. Ảnh trên cả hai mặt trước/sau, kể cả tấm phẳng 0 mm. Đọc và cập nhật Group Image Cut đang chọn từ ảnh nhúng hoặc viền cũ; giữ Group tổng/vị trí/vật liệu, không đổi bản sao khác, một Undo. Chưa bo R mép 3D. Đã thử thuật toán/Worker/SDK mô phỏng; chưa thử native Windows. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
     },
     {
       "id": "planter_layout",
