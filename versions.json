@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.3.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.3.0.rbz",
-      "sha256": "95812a3194ca15c66aecd0feee4527ad19c67cec0f5d753bf1d4b9704b9e39fa",
-      "size": 32728,
+      "filename": "81ART_Tile_v1.4.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.0.rbz",
+      "sha256": "d4973837b9cc11e0953d59ecae10ae7601e703a76b8070f50e473672be51245d",
+      "size": 32782,
       "min_core": "1.6.2",
-      "notes": "Thêm WC: mốc click chung cao độ, tự xếp chuỗi/vòng tường đứng chữ nhật, pha lát nối qua góc và cân hai đầu toàn dải;4 kiểu thẳng/so le/caro góc0. Thêm phương án cắt chữ nhật, hao lưỡi cắt, giữ chiều vân mặc định, tái dùng cạnh cắt khi bật, ngưỡng lưu phần dư; biên phức tạp dự trù riêng. CSV có viên nguồn/kích thước/vị trí cắt/phần dư; lưu phương án vào Group khi tạo. Không bảo đảm tối ưu nhất, chưa CNC, chưa nối ảnh vân/vát45 quanh góc. Giữ mesh trực tiếp/9 kiểu/19 preset và một Undo; tối đa800 viên dày hoặc1200 viên2D. Đã thử thuật toán/Chromium/SDK mô phỏng22/23/26, chưa native Windows; không chứng nhận hết BugSplat. Cần Tools1.6.2+, mở lại SketchUp sau cài."
+      "notes": "Chỉ dò mặt khi nhấp chuột, bỏ viền đỏ khi rê chuột. Không tải lại vật liệu mỗi lần chọn mặt. Dùng nút Cập nhật danh sách vật liệu khi cần. Cần Tools 1.6.2+. Khởi động lại SketchUp sau khi cài. Chưa thử trực tiếp trên SketchUp."
     },
     {
       "id": "unfillet",
