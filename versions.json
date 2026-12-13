@@ -281,14 +281,14 @@
     {
       "id": "auto_view",
       "name": "81ART Auto View",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "loader": "art81_auto_view.rb",
-      "filename": "81ART_Auto_View_v1.1.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.1.2.rbz",
-      "sha256": "ceda9c1e7cad1b789dc613994a9d9ef14b5923c342f51b209c1982f78d0178c6",
-      "size": 5683,
+      "filename": "81ART_Auto_View_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.2.0.rbz",
+      "sha256": "b80be9d536e94bcb7ec3dc9012fcb10c674d3efd0287054727c4361992c62c7e",
+      "size": 6862,
       "min_core": "1.8.5",
-      "notes": "Sửa hướng cắt để thấy nội thất. Chuẩn nhìn từ trên xuống. Chọn Phối cảnh có điểm tụ (55°) hoặc Song song. Tạo lại bộ Scene sau khi khởi động lại SketchUp."
+      "notes": "Thêm Phòng ngủ 5 góc 16:9. Chọn trần, sàn hoặc nhóm phòng chữ nhật theo trục X/Y. Chỉ định hướng đầu giường và phía tủ. Mở lại SketchUp sau khi cập nhật."
     }
   ]
 }
