@@ -277,6 +277,18 @@
       "size": 24222,
       "min_core": "1.8.2",
       "notes": "PREVIEW1.1.1: sửa chồng đầu thanh ở chế độ đường tim: gộp tim thẳng, ghép vuôngT/L/X, chọn ngang/đứng chạy xuyên, CSV theo chiều dài sau ghép. Góc xiên chưa ghép, có Giữ nguyên theo tim. Không tự thay Group cũ. Giữ chế độ1.1: chọn trực tiếp một mặt phẳng, kể cả trong Group/Component; lưới thanh thẳng cắt trong đường bao và chừa cửa/lỗ, kiểm tra cả bề rộng hộp. Cách mép/cách mặt/đảo phía, xem trước viền thiết kế, tạo đúng vị trí và giữ nguồn. Chưa uốn ống/bám bao cong liên tục/cắt mối nối hoặc tính chịu lực. Giữ nhập rộng/cao/sâu phủ bì, tiết diện hộp và dày thành; chia theo số cột/hàng ô hoặc khoảng cách tim tối đa, giằng chéo/X, xoay hướng, click đặt và Esc hủy. Hoặc chọn đường tim/nhóm chỉ có cạnh để tạo hộp thẳng 3D, giữ nguồn. Từng thanh Group riêng, CSV chiều dài mô hình/số lượng/tổng mét, một Undo, kiểm tra kín/nguồn thay đổi/giới hạn500thanh12giây. Đầu phẳng; chưa tự cắt mối nối/vát/hao hụt/tính chịu lực. Đã thử thuật toán/SDK mô phỏng/UI; chưa thử native Windows. Cần Tools1.8.2+, mở lại sau cài."
+    },
+    {
+      "id": "auto_view",
+      "name": "81ART Auto View",
+      "version": "1.0.1",
+      "loader": "art81_auto_view.rb",
+      "filename": "81ART_Auto_View_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.0.1.rbz",
+      "sha256": "6f5e967929788357661bdc24bcd400710233d83efd392da8ac49bfa220720f39",
+      "size": 3961,
+      "min_core": "1.8.5",
+      "notes": "Tạo 4, 6 hoặc 8 góc từ mặt sàn hoặc quanh vùng chọn. Bỏ qua góc nội thất bị chắn gần camera. Cần Tools 1.8.5 và mở lại SketchUp sau cài đặt. Chưa thử trực tiếp trong SketchUp."
     }
   ]
 }
