@@ -281,14 +281,14 @@
     {
       "id": "auto_view",
       "name": "81ART Auto View",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "loader": "art81_auto_view.rb",
-      "filename": "81ART_Auto_View_v1.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.1.1.rbz",
-      "sha256": "d3ec4cc9a4b914dd95326f7727bbef86f5cde51c97de3233f0f6f0cb18e5bee9",
-      "size": 5476,
+      "filename": "81ART_Auto_View_v1.1.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.1.2.rbz",
+      "sha256": "ceda9c1e7cad1b789dc613994a9d9ef14b5923c342f51b209c1982f78d0178c6",
+      "size": 5683,
       "min_core": "1.8.5",
-      "notes": "Sửa lỗi Wrong number of arguments for plane khi tạo mặt bằng và mặt đứng. Cần 81ART Tools 1.8.5. Mở lại SketchUp sau khi cập nhật."
+      "notes": "Sửa hướng cắt để thấy nội thất. Chuẩn nhìn từ trên xuống. Chọn Phối cảnh có điểm tụ (55°) hoặc Song song. Tạo lại bộ Scene sau khi khởi động lại SketchUp."
     }
   ]
 }
