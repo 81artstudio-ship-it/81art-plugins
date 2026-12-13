@@ -281,14 +281,14 @@
     {
       "id": "auto_view",
       "name": "81ART Auto View",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "loader": "art81_auto_view.rb",
-      "filename": "81ART_Auto_View_v1.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.0.1.rbz",
-      "sha256": "6f5e967929788357661bdc24bcd400710233d83efd392da8ac49bfa220720f39",
-      "size": 3961,
+      "filename": "81ART_Auto_View_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Auto_View_v1.1.0.rbz",
+      "sha256": "458314c2dbfa5714654c1dcd261ac6bbf68cfc71d85be75c15bcb68f4686e1f3",
+      "size": 5447,
       "min_core": "1.8.5",
-      "notes": "Tạo 4, 6 hoặc 8 góc từ mặt sàn hoặc quanh vùng chọn. Bỏ qua góc nội thất bị chắn gần camera. Cần Tools 1.8.5 và mở lại SketchUp sau cài đặt. Chưa thử trực tiếp trong SketchUp."
+      "notes": "Thêm Mặt cắt nội thất gồm mặt bằng, 4 mặt đứng và góc gốc. Chọn trần, sàn hoặc nhóm phòng. Cần Tools 1.8.5 và mở lại SketchUp sau khi cập nhật. Chưa kiểm thử trực tiếp trên SketchUp."
     }
   ]
 }
