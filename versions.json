@@ -185,14 +185,14 @@
     {
       "id": "unfillet",
       "name": "81ART Bo / Khôi phục góc",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "loader": "art81_unfillet.rb",
-      "filename": "81ART_Unfillet_v1.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Unfillet_v1.1.1.rbz",
-      "sha256": "e817fa3bb66447510cf68a98c0e8e9f5003651c4a7e63f77186e0d4e215fc422",
-      "size": 17191,
+      "filename": "81ART_Unfillet_v1.1.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Unfillet_v1.1.2.rbz",
+      "sha256": "f8aeaa71c8ba61353e9aa45b496beaa699c703e888963ecc2a9f0c13441d3672",
+      "size": 17276,
       "min_core": "1.6.0",
-      "notes": "Khôi phục tải qua 81ART Tools. Chọn hai cạnh thẳng chung đỉnh để bo 2D, nhập bán kính và số đoạn. Giữ lệnh Khôi phục góc. Cần Tools 1.6.0+. Chưa thử trực tiếp trong SketchUp."
+      "notes": "Sửa bo góc 2D: tách hai cạnh tại tiếp điểm trước khi dựng cung. Chọn hai cạnh thẳng chung đỉnh rồi nhập bán kính và số đoạn. Giữ lệnh Khôi phục góc. Cần Tools 1.6.0+. Chưa thử trực tiếp trong SketchUp."
     },
     {
       "id": "edge_round",
