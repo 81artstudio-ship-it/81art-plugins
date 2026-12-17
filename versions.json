@@ -197,14 +197,14 @@
     {
       "id": "edge_round",
       "name": "81ART Bo cạnh 3D",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "loader": "art81_edge_round.rb",
-      "filename": "81ART_Edge_Round_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Edge_Round_v1.0.0.rbz",
-      "sha256": "fd820405e25fd6dd5c5f97829e5f74f8cf925e822aaf9c460b6f485a8bc37486",
-      "size": 12613,
+      "filename": "81ART_Edge_Round_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Edge_Round_v1.1.0.rbz",
+      "sha256": "343eed662cf723777bf4178a60bde5aa27deb643199739dc0ee73135fc00ef88",
+      "size": 13688,
       "min_core": "1.7.0",
-      "notes": "Mới: bo mép trên/dưới tấm đùn có độ dày đều; đường bao đa giác, lõm, có khe/lỗ. Nhập R/số đoạn, xem trước rồi click, một Undo; giữ Group/Component, hỏi Make Unique khi dùng chung. Chặn giao/collapse, dựng lưới tạm và kiểm tra kín. Chưa bo mọi cạnh khối 3D tự do hoặc chọn riêng cạnh; góc đứng giữ biên dạng, UV có thể đổi. Theo chuẩn nạp lại Tools 1.7.0. Chưa thử native Windows."
+      "notes": "Thêm Góc ngoài theo mặt bằng. Chọn Group/Component tấm kín có độ dày đều, nhập R, rê vào góc lồi rồi click. Bo xuyên chiều dày tại một góc; giữ các chế độ bo mép trước đó. Giữ khối và loại Group/Component, Undo một lần; UV căn riêng có thể đổi. Cần Tools 1.7.0+. Chưa chạy trực tiếp trong SketchUp."
     },
     {
       "id": "render_sync",
