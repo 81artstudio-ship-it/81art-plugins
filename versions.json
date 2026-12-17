@@ -185,14 +185,14 @@
     {
       "id": "unfillet",
       "name": "81ART Bo / Khôi phục góc",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "loader": "art81_unfillet.rb",
-      "filename": "81ART_Unfillet_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Unfillet_v1.1.0.rbz",
-      "sha256": "e78ee88398e9086959aa25f640907cd8d71222b8afb63b4abefd67b57214902b",
-      "size": 21386,
+      "filename": "81ART_Unfillet_v1.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Unfillet_v1.1.1.rbz",
+      "sha256": "e817fa3bb66447510cf68a98c0e8e9f5003651c4a7e63f77186e0d4e215fc422",
+      "size": 17191,
       "min_core": "1.6.0",
-      "notes": "Thêm Bo góc nhọn thành cung tròn: click chọn đỉnh, nhập R hoặc R;số đoạn (20;48), xem trước rồi click chốt. Có bán kính/số đoạn nhanh và tự nhập, nhớ thiết lập. Chung một nút với Khôi phục góc, giữ ID cập nhật; giữ vật liệu/UV, một Undo, kiểm tra biên/lỗ và Runtime. Chỉ đường/biên mặt phẳng; chưa fillet khối 3D, bo yêu cầu scale đều. Lưu model và mở lại SketchUp sau cài; chưa xác nhận native Windows."
+      "notes": "Khôi phục tải qua 81ART Tools. Chọn hai cạnh thẳng chung đỉnh để bo 2D, nhập bán kính và số đoạn. Giữ lệnh Khôi phục góc. Cần Tools 1.6.0+. Chưa thử trực tiếp trong SketchUp."
     },
     {
       "id": "edge_round",
