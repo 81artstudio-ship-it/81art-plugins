@@ -197,14 +197,14 @@
     {
       "id": "edge_round",
       "name": "81ART Bo cạnh 3D",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "loader": "art81_edge_round.rb",
-      "filename": "81ART_Edge_Round_v1.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Edge_Round_v1.1.1.rbz",
-      "sha256": "aa7b2db8e5e9db032ec15f12f635c1f4f94dd7f8bfd0ff8a5b3905c4676cbcc9",
-      "size": 14449,
+      "filename": "81ART_Edge_Round_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Edge_Round_v1.2.0.rbz",
+      "sha256": "c444c51611be4b029216c1e22a27ac852d8e3322b6b959880341f63273bbe5cb",
+      "size": 15091,
       "min_core": "1.7.0",
-      "notes": "Góc ngoài theo mặt bằng: tô vùng cắt khi rê chuột, nhập R một lần rồi bo liên tiếp trên các tấm kín cùng ngữ cảnh. Giữ cạnh đứng đã làm mềm ở góc bo cũ. Enter đổi R, Esc thoát, mỗi lần bo có Undo riêng. UV căn riêng có thể đổi. Cần Tools 1.7.0+. Chưa thử trực tiếp trong SketchUp."
+      "notes": "Thêm Tất cả cạnh (khối hộp): bo 12 cạnh cùng bán kính và nối tròn tại 8 đỉnh. Chọn khối hộp chữ nhật kín, nhập R nhỏ hơn nửa kích thước nhỏ nhất, xem trước và click. Giữ các chế độ bo mép và bo góc liên tiếp. Cần Tools 1.7.0+. Chưa thử trực tiếp trong SketchUp."
     },
     {
       "id": "render_sync",
