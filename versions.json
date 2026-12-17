@@ -197,14 +197,14 @@
     {
       "id": "edge_round",
       "name": "81ART Bo cạnh 3D",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "loader": "art81_edge_round.rb",
-      "filename": "81ART_Edge_Round_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Edge_Round_v1.1.0.rbz",
-      "sha256": "343eed662cf723777bf4178a60bde5aa27deb643199739dc0ee73135fc00ef88",
-      "size": 13688,
+      "filename": "81ART_Edge_Round_v1.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Edge_Round_v1.1.1.rbz",
+      "sha256": "aa7b2db8e5e9db032ec15f12f635c1f4f94dd7f8bfd0ff8a5b3905c4676cbcc9",
+      "size": 14449,
       "min_core": "1.7.0",
-      "notes": "Thêm Góc ngoài theo mặt bằng. Chọn Group/Component tấm kín có độ dày đều, nhập R, rê vào góc lồi rồi click. Bo xuyên chiều dày tại một góc; giữ các chế độ bo mép trước đó. Giữ khối và loại Group/Component, Undo một lần; UV căn riêng có thể đổi. Cần Tools 1.7.0+. Chưa chạy trực tiếp trong SketchUp."
+      "notes": "Góc ngoài theo mặt bằng: tô vùng cắt khi rê chuột, nhập R một lần rồi bo liên tiếp trên các tấm kín cùng ngữ cảnh. Giữ cạnh đứng đã làm mềm ở góc bo cũ. Enter đổi R, Esc thoát, mỗi lần bo có Undo riêng. UV căn riêng có thể đổi. Cần Tools 1.7.0+. Chưa thử trực tiếp trong SketchUp."
     },
     {
       "id": "render_sync",
