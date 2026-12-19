@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.7.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.7.rbz",
-      "sha256": "a2dbe085d342aed4c8eb4aa5591286111d62c5f8a62f5912e68fac4cb62047a6",
-      "size": 5866,
+      "filename": "81ART_Drawer_Box_v1.0.8.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.8.rbz",
+      "sha256": "f0c1021749e67cdd23a985425b5f0efb75862c230ab28648edcdccba20436097",
+      "size": 6226,
       "min_core": "1.8.2",
-      "notes": "Thêm Tạo tấm lỗ Pegboard trong menu chung. Chọn tấm, pick mặt, nhập đường kính, bước tâm và chừa mép. Tạo lỗ xuyên thật theo lưới căn giữa. Mở lại SketchUp một lần để nạp mục mới."
+      "notes": "Ổn định Pegboard: chia mặt thành ô một lỗ, ẩn đường chia, giới hạn 600 lỗ mỗi tấm, hoàn tác nếu dựng lỗi hoặc quá thời gian. Giữ tải lại nóng từ v1.0.7. Chưa thử trực tiếp SketchUp."
     }
   ]
 }
