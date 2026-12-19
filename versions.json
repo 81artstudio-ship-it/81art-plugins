@@ -41,13 +41,13 @@
     {
       "id": "clipboard_material",
       "name": "81ART Clipboard Material",
-      "version": "1.12.2",
+      "version": "1.12.3",
       "loader": "art81_clipboard_material.rb",
-      "filename": "81ART_Clipboard_Material_v1.12.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Clipboard_Material_v1.12.2.rbz",
-      "sha256": "35c2a82bc7b8d14b9f9eba76887fc5aedb7b63f850c7bc2927de3f9ad23f3471",
-      "size": 74799,
-      "notes": "Đăng ký nạp lại trong phiên với Tools 1.7.0+: dừng cọ/bảng cũ, giữ cài đặt và nút công cụ. Sau lượt cài nền và mở lại một lần, cập nhật Clipboard cùng profile bằng 81ART dùng ngay. Giữ chức năng ngẫu nhiên Component menu nhanh 1.12.1, tự chuẩn bị có xác nhận và một Undo. Plugin khác chưa tự được coi là hỗ trợ; bản thay lifecycle vẫn cần mở lại. Chưa thử native Windows.",
+      "filename": "81ART_Clipboard_Material_v1.12.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Clipboard_Material_v1.12.3.rbz",
+      "sha256": "bb05f1dab54d1a7067251754cac4b09f975e870a417a02076b368b545b9794cf",
+      "size": 75213,
+      "notes": "Cọ vật liệu thử lại bằng ba đỉnh thật trên mặt khi SketchUp từ chối ma trận UV. Tính lại tọa độ UV từ map ban đầu để giữ hướng và tỷ lệ vân trên thanh hẹp. Tương thích tải lại nóng.",
       "min_core": "1.6.0"
     },
     {
