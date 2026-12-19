@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.6.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.6.rbz",
-      "sha256": "a17b396ae7f911290085e0c738e565d0040475cc23d619a3494cfc14dbbe2bef",
-      "size": 4258,
+      "filename": "81ART_Drawer_Box_v1.0.7.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.7.rbz",
+      "sha256": "a2dbe085d342aed4c8eb4aa5591286111d62c5f8a62f5912e68fac4cb62047a6",
+      "size": 5866,
       "min_core": "1.8.2",
-      "notes": "Gom lệnh tạo hộp ngăn kéo, 4 thành ván và thùng tủ vào menu 81ART Tạo hộp / thùng tủ. Mở lại SketchUp một lần để thay menu cũ. Các bản tương thích sau vẫn hỗ trợ tải lại nóng. Cần SketchUp 2022+ và 81ART Tools 1.8.2+."
+      "notes": "Thêm Tạo tấm lỗ Pegboard trong menu chung. Chọn tấm, pick mặt, nhập đường kính, bước tâm và chừa mép. Tạo lỗ xuyên thật theo lưới căn giữa. Mở lại SketchUp một lần để nạp mục mới."
     }
   ]
 }
