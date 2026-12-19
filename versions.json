@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.1.rbz",
-      "sha256": "c81d2fa379ba5b7b95a6dc5219caddcab4b7ae6b74b44e8f1e887f0814011a89",
-      "size": 3704,
+      "filename": "81ART_Drawer_Box_v1.0.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.2.rbz",
+      "sha256": "886f8b18c7f8a75f7a189d71d32031e63395cd57a2297c85ba33c1bdf60673bd",
+      "size": 3617,
       "min_core": "1.8.2",
-      "notes": "Từ khối hộp chữ nhật tạo 4 thành ván 17 mm và đáy 9 mm, ăn vào rãnh 9 mm mỗi bên. Chỉnh cao độ đáy. Giữ phủ bì, 5 Group riêng, ẩn nguồn, một Undo. Cần SketchUp 2022+ và 81ART Tools 1.8.2+. Chưa chạy thử trực tiếp trong SketchUp."
+      "notes": "Từ khối hộp chữ nhật tạo 4 thành ván 17 mm và đáy 9 mm, ăn vào rãnh 9 mm mỗi bên. Tạo ngay khi chạy lệnh. Mặt dưới đáy tự đặt cách chân thành 17 mm. Giữ phủ bì, 5 Group riêng, ẩn nguồn, một Undo. Cần SketchUp 2022+ và 81ART Tools 1.8.2+. Chưa chạy thử trực tiếp trong SketchUp."
     }
   ]
 }
