@@ -269,14 +269,14 @@
     {
       "id": "steel_frame",
       "name": "81ART Tạo khung sắt",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "loader": "art81_steel_frame.rb",
-      "filename": "81ART_Steel_Frame_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Steel_Frame_v1.2.0.rbz",
-      "sha256": "7cb4467b77f6908a85bf32ffab2e63010dd0fbcf77c8e91d00838f72fdd34e3b",
-      "size": 25583,
+      "filename": "81ART_Steel_Frame_v1.2.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Steel_Frame_v1.2.1.rbz",
+      "sha256": "3f7f2bb6031e32a870525488a6f20596f48b1b36d5e5de66fe8cd1ab0a4baddb",
+      "size": 25862,
       "min_core": "1.8.2",
-      "notes": "Thêm tạo khung 12 cạnh từ một Group/Component khối hộp. Chọn quy cách sắt hộp rồi tạo ngay hoặc xem trước. 4 trụ chạy suốt, 8 thanh nối lọt giữa trụ, giữ kích thước phủ bì và ẩn khối nguồn. Mỗi thanh một Group, một Undo. Giữ các chế độ bề mặt, đường tim và nhập kích thước. Cần Tools 1.8.2+, mở lại SketchUp sau cài."
+      "notes": "Thêm tạo khung 12 cạnh từ một Group/Component khối hộp. Chọn quy cách sắt hộp rồi tạo ngay hoặc xem trước. 4 trụ chạy suốt, 8 thanh nối lọt giữa trụ, giữ kích thước phủ bì và ẩn khối nguồn. Mỗi thanh một Group, một Undo. Giữ các chế độ bề mặt, đường tim và nhập kích thước. Cần Tools 1.8.2+, mở lại SketchUp một lần khi chuyển sang v1.2.1. Các bản tương thích tiếp theo hỗ trợ tải lại nóng."
     },
     {
       "id": "auto_view",
