@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.4.rbz",
-      "sha256": "5fbc331a17325dba9fc77f60be1daeb98972a016e86ccc8eec49d927d27754fb",
-      "size": 4024,
+      "filename": "81ART_Drawer_Box_v1.0.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.5.rbz",
+      "sha256": "0cd0fb7ed09c899b9f1bfaac19d5ea1eaa6b17890355d284176d755c7d649440",
+      "size": 4276,
       "min_core": "1.8.2",
-      "notes": "Thêm lệnh Tạo 4 thành ván 17 mm cho khối hộp, không đáy hay rãnh. Giữ lệnh hộp ngăn kéo có đáy và hỗ trợ tải lại nóng từ v1.0.3. Cần SketchUp 2022+ và 81ART Tools 1.8.2+."
+      "notes": "Thêm Tạo thùng tủ 17 mm: 2 hông, nóc, đáy 17 mm; hậu 9 mm lùi 17 mm từ mép sau; trước hở. Giữ lệnh 4 thành và hộp ngăn kéo, hỗ trợ tải lại nóng. Cần SketchUp 2022+ và 81ART Tools 1.8.2+."
     }
   ]
 }
