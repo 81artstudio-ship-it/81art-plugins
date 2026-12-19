@@ -41,13 +41,13 @@
     {
       "id": "clipboard_material",
       "name": "81ART Clipboard Material",
-      "version": "1.12.3",
+      "version": "1.12.4",
       "loader": "art81_clipboard_material.rb",
-      "filename": "81ART_Clipboard_Material_v1.12.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Clipboard_Material_v1.12.3.rbz",
-      "sha256": "bb05f1dab54d1a7067251754cac4b09f975e870a417a02076b368b545b9794cf",
-      "size": 75213,
-      "notes": "Cọ vật liệu thử lại bằng ba đỉnh thật trên mặt khi SketchUp từ chối ma trận UV. Tính lại tọa độ UV từ map ban đầu để giữ hướng và tỷ lệ vân trên thanh hẹp. Tương thích tải lại nóng.",
+      "filename": "81ART_Clipboard_Material_v1.12.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Clipboard_Material_v1.12.4.rbz",
+      "sha256": "59bafc2cb1d1c2c6c57cec17732754d359ddb14503b40b284b138c9bdf9610bc",
+      "size": 75367,
+      "notes": "Sửa đổ cả khối: nếu một mặt không nhận căn vân dù đã thử lại, dùng UV mặc định của SketchUp trên mặt đó, tiếp tục tô các mặt khác và báo số mặt dùng mặc định. Tương thích tải lại nóng.",
       "min_core": "1.6.0"
     },
     {
