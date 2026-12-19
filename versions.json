@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.8.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.8.rbz",
-      "sha256": "f0c1021749e67cdd23a985425b5f0efb75862c230ab28648edcdccba20436097",
-      "size": 6226,
+      "filename": "81ART_Drawer_Box_v1.0.9.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.9.rbz",
+      "sha256": "29efb027d5c46c1814987d4762aa9d5bf8c600e77b7d6e0b06c550a88ecbf844",
+      "size": 6676,
       "min_core": "1.8.2",
-      "notes": "Ổn định Pegboard: chia mặt thành ô một lỗ, ẩn đường chia, giới hạn 600 lỗ mỗi tấm, hoàn tác nếu dựng lỗi hoặc quá thời gian. Giữ tải lại nóng từ v1.0.7. Chưa thử trực tiếp SketchUp."
+      "notes": "Ổn định Pegboard: chia mặt thành ô một lỗ, ẩn đường chia, giới hạn 600 lỗ mỗi tấm, hoàn tác nếu dựng lỗi hoặc quá thời gian. Giữ tải lại nóng từ v1.0.7. Chưa thử trực tiếp SketchUp. Tạo thùng tủ: bấm một trong bốn mặt đứng để chọn mặt trước, hậu lùi 17 mm ở phía đối diện."
     }
   ]
 }
