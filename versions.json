@@ -289,6 +289,18 @@
       "size": 6862,
       "min_core": "1.8.5",
       "notes": "Thêm Phòng ngủ 5 góc 16:9. Chọn trần, sàn hoặc nhóm phòng chữ nhật theo trục X/Y. Chỉ định hướng đầu giường và phía tủ. Mở lại SketchUp sau khi cập nhật."
+    },
+    {
+      "id": "drawer",
+      "name": "81ART Tạo hộp ngăn kéo",
+      "version": "1.0.1",
+      "loader": "art81_drawer.rb",
+      "filename": "81ART_Drawer_Box_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.1.rbz",
+      "sha256": "c81d2fa379ba5b7b95a6dc5219caddcab4b7ae6b74b44e8f1e887f0814011a89",
+      "size": 3704,
+      "min_core": "1.8.2",
+      "notes": "Từ khối hộp chữ nhật tạo 4 thành ván 17 mm và đáy 9 mm, ăn vào rãnh 9 mm mỗi bên. Chỉnh cao độ đáy. Giữ phủ bì, 5 Group riêng, ẩn nguồn, một Undo. Cần SketchUp 2022+ và 81ART Tools 1.8.2+. Chưa chạy thử trực tiếp trong SketchUp."
     }
   ]
 }
