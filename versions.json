@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.4.rbz",
-      "size": 7641,
-      "sha256": "3aba0ee05e9f999cbc7b2df88cc3fd46c13c3b1e256128cac362494ca6d31325",
+      "filename": "81ART_WC_Glass_v1.0.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.5.rbz",
+      "size": 7640,
+      "sha256": "e360a11c3325d0d224db7af8c82288c359400ececd9d4fb063468f756e216b74",
       "min_core": "1.8.2",
-      "notes": "Sửa bộ tay nắm chữ L: vắt khăn ngang 450 mm mặt ngoài, tay nắm đứng 200 mm mặt trong, Ø19. Có tùy chọn Đảo phía khi vẽ ngược chiều. Hỗ trợ tải lại nóng."
+      "notes": "Mặc định kính 8 mm. Có thể chỉnh độ dày từ 8–12 mm; má kẹp, đệm và gioăng căn theo độ dày nhập. Giữ tải lại nóng."
     }
   ]
 }
