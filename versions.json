@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.7.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.7.rbz",
-      "size": 9144,
-      "sha256": "4f8c16f06a59e4edf0a996ac1d09decdce594c2963bbc73bdc99ec00c449ca0a",
+      "filename": "81ART_WC_Glass_v1.0.8.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.8.rbz",
+      "size": 11382,
+      "sha256": "34199669a1def3e855fef2978971ad3e66b32757110599840cb99ad19bd46dec",
       "min_core": "1.8.2",
-      "notes": "Thêm gioăng đen ở khe mép bản lề mẫu vách thẳng viền đen. Hỗ trợ đặt bản lề hai đầu và tải lại nóng."
+      "notes": "Thêm vách chữ L viền đen nhánh trái/phải, trụ góc và nẹp nhánh. Bổ sung icon vách kính cho lệnh SketchUp. Hỗ trợ tải lại nóng."
     }
   ]
 }
