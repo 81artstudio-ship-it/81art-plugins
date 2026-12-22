@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.1.rbz",
-      "size": 5675,
-      "sha256": "0bc40f1e0fcbd572d787946115ac3fabb4cdbdc2e0e87fdc9d1efa8e05cdc22e",
+      "filename": "81ART_WC_Glass_v1.0.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.2.rbz",
+      "size": 7371,
+      "sha256": "cfaa3ac0d8925cdf41949c2f7854c862b63b94032f6deb47c1eb98681c8aa9a6",
       "min_core": "1.8.2",
-      "notes": "Bổ sung bản lề kính–kính 180°/90°, tay nắm hai mặt, bát sàn/tường, kẹp góc, gioăng và tùy chọn thanh giằng. Chọn màu inox bóng hoặc đen mờ, dùng kính 8–12 mm. Phụ kiện theo mô hình tham chiếu, chưa tạo lỗ/khoét theo mã hãng. Tương thích tải lại nóng từ v1.0.0."
+      "notes": "Dựng chi tiết bản lề kính–kính 180°/90° với má vát, đệm, vít và khớp trục; bát kính hai má. Tay nắm ống U bo liền hai mặt, tùy chọn thanh treo khăn, inox bóng/đen mờ/vàng champagne. Hình học phối cảnh theo ảnh mẫu, chưa tạo khoan khoét theo mã hãng. Tải lại nóng từ các bản v1.0.x."
     }
   ]
 }
