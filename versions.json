@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.6.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.6.rbz",
-      "size": 9035,
-      "sha256": "41ac83ac850d414dcba08ba948537dca23bb8f166ea962eaea8c4fc4e2398776",
+      "filename": "81ART_WC_Glass_v1.0.7.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.7.rbz",
+      "size": 9144,
+      "sha256": "4f8c16f06a59e4edf0a996ac1d09decdce594c2963bbc73bdc99ec00c449ca0a",
       "min_core": "1.8.2",
-      "notes": "Thêm vách thẳng viền đen, cửa bản lề sát tường xoay ±90°, tay ngang ngoài và tay đứng trong. Thêm vách kính walk-in một tấm. Kính mặc định 8 mm, hỗ trợ tải lại nóng."
+      "notes": "Thêm gioăng đen ở khe mép bản lề mẫu vách thẳng viền đen. Hỗ trợ đặt bản lề hai đầu và tải lại nóng."
     }
   ]
 }
