@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.0.rbz",
-      "size": 3938,
-      "sha256": "1e705aae72cb288ffecfb0e97e6cd04f480b6597b30f76277706fa87e24830b8",
+      "filename": "81ART_WC_Glass_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.1.rbz",
+      "size": 5675,
+      "sha256": "0bc40f1e0fcbd572d787946115ac3fabb4cdbdc2e0e87fdc9d1efa8e05cdc22e",
       "min_core": "1.8.2",
-      "notes": "Vách thẳng và chữ L trái/phải, kính cố định hoặc cánh kính ở một đầu. Nhập cao, độ dày, rộng cánh và dài nhánh; bấm hai điểm trên sàn để đặt. Cánh dựng ở tư thế đóng, các tấm là Group riêng. Bản nền có tải lại nóng, mở lại SketchUp một lần sau khi cài."
+      "notes": "Bổ sung bản lề kính–kính 180°/90°, tay nắm hai mặt, bát sàn/tường, kẹp góc, gioăng và tùy chọn thanh giằng. Chọn màu inox bóng hoặc đen mờ, dùng kính 8–12 mm. Phụ kiện theo mô hình tham chiếu, chưa tạo lỗ/khoét theo mã hãng. Tương thích tải lại nóng từ v1.0.0."
     }
   ]
 }
