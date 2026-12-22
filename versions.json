@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.3.rbz",
-      "size": 7712,
-      "sha256": "314e1222e311c212eb9924037d29f5d8b6e9cc2736fc937531b5f1859c621473",
+      "filename": "81ART_WC_Glass_v1.0.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.4.rbz",
+      "size": 7641,
+      "sha256": "3aba0ee05e9f999cbc7b2df88cc3fd46c13c3b1e256128cac362494ca6d31325",
       "min_core": "1.8.2",
-      "notes": "Tay nắm treo khăn chữ L ống liền Ø19, khoảng tim 450 × 200 mm, ba chân trên một cánh. Bát 50 × 50 × 25, bản lề thẳng 90 × 55 × 25 danh nghĩa, giằng Ø25 và bát Ø30 × 40. Gioăng từ và chân cửa theo kính mặc định 10 mm. Tải lại nóng tương thích."
+      "notes": "Sửa bộ tay nắm chữ L: vắt khăn ngang 450 mm mặt ngoài, tay nắm đứng 200 mm mặt trong, Ø19. Có tùy chọn Đảo phía khi vẽ ngược chiều. Hỗ trợ tải lại nóng."
     }
   ]
 }
