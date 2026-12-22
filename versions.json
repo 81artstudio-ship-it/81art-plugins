@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.2.rbz",
-      "size": 7371,
-      "sha256": "cfaa3ac0d8925cdf41949c2f7854c862b63b94032f6deb47c1eb98681c8aa9a6",
+      "filename": "81ART_WC_Glass_v1.0.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.3.rbz",
+      "size": 7712,
+      "sha256": "314e1222e311c212eb9924037d29f5d8b6e9cc2736fc937531b5f1859c621473",
       "min_core": "1.8.2",
-      "notes": "Dựng chi tiết bản lề kính–kính 180°/90° với má vát, đệm, vít và khớp trục; bát kính hai má. Tay nắm ống U bo liền hai mặt, tùy chọn thanh treo khăn, inox bóng/đen mờ/vàng champagne. Hình học phối cảnh theo ảnh mẫu, chưa tạo khoan khoét theo mã hãng. Tải lại nóng từ các bản v1.0.x."
+      "notes": "Tay nắm treo khăn chữ L ống liền Ø19, khoảng tim 450 × 200 mm, ba chân trên một cánh. Bát 50 × 50 × 25, bản lề thẳng 90 × 55 × 25 danh nghĩa, giằng Ø25 và bát Ø30 × 40. Gioăng từ và chân cửa theo kính mặc định 10 mm. Tải lại nóng tương thích."
     }
   ]
 }
