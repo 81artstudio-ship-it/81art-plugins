@@ -301,6 +301,18 @@
       "size": 6676,
       "min_core": "1.8.2",
       "notes": "Ổn định Pegboard: chia mặt thành ô một lỗ, ẩn đường chia, giới hạn 600 lỗ mỗi tấm, hoàn tác nếu dựng lỗi hoặc quá thời gian. Giữ tải lại nóng từ v1.0.7. Chưa thử trực tiếp SketchUp. Tạo thùng tủ: bấm một trong bốn mặt đứng để chọn mặt trước, hậu lùi 17 mm ở phía đối diện."
+    },
+    {
+      "id": "wc_glass",
+      "name": "81ART Vách kính WC",
+      "version": "1.0.0",
+      "loader": "art81_wc_glass.rb",
+      "filename": "81ART_WC_Glass_v1.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.0.rbz",
+      "size": 3938,
+      "sha256": "1e705aae72cb288ffecfb0e97e6cd04f480b6597b30f76277706fa87e24830b8",
+      "min_core": "1.8.2",
+      "notes": "Vách thẳng và chữ L trái/phải, kính cố định hoặc cánh kính ở một đầu. Nhập cao, độ dày, rộng cánh và dài nhánh; bấm hai điểm trên sàn để đặt. Cánh dựng ở tư thế đóng, các tấm là Group riêng. Bản nền có tải lại nóng, mở lại SketchUp một lần sau khi cài."
     }
   ]
 }
