@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.9",
+      "version": "1.4.10",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.9.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.9.rbz",
-      "sha256": "67d653fc8811cc6ff5eb0daf2fab627d032f1ba4dedc50c5847fa7d876de7725",
-      "size": 39746,
+      "filename": "81ART_Tile_v1.4.10.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.10.rbz",
+      "sha256": "35397cb64cad8e3dc4d3d6da0e7024e10b0887c7f9ba6671afab9bd5d2226a82",
+      "size": 108859,
       "min_core": "1.8.2",
-      "notes": "Thêm tấm thăm trần 800×800, lỗ trong 600×600, dày 9 mm. Tùy chỉnh kích thước, bắt góc, xoay và chọn nắp đóng/mở. Cắt mặt trần phẳng, hỗ trợ tải nóng."
+      "notes": "Tấm thăm trần: bỏ tấm bao ngoài, nhập kích thước cửa thăm 600×600 mặc định, dày 9 mm, khung 10 mm mỗi cạnh. Nhận mặt ngang trong Group/Component riêng không khóa; cắt mặt phẳng, không cắt khối đặc hoặc chạm biên. Giữ tải nóng; chưa kiểm thử SketchUp native."
     },
     {
       "id": "unfillet",
