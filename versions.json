@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.0.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.0.2.rbz",
-      "sha256": "0cc4881bf8d22d56427785cacd01253ef92523afc980c3456e50160bd9b00beb",
-      "size": 12658,
-      "notes": "Rà soát: tìm mã Nesting chính xác, tránh nhầm các ID gần giống; quét tấm phẳng/dưới ngưỡng và hình học trực tiếp của tấm có nhóm con, đo diện tích theo scale thực, báo cụm mặt rời và kiểm tra đường dẫn đối tượng trước khi chọn. Kiểm tra cú pháp Ruby/JS và 15 kiểm thử mô phỏng. Cần Tools 1.8.7; mở lại SketchUp sau cập nhật. Chưa chạy SketchUp native.",
+      "filename": "81ART_Panel_Finder_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.1.0.rbz",
+      "sha256": "27b54107a0595d10e6f6408dd0f9b1f9b3a4e954ddc0e3db5c1a90219e8289f0",
+      "size": 17003,
+      "notes": "Nhóm mã ván màu trơn theo màu thực tế, nhóm trắng gần nhau; xem tấm theo mã, tự chọn mã chuẩn để gộp toàn model có Undo, bảo vệ nhóm khóa; không tự gộp vật liệu có map. Giữ tìm tấm lỗi. Hỗ trợ cập nhật nóng từ phiên bản 1.1.0 trở lên, lần nâng từ 1.0.2 cần mở lại SketchUp. 26 kiểm thử mô phỏng, chưa chạy SketchUp native.",
       "min_core": "1.8.7"
     }
   ]
