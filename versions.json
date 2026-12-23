@@ -317,14 +317,14 @@
     {
       "id": "wc_devices",
       "name": "81ART Thiết bị WC",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "loader": "art81_wc_devices.rb",
-      "filename": "81ART_Thiet_bi_WC_v1.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.1.rbz",
-      "size": 3859,
-      "sha256": "1ae6c52d0f3a3c72fb56ba567e3b0038ab8620660163d10b7e36c1454aa396dc",
+      "filename": "81ART_Thiet_bi_WC_v1.0.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.2.rbz",
+      "size": 4634,
+      "sha256": "daeacdd28664b5aac3856d35dc6ab0129fe012db7ebc9f74232959fa7240da88",
       "min_core": "1.8.2",
-      "notes": "Đặt thiết bị riêng lẻ hoặc theo bộ, lưu Component và nhập thư mục mẫu SKP cá nhân. Gói công cụ không phát hành model riêng."
+      "notes": "Căn thiết bị vào sàn, mặt bàn, tường hoặc trần; xem trước điểm đặt, giữ tùy chọn theo trục SKP. Đặt theo bộ tải từng mẫu theo lượt."
     }
   ]
 }
