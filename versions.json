@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.6",
+      "version": "1.4.7",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.6.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.6.rbz",
-      "sha256": "279267609b8d32a0ca5247b6dae6385774a961bcc423fe54b3acd3e70a0077a0",
-      "size": 37574,
+      "filename": "81ART_Tile_v1.4.7.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.7.rbz",
+      "sha256": "cfb8b3e3ef15ffc213d9c27a1ab64d312e1eb01aa791d27a10279e38281ca0b3",
+      "size": 38347,
       "min_core": "1.8.2",
-      "notes": "Gạch bao thư bắt một góc ô ngoài, nhận diện vùng gạch 81ART và cắt lớp gạch/ron ngay từ mặt trên. Hỗ trợ tải nóng."
+      "notes": "Thêm tùy chọn tạo mặt thu nước có khe lỗ hoa bằng mép trong ô phễu. Mặc định bật, đặt cùng gạch bao thư và cùng Undo. Hỗ trợ tải nóng."
     },
     {
       "id": "unfillet",
