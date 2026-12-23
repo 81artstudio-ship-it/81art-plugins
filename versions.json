@@ -317,14 +317,14 @@
     {
       "id": "wc_devices",
       "name": "81ART Thiết bị WC",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "loader": "art81_wc_devices.rb",
-      "filename": "81ART_Thiet_bi_WC_v1.0.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.2.rbz",
-      "size": 4634,
-      "sha256": "daeacdd28664b5aac3856d35dc6ab0129fe012db7ebc9f74232959fa7240da88",
+      "filename": "81ART_Thiet_bi_WC_v1.0.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.3.rbz",
+      "size": 5490,
+      "sha256": "7e905fc851f7107fa1d4c2b3e639dbe61c09d7c0abc58e776fde95926e153f4f",
       "min_core": "1.8.2",
-      "notes": "Căn thiết bị vào sàn, mặt bàn, tường hoặc trần; xem trước điểm đặt, giữ tùy chọn theo trục SKP. Đặt theo bộ tải từng mẫu theo lượt."
+      "notes": "Xem trước theo nét hình học thiết bị, mũi tên hướng và dấu điểm đặt. Mặc định bắt mép sau hoặc biên trái mặt áp tường; Tab đổi điểm bắt."
     }
   ]
 }
