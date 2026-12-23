@@ -317,14 +317,14 @@
     {
       "id": "wc_devices",
       "name": "81ART Thiết bị WC",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "loader": "art81_wc_devices.rb",
-      "filename": "81ART_Thiet_bi_WC_v1.0.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.4.rbz",
-      "size": 5882,
-      "sha256": "52071158f5b534e7157fa352d64ba9d8c2e2a4f417da3405506818ab9fdeb39c",
+      "filename": "81ART_Thiet_bi_WC_v1.0.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.5.rbz",
+      "size": 6283,
+      "sha256": "130a76af50ad6846bb7978d33d9989fe1e732437f71e1e8045d464cfbb05be34",
       "min_core": "1.8.2",
-      "notes": "Xem trước có mặt thiết bị và đúng phép đặt, mở rộng vùng hiển thị khi rê ra ngoài model. Mũi tên và điểm bắt luôn vẽ trên màn hình."
+      "notes": "Đặt thiết bị bằng hai điểm: chốt góc bắt trước, rê dọc cạnh để xem hướng rồi chốt đặt. Tab đổi góc, mũi tên xoay mẫu."
     }
   ]
 }
