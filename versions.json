@@ -317,13 +317,14 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.0.0",
-      "loader": "81art_panel_finder.rb",
-      "filename": "81ART-Tim-Tam-Loi-v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART-Tim-Tam-Loi-v1.0.0.rbz",
-      "sha256": "55e0579f93e733e6b65bfa7db2022d85d939711e140926c4ff5df00b58a53813",
-      "size": 11413,
-      "notes": "Tìm tấm theo tên Group/Component hoặc thông báo lỗi Nesting, duyệt nhóm lồng nhau, chọn và zoom tấm; quét dấu hiệu cạnh hở, cạnh rời, mặt nhỏ/mặt nghiêng. Plugin độc lập, không sửa hình học; chưa chạy thử native SketchUp. Kết quả quét là nghi vấn, không thay thế bộ kiểm tra của Nesting."
+      "version": "1.0.1",
+      "loader": "art81_panel_finder.rb",
+      "filename": "81ART_Panel_Finder_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.0.1.rbz",
+      "sha256": "e6971ac5ae96b41e7eebf998a2420c0abf07c56f8d4ccbdfd0918b35159668a8",
+      "size": 21753,
+      "notes": "Sửa tương thích trình quản lý Tools: chuẩn tên loader/RBZ, bổ sung contract và Runtime, đăng ký nút công cụ. Tìm tấm theo tên và quét hình học nghi vấn, không sửa hình học. Cần Tools 1.8.7; lưu model rồi mở lại SketchUp sau cài. Chưa thử trực tiếp native SketchUp.",
+      "min_core": "1.8.7"
     }
   ]
 }
