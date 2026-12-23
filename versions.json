@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.6",
+      "version": "1.8.7",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.6.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.6.rbz",
-      "sha256": "9e29a807755c6519197216aa03a73d0c8dbee96bef7163b1995ebca7e2fd7754",
-      "size": 119432,
-      "notes": "Thư viện SketchUp có cây thư mục đóng/mở, đường dẫn, chọn góc và xoay mẫu khi đặt. Hiện mẫu WC riêng đã nhập trong thư viện. Cần mở lại SketchUp sau khi cập nhật Tools."
+      "filename": "81ART_Tools_v1.8.7.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.7.rbz",
+      "sha256": "a7813afdec701a9d1238dd80b4276ba47d339c324c10fb57c376d25883b95034",
+      "size": 119337,
+      "notes": "Thư viện: nhớ thư mục gốc, quét lại khi mở, giữ cây thư mục và yêu thích; chọn mẫu SKP cho công cụ đặt đèn. Cần khởi động lại SketchUp sau cập nhật lõi."
     },
     {
       "id": "styles",
@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.0.rbz",
-      "sha256": "74d9ffbe52a7fad80939699f41cb6e313aae45d66544c4329902cbc9e0582ad1",
-      "size": 116324,
-      "min_core": "1.8.2",
-      "notes": "Đặt đèn liên tục từ mẫu Group/Component đã chọn hoặc file SKP thư viện; chọn tâm thủ công với mẫu trong model, tâm đáy mặc định với SKP, Tab đổi đáy/đỉnh, mũi tên xoay, preview khung, không khoét trần. Chưa kiểm thử SketchUp."
+      "filename": "81ART_Tile_v1.5.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.1.rbz",
+      "sha256": "ae3ade42b7065ea46fa4420f77574f3b6bd97f32d18574534c8a4d74186c3bdb",
+      "size": 42365,
+      "min_core": "1.8.7",
+      "notes": "Đặt đèn từ thư viện chung hoặc mẫu trong model. Nhớ kích thước khoét theo mẫu; lỗ tròn, chữ nhật hoặc không khoét. Một lần Undo cho đèn và lỗ; kiểm tra mã, chưa chạy thử trong SketchUp."
     },
     {
       "id": "unfillet",
