@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.0.rbz",
-      "sha256": "d4973837b9cc11e0953d59ecae10ae7601e703a76b8070f50e473672be51245d",
-      "size": 32782,
+      "filename": "81ART_Tile_v1.4.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.1.rbz",
+      "sha256": "03d833400b1f728d775731b2fb5f5f0bbdb5c062a719bacb5ae6d74b4bff852f",
+      "size": 34428,
       "min_core": "1.6.2",
-      "notes": "Chỉ dò mặt khi nhấp chuột, bỏ viền đỏ khi rê chuột. Không tải lại vật liệu mỗi lần chọn mặt. Dùng nút Cập nhật danh sách vật liệu khi cần. Cần Tools 1.6.2+. Khởi động lại SketchUp sau khi cài. Chưa thử trực tiếp trên SketchUp."
+      "notes": "Thêm gạch bao thư thoát sàn: bốn miếng dốc quanh ô phễu, mặc định 500×500 và 300×300 mm, chỉnh độ hạ, độ dày và góc xoay. Mở lại SketchUp sau khi cập nhật."
     },
     {
       "id": "unfillet",
