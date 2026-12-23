@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.7",
+      "version": "1.4.8",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.7.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.7.rbz",
-      "sha256": "cfb8b3e3ef15ffc213d9c27a1ab64d312e1eb01aa791d27a10279e38281ca0b3",
-      "size": 38347,
+      "filename": "81ART_Tile_v1.4.8.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.8.rbz",
+      "sha256": "d9d6512466a92a8f06143a3fade6e08793c9b0327dce5466bef123ebfc829fb3",
+      "size": 38568,
       "min_core": "1.8.2",
-      "notes": "Thêm tùy chọn tạo mặt thu nước có khe lỗ hoa bằng mép trong ô phễu. Mặc định bật, đặt cùng gạch bao thư và cùng Undo. Hỗ trợ tải nóng."
+      "notes": "Mặc định gạch ốp/lát âm 9 mm và mặt hoàn thiện bằng mặt chọn. Ron rộng 2 mm, thấp hơn mặt gạch 1 mm. Ẩn mặt nguồn để lộ ron, cùng Undo. Hỗ trợ tải nóng."
     },
     {
       "id": "unfillet",
