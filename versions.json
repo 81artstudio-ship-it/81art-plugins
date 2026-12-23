@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.15.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.15.rbz",
-      "size": 14933,
-      "sha256": "11dc3a4e1cc748b05303f46efb7ce2ed63a19e63fadb24f98b14d8872d141cf2",
+      "filename": "81ART_WC_Glass_v1.0.16.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.16.rbz",
+      "size": 15397,
+      "sha256": "d38e01c09c14b30117ea67b045574ce07c1f513fd6e867ba51ec43e8b90daef3",
       "min_core": "1.8.2",
-      "notes": "Bổ sung bát neo tường và vít cho mép kính cố định không viền; chỉnh tai nối trục bản lề và dựng viền liền theo góc. Hỗ trợ tải lại nóng."
+      "notes": "Sửa bản lề góc kính không viền: trục quay phía trong, hai má nối chung trục, cánh và phụ kiện xoay vào trong. Hỗ trợ tải lại nóng."
     }
   ]
 }
