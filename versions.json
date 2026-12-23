@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.5",
+      "version": "1.8.6",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.5.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.5.rbz",
-      "sha256": "1355ff0e4331820a6d8622cbbbbb0f1272a66a09c91647cf98cbedd7f96d4b11",
-      "size": 116443,
-      "notes": "Tích hợp bảng Đặt tên view/Scene: sửa tiền tố, số bắt đầu/số chữ số và tên riêng từng Scene, xem trước; hoặc tên tự do không đánh số. Giữ nút/ID chung và lệnh đánh nhanhKT. Chặn tên rỗng/trùng, nguồn thay đổi/đang xuất; giao dịch Undo và rollback. Không cập nhật camera/nội dung Scene. Đã thử SDK mô phỏng/Chromium/gói; chưa thử trực tiếp Windows. Lưu model và mở lại SketchUp sau cài."
+      "filename": "81ART_Tools_v1.8.6.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.6.rbz",
+      "sha256": "9e29a807755c6519197216aa03a73d0c8dbee96bef7163b1995ebca7e2fd7754",
+      "size": 119432,
+      "notes": "Thư viện SketchUp có cây thư mục đóng/mở, đường dẫn, chọn góc và xoay mẫu khi đặt. Hiện mẫu WC riêng đã nhập trong thư viện. Cần mở lại SketchUp sau khi cập nhật Tools."
     },
     {
       "id": "styles",
@@ -313,18 +313,6 @@
       "sha256": "61de32be6b8f19597f621ee3500403ca459a0d92a973907281d70ec8846f07cb",
       "min_core": "1.8.2",
       "notes": "Vách chữ L từ hai Line có tùy chọn Cửa hết đoạn, dùng một đoạn làm ô cửa và đoạn còn lại làm kính cố định. Hỗ trợ tải lại nóng."
-    },
-    {
-      "id": "wc_devices",
-      "name": "81ART Thiết bị WC",
-      "version": "1.0.5",
-      "loader": "art81_wc_devices.rb",
-      "filename": "81ART_Thiet_bi_WC_v1.0.5.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.5.rbz",
-      "size": 6283,
-      "sha256": "130a76af50ad6846bb7978d33d9989fe1e732437f71e1e8045d464cfbb05be34",
-      "min_core": "1.8.2",
-      "notes": "Đặt thiết bị bằng hai điểm: chốt góc bắt trước, rê dọc cạnh để xem hướng rồi chốt đặt. Tab đổi góc, mũi tên xoay mẫu."
     }
   ]
 }
