@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.8",
+      "version": "1.4.9",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.8.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.8.rbz",
-      "sha256": "d9d6512466a92a8f06143a3fade6e08793c9b0327dce5466bef123ebfc829fb3",
-      "size": 38568,
+      "filename": "81ART_Tile_v1.4.9.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.9.rbz",
+      "sha256": "67d653fc8811cc6ff5eb0daf2fab627d032f1ba4dedc50c5847fa7d876de7725",
+      "size": 39746,
       "min_core": "1.8.2",
-      "notes": "Mặc định gạch ốp/lát âm 9 mm và mặt hoàn thiện bằng mặt chọn. Ron rộng 2 mm, thấp hơn mặt gạch 1 mm. Ẩn mặt nguồn để lộ ron, cùng Undo. Hỗ trợ tải nóng."
+      "notes": "Thêm tấm thăm trần 800×800, lỗ trong 600×600, dày 9 mm. Tùy chỉnh kích thước, bắt góc, xoay và chọn nắp đóng/mở. Cắt mặt trần phẳng, hỗ trợ tải nóng."
     },
     {
       "id": "unfillet",
