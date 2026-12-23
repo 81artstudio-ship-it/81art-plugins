@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.3.rbz",
-      "sha256": "2770f6904192e344d86d68c93e733034e7dbb2b185c60a5cc827790576ab15cb",
-      "size": 43997,
+      "filename": "81ART_Tile_v1.5.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.4.rbz",
+      "sha256": "d723c7fd038674459d6a522249d7be6597f20f7b3e73d33951a19d59c8780ccd",
+      "size": 45455,
       "min_core": "1.8.7",
-      "notes": "Đặt đèn và khoét trần trong Group/Component lồng nhau bằng đường dẫn hình học, tự tách bản dùng chung trước khi khoét; giữ X/Y tại điểm bắt, báo lỗi không modal, một Undo. Kiểm tra cú pháp Ruby và mô phỏng Group; chưa chạy SketchUp."
+      "notes": "Sửa hoàn tác khoét đèn trên trần đặc Group/Component: Push/Pull theo chiều dày, xác định đúng mặt nắp và xác minh cạnh lỗ thực tế, báo lỗi trên canvas. Đã kiểm tra cú pháp Ruby và mô phỏng, chưa chạy trong SketchUp."
     },
     {
       "id": "unfillet",
