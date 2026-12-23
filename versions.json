@@ -317,14 +317,14 @@
     {
       "id": "wc_devices",
       "name": "81ART Thiết bị WC",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "loader": "art81_wc_devices.rb",
-      "filename": "81ART_Thiet_bi_WC_v1.0.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.3.rbz",
-      "size": 5490,
-      "sha256": "7e905fc851f7107fa1d4c2b3e639dbe61c09d7c0abc58e776fde95926e153f4f",
+      "filename": "81ART_Thiet_bi_WC_v1.0.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.4.rbz",
+      "size": 5882,
+      "sha256": "52071158f5b534e7157fa352d64ba9d8c2e2a4f417da3405506818ab9fdeb39c",
       "min_core": "1.8.2",
-      "notes": "Xem trước theo nét hình học thiết bị, mũi tên hướng và dấu điểm đặt. Mặc định bắt mép sau hoặc biên trái mặt áp tường; Tab đổi điểm bắt."
+      "notes": "Xem trước có mặt thiết bị và đúng phép đặt, mở rộng vùng hiển thị khi rê ra ngoài model. Mũi tên và điểm bắt luôn vẽ trên màn hình."
     }
   ]
 }
