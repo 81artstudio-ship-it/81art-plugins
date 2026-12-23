@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.1.rbz",
-      "sha256": "03d833400b1f728d775731b2fb5f5f0bbdb5c062a719bacb5ae6d74b4bff852f",
-      "size": 34428,
-      "min_core": "1.6.2",
-      "notes": "Thêm gạch bao thư thoát sàn: bốn miếng dốc quanh ô phễu, mặc định 500×500 và 300×300 mm, chỉnh độ hạ, độ dày và góc xoay. Mở lại SketchUp sau khi cập nhật."
+      "filename": "81ART_Tile_v1.4.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.2.rbz",
+      "sha256": "3770fcb1659929d0c59e05739d7c318c1df85b602712192949bc19bcbbd1c1fe",
+      "size": 34664,
+      "min_core": "1.8.2",
+      "notes": "Gạch bao thư mặc định 250×250 mm, ô phễu 150×150 mm. Thêm tải nóng từ phiên bản nền này; mở lại SketchUp một lần khi nâng từ bản cũ."
     },
     {
       "id": "unfillet",
