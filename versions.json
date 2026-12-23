@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.4.rbz",
-      "sha256": "d723c7fd038674459d6a522249d7be6597f20f7b3e73d33951a19d59c8780ccd",
-      "size": 45455,
+      "filename": "81ART_Tile_v1.5.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.5.rbz",
+      "sha256": "426054864ce976dfbbe31a45325900228aaa14b95b85594c4b48faf20af5588d",
+      "size": 46335,
       "min_core": "1.8.7",
-      "notes": "Sửa hoàn tác khoét đèn trên trần đặc Group/Component: Push/Pull theo chiều dày, xác định đúng mặt nắp và xác minh cạnh lỗ thực tế, báo lỗi trên canvas. Đã kiểm tra cú pháp Ruby và mô phỏng, chưa chạy trong SketchUp."
+      "notes": "Sửa chặn khoét đèn vì hình học trung gian ở xa: kiểm tra giao cắt theo thể tích lỗ tròn/chữ nhật thực tế thay vì toàn khối. Giữ bảo vệ khi có hình học cản trong lỗ. Kiểm tra cú pháp và 8 bài mô phỏng hình học; chưa chạy trong SketchUp."
     },
     {
       "id": "unfillet",
