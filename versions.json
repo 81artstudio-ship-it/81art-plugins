@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.1.rbz",
-      "sha256": "ae3ade42b7065ea46fa4420f77574f3b6bd97f32d18574534c8a4d74186c3bdb",
-      "size": 42365,
+      "filename": "81ART_Tile_v1.5.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.2.rbz",
+      "sha256": "ad1f5cdffc00ab906f4db4526340a7d417a7b61c2df244928aee1541846259c6",
+      "size": 43050,
       "min_core": "1.8.7",
-      "notes": "Đặt đèn từ thư viện chung hoặc mẫu trong model. Nhớ kích thước khoét theo mẫu; lỗ tròn, chữ nhật hoặc không khoét. Một lần Undo cho đèn và lỗ; kiểm tra mã, chưa chạy thử trong SketchUp."
+      "notes": "Đặt đèn tại giao điểm đường dóng: tách bắt điểm và dò mặt trần, giữ đúng tọa độ, dò quanh điểm bắt khi cần; lỗi khoét báo ở thanh trạng thái thay vì hộp thoại. Giữ các chế độ khoét và nạp lại nóng từ 1.5.1. Chưa kiểm thử trực tiếp SketchUp."
     },
     {
       "id": "unfillet",
