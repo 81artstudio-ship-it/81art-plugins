@@ -313,6 +313,17 @@
       "sha256": "61de32be6b8f19597f621ee3500403ca459a0d92a973907281d70ec8846f07cb",
       "min_core": "1.8.2",
       "notes": "Vách chữ L từ hai Line có tùy chọn Cửa hết đoạn, dùng một đoạn làm ô cửa và đoạn còn lại làm kính cố định. Hỗ trợ tải lại nóng."
+    },
+    {
+      "id": "panel_finder",
+      "name": "81ART Tìm tấm lỗi Nesting",
+      "version": "1.0.0",
+      "loader": "81art_panel_finder.rb",
+      "filename": "81ART-Tim-Tam-Loi-v1.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART-Tim-Tam-Loi-v1.0.0.rbz",
+      "sha256": "55e0579f93e733e6b65bfa7db2022d85d939711e140926c4ff5df00b58a53813",
+      "size": 11413,
+      "notes": "Tìm tấm theo tên Group/Component hoặc thông báo lỗi Nesting, duyệt nhóm lồng nhau, chọn và zoom tấm; quét dấu hiệu cạnh hở, cạnh rời, mặt nhỏ/mặt nghiêng. Plugin độc lập, không sửa hình học; chưa chạy thử native SketchUp. Kết quả quét là nghi vấn, không thay thế bộ kiểm tra của Nesting."
     }
   ]
 }
