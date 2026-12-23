@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.2.rbz",
-      "sha256": "ad1f5cdffc00ab906f4db4526340a7d417a7b61c2df244928aee1541846259c6",
-      "size": 43050,
+      "filename": "81ART_Tile_v1.5.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.3.rbz",
+      "sha256": "2770f6904192e344d86d68c93e733034e7dbb2b185c60a5cc827790576ab15cb",
+      "size": 43997,
       "min_core": "1.8.7",
-      "notes": "Đặt đèn tại giao điểm đường dóng: tách bắt điểm và dò mặt trần, giữ đúng tọa độ, dò quanh điểm bắt khi cần; lỗi khoét báo ở thanh trạng thái thay vì hộp thoại. Giữ các chế độ khoét và nạp lại nóng từ 1.5.1. Chưa kiểm thử trực tiếp SketchUp."
+      "notes": "Đặt đèn và khoét trần trong Group/Component lồng nhau bằng đường dẫn hình học, tự tách bản dùng chung trước khi khoét; giữ X/Y tại điểm bắt, báo lỗi không modal, một Undo. Kiểm tra cú pháp Ruby và mô phỏng Group; chưa chạy SketchUp."
     },
     {
       "id": "unfillet",
