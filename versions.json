@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.4.rbz",
-      "sha256": "7cda9e5ebbdf1aadfbe88efcd557f3ac702e461a1059a8f247622267b80bf60f",
-      "size": 35831,
+      "filename": "81ART_Tile_v1.4.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.5.rbz",
+      "sha256": "2f2233d21065f6b2fc61611c096559400a3cf493f840f035ff118f55a0d7e82f",
+      "size": 35944,
       "min_core": "1.8.2",
-      "notes": "Gạch bao thư tự cắt ô trên mặt sàn phẳng rồi đặt bốn miếng, giữ vật liệu mặt và Undo chung. Tải nóng từ bản hỗ trợ đang hoạt động."
+      "notes": "Đưa nút Tạo gạch lên hàng chọn mặt. Nhãn phiên bản lấy đúng bản đang chạy. Hỗ trợ tải nóng."
     },
     {
       "id": "unfillet",
