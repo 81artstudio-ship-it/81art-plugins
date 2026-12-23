@@ -305,14 +305,14 @@
     {
       "id": "wc_glass",
       "name": "81ART Vách kính WC",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "loader": "art81_wc_glass.rb",
-      "filename": "81ART_WC_Glass_v1.0.12.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.12.rbz",
-      "size": 13203,
-      "sha256": "5048a940924b2f37ce1149c3a6efc0bcf5bf4838be63895aa812b6491b3a0eee",
+      "filename": "81ART_WC_Glass_v1.0.13.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_WC_Glass_v1.0.13.rbz",
+      "size": 13772,
+      "sha256": "e05c924d801e533043cab928a85c29f7fffe753477da3fb012efb8a0a45e6307",
       "min_core": "1.8.2",
-      "notes": "Dựng vách theo 3 đoạn Line đã chọn. Cánh ở đoạn giữa, hai nhánh lấy góc và chiều dài riêng theo nét vẽ. Hỗ trợ tải lại nóng."
+      "notes": "Đồng bộ dựng theo nét vẽ: 1 đoạn cho vách thẳng hoặc walk-in, 2 đoạn cho vách chữ L viền đen hoặc không viền, 3 đoạn cho vách góc vát. Hỗ trợ tải lại nóng."
     }
   ]
 }
