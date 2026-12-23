@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.4.11",
+      "version": "1.5.0",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.4.11.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.4.11.rbz",
-      "sha256": "469f31d981dad12f7a20aacf641af8edd4fb4256940409f3daf7449a9b409705",
-      "size": 111957,
+      "filename": "81ART_Tile_v1.5.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.0.rbz",
+      "sha256": "74d9ffbe52a7fad80939699f41cb6e313aae45d66544c4329902cbc9e0582ad1",
+      "size": 116324,
       "min_core": "1.8.2",
-      "notes": "Tấm thăm trần: hỗ trợ cắt xuyên tấm đặc có hai mặt song song; tạo bốn thành lỗ, kiểm tra cạnh kín, hoàn tác nếu lỗi. Giữ Group và vật liệu. Chưa kiểm thử trực tiếp SketchUp."
+      "notes": "Đặt đèn liên tục từ mẫu Group/Component đã chọn hoặc file SKP thư viện; chọn tâm thủ công với mẫu trong model, tâm đáy mặc định với SKP, Tab đổi đáy/đỉnh, mũi tên xoay, preview khung, không khoét trần. Chưa kiểm thử SketchUp."
     },
     {
       "id": "unfillet",
