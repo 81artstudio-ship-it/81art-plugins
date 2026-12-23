@@ -313,6 +313,18 @@
       "sha256": "61de32be6b8f19597f621ee3500403ca459a0d92a973907281d70ec8846f07cb",
       "min_core": "1.8.2",
       "notes": "Vách chữ L từ hai Line có tùy chọn Cửa hết đoạn, dùng một đoạn làm ô cửa và đoạn còn lại làm kính cố định. Hỗ trợ tải lại nóng."
+    },
+    {
+      "id": "wc_devices",
+      "name": "81ART Thiết bị WC",
+      "version": "1.0.1",
+      "loader": "art81_wc_devices.rb",
+      "filename": "81ART_Thiet_bi_WC_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Thiet_bi_WC_v1.0.1.rbz",
+      "size": 3859,
+      "sha256": "1ae6c52d0f3a3c72fb56ba567e3b0038ab8620660163d10b7e36c1454aa396dc",
+      "min_core": "1.8.2",
+      "notes": "Đặt thiết bị riêng lẻ hoặc theo bộ, lưu Component và nhập thư mục mẫu SKP cá nhân. Gói công cụ không phát hành model riêng."
     }
   ]
 }
