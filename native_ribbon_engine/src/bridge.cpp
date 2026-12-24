@@ -1,0 +1,158 @@
+#include "bridge.h"
+#include <QtWidgets/QApplication>
+#include <QtWidgets/QMainWindow>
+#include <QtWidgets/QToolBar>
+#include <QtWidgets/QToolButton>
+#include <QtWidgets/QHBoxLayout>
+#include <QtWidgets/QVBoxLayout>
+#include <QtWidgets/QLabel>
+#include <QtWidgets/QLineEdit>
+#include <QtWidgets/QScrollArea>
+#include <QtWidgets/QScrollBar>
+#include <QtWidgets/QSizePolicy>
+#include <QtCore/QJsonDocument>
+#include <QtCore/QJsonObject>
+#include <QtCore/QJsonArray>
+#include <QtCore/QPointer>
+#include <QtCore/QQueue>
+#include <QtCore/QVector>
+#include <QtCore/QThread>
+#include <QtCore/QRegularExpression>
+#include <QtCore/QByteArray>
+#include <QtGui/QPixmap>
+#include <QtGui/QIcon>
+#include <cstring>
+
+namespace {
+constexpr int LIMIT = 2*1024*1024;
+constexpr auto NAME = "ART81_NativeRibbon_2026";
+QPointer<QMainWindow> host;
+QPointer<QToolBar> bar, firstBelow;
+QPointer<QWidget> panel, tabs, toolRow;
+QPointer<QLineEdit> search;
+QPointer<QHBoxLayout> tabLayout, toolLayout;
+QJsonObject catalog;
+QQueue<QByteArray> events;
+QString activeGroup = QStringLiteral("all");
+QByteArray status = "not attached";
+bool addedBreak = false;
+bool onUiThread() { return qApp && qApp->thread() == QThread::currentThread(); }
+int fail(const char* why) { status=why; return 0; }
+int writeBytes(const QByteArray& s,char* out,int cap) {
+    if(!out||cap<=s.size()) return -1;
+    std::memcpy(out,s.constData(),static_cast<size_t>(s.size()));out[s.size()]='\0';return s.size();
+}
+void queue(const QString& action,const QString& id={}) {
+    if(events.size()>=128) return;
+    QJsonObject value{{"action",action},{"id",id}};
+    events.enqueue(QJsonDocument(value).toJson(QJsonDocument::Compact));
+}
+void clear(QLayout* l) {
+    while(auto* i=l->takeAt(0)) { if(auto* w=i->widget()) w->deleteLater(); delete i; }
+}
+QToolButton* button(QString label,const QString& tip, QWidget* parent) {
+    auto* b=new QToolButton(parent);b->setText(label);b->setToolTip(tip);b->setAutoRaise(false);return b;
+}
+QString normalized(QString s) {
+    s=s.toCaseFolded().normalized(QString::NormalizationForm_D);s.remove(QRegularExpression("\\p{Mn}")); s.replace(QChar(0x0111),QChar('d'));return s;
+}
+bool isFavorite(const QString& id) {
+    for(auto f:catalog.value("favorites").toArray()) if(f.toString()==id) return true;return false;
+}
+QIcon iconFrom(const QString& src) {
+    constexpr auto prefix="data:image/png;base64,";
+    if(!src.startsWith(prefix)||src.size()>180000) return {};
+    const auto raw=QByteArray::fromBase64(src.mid(int(std::strlen(prefix))).toLatin1());
+    QPixmap pm;if(raw.size()>131072||!pm.loadFromData(raw,"PNG")||pm.width()>256||pm.height()>256)return {};
+    return QIcon(pm);
+}
+void renderTools() {
+    if(!toolLayout||!toolRow||!search)return;
+    clear(toolLayout); const QString query=normalized(search->text().trimmed());
+    const bool blocked=catalog.value("blocked").toBool(false);
+    for(const auto v:catalog.value("tools").toArray()){
+        const QJsonObject t=v.toObject();const QString id=t.value("id").toString(), group=t.value("group").toString(), label=t.value("label").toString(), tip=t.value("tooltip").toString();
+        if(id.isEmpty()||label.isEmpty()) continue;
+        if(query.isEmpty()) { if(activeGroup!="all" && (activeGroup=="favorites" ? !isFavorite(id) : group!=activeGroup))continue; }
+        else if(!normalized(label+" "+tip+" "+id).contains(query))continue;
+        auto* cmd=button(label,tip,toolRow);cmd->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);cmd->setIcon(iconFrom(t.value("icon").toString()));cmd->setIconSize(QSize(23,23));cmd->setEnabled(!blocked&&t.value("enabled").toBool(false));
+        QObject::connect(cmd,&QToolButton::clicked,panel,[id]{queue("invoke",id);});toolLayout->addWidget(cmd);
+        auto* fav=button(isFavorite(id)?QString::fromUtf8("★"):QString::fromUtf8("☆"),QString::fromUtf8("Yêu thích"),toolRow);
+        QObject::connect(fav,&QToolButton::clicked,panel,[id]{queue("favorite",id);});toolLayout->addWidget(fav);
+    }
+    toolLayout->addStretch();
+}
+void renderTabs() {
+    if(!tabLayout||!tabs)return;clear(tabLayout);
+    QVector<QPair<QString,QString>> groups={{"all",QString::fromUtf8("Tất cả")}};
+    for(const auto v:catalog.value("groups").toArray()) {const auto a=v.toArray();if(a.size()==2)groups.append({a[0].toString(),a[1].toString()});}
+    groups.append({"favorites",QString::fromUtf8("Yêu thích")});
+    for(const auto& g:groups){auto* b=button(g.second,g.second,tabs);b->setCheckable(true);b->setChecked(g.first==activeGroup);
+        QObject::connect(b,&QToolButton::clicked,panel,[key=g.first]{activeGroup=key;search->clear();queue("tab",key);renderTabs();renderTools();});tabLayout->addWidget(b);}
+    tabLayout->addStretch();
+}
+QMainWindow* findHost() {
+    QList<QMainWindow*> hits;
+    for(auto* w:QApplication::topLevelWidgets()){
+        auto* mw=qobject_cast<QMainWindow*>(w);
+        if(!mw||!mw->isVisible()||!mw->menuWidget()||!mw->centralWidget())continue;
+        if(!mw->windowTitle().contains("SketchUp",Qt::CaseInsensitive))continue;
+        bool hasTop=false;
+        for(auto* t:mw->findChildren<QToolBar*>(QString(),Qt::FindDirectChildrenOnly)){
+            if(mw->toolBarArea(t)==Qt::TopToolBarArea){hasTop=true;break;}}
+        if(hasTop)hits.append(mw);
+    }
+    return hits.size()==1?hits.first():nullptr;
+}
+void cleanup() {
+    if(host&&bar){
+        if(addedBreak&&firstBelow&&host->toolBarBreak(firstBelow))host->removeToolBarBreak(firstBelow);
+        host->removeToolBar(bar);bar->hide();bar->deleteLater();
+    }
+    bar=nullptr;host=nullptr;firstBelow=nullptr;panel=nullptr;tabs=nullptr;toolRow=nullptr;search=nullptr;tabLayout=nullptr;toolLayout=nullptr;addedBreak=false;events.clear();
+}
+}
+int art81_ribbon_attach(){
+    if(!onUiThread())return fail("not on the existing Qt GUI thread");
+    if(QByteArray(qVersion())!=QByteArray(QT_VERSION_STR))return fail("Qt runtime/build version mismatch");
+    if(bar)return 1;
+    auto* mw=findHost();if(!mw)return fail("unambiguous SketchUp QMainWindow not found");
+    if(mw->findChild<QToolBar*>(NAME,Qt::FindDirectChildrenOnly))return fail("ribbon name already in use");
+    QToolBar* anchor=nullptr;
+    for(auto* t:mw->findChildren<QToolBar*>(QString(),Qt::FindDirectChildrenOnly)) {
+        if(mw->toolBarArea(t)!=Qt::TopToolBarArea||!t->isVisible()||t->isFloating())continue;
+        if(!anchor||t->geometry().top()<anchor->geometry().top()||(t->geometry().top()==anchor->geometry().top()&&t->geometry().left()<anchor->geometry().left()))anchor=t;
+    }
+    if(!anchor)return fail("visible top toolbar anchor not found");
+    host=mw;firstBelow=anchor;bar=new QToolBar(QStringLiteral("81ART Ribbon"),mw);bar->setObjectName(NAME);
+    bar->setAllowedAreas(Qt::TopToolBarArea);bar->setMovable(false);bar->setFloatable(false);bar->setContextMenuPolicy(Qt::PreventContextMenu);
+    bar->setContentsMargins(0,0,0,0);bar->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);
+    panel=new QWidget(bar);panel->setObjectName("art81RibbonPanel");panel->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);panel->setFixedHeight(78);
+    panel->setStyleSheet("#art81RibbonPanel{background:#191a1e;color:#f4f4f7;} QLabel{color:#f4f4f7;} QToolButton{color:#f4f4f7;background:#25262c;border:1px solid #3b3d44;border-radius:4px;padding:4px;} QToolButton:checked{background:#49272d;border-bottom:2px solid #df3544;} QToolButton:hover{background:#383941;} QToolButton:disabled{color:#777982;} QLineEdit{color:#f4f4f7;background:#25262c;border:1px solid #555861;padding:4px;} QScrollArea{background:#191a1e;border:0;} QWidget#art81ToolRow{background:#191a1e;}");
+    auto* vertical=new QVBoxLayout(panel);vertical->setContentsMargins(7,4,7,4);vertical->setSpacing(3);
+    auto* top=new QHBoxLayout();top->setContentsMargins(0,0,0,0);top->setSpacing(4);vertical->addLayout(top);
+    auto* brand=new QLabel(QStringLiteral("81ART TOOLS"),panel);brand->setStyleSheet("color:#fff;background:#cf3448;border-radius:4px;padding:4px;font-weight:bold;");top->addWidget(brand);
+    tabs=new QWidget(panel);tabLayout=new QHBoxLayout(tabs);tabLayout->setContentsMargins(0,0,0,0);tabLayout->setSpacing(3);top->addWidget(tabs,1);
+    auto* settings=button(QString::fromUtf8("Tùy chỉnh"),QString::fromUtf8("Quản lý công cụ"),panel);QObject::connect(settings,&QToolButton::clicked,panel,[]{queue("manage");});top->addWidget(settings);
+    auto* refresh=button(QString::fromUtf8("↻"),QString::fromUtf8("Làm mới"),panel);QObject::connect(refresh,&QToolButton::clicked,panel,[]{queue("refresh");});top->addWidget(refresh);
+    auto* bottom=new QHBoxLayout();bottom->setContentsMargins(0,0,0,0);bottom->setSpacing(4);vertical->addLayout(bottom,1);
+    auto* scroll=new QScrollArea(panel);scroll->setWidgetResizable(true);scroll->setHorizontalScrollBarPolicy(Qt::ScrollBarAsNeeded);scroll->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    toolRow=new QWidget(scroll);toolRow->setObjectName("art81ToolRow");toolLayout=new QHBoxLayout(toolRow);toolLayout->setContentsMargins(0,0,0,0);toolLayout->setSpacing(3);scroll->setWidget(toolRow);bottom->addWidget(scroll,1);
+    search=new QLineEdit(panel);search->setPlaceholderText(QString::fromUtf8("Tìm công cụ…"));search->setMaximumWidth(152);QObject::connect(search,&QLineEdit::textChanged,panel,[](const QString&){renderTools();});bottom->addWidget(search);
+    bar->addWidget(panel);mw->insertToolBar(anchor,bar); // Native Qt layout places it under the existing menu, not over the viewport.
+    if(!mw->toolBarBreak(anchor)){mw->insertToolBarBreak(anchor);addedBreak=true;}
+    bar->show();if(mw->toolBarArea(bar)!=Qt::TopToolBarArea||bar->isFloating()){cleanup();return fail("Qt did not attach Ribbon to top area");}
+    QObject::connect(qApp,&QCoreApplication::aboutToQuit,bar,[]{cleanup();});
+    renderTabs();renderTools();status="attached; awaiting native geometry acceptance test";return 1;
+}
+int art81_ribbon_set_catalog(const char* utf8,int bytes){
+    if(!onUiThread()||!bar||!utf8||bytes<=0||bytes>LIMIT)return fail("invalid catalog request");
+    QJsonParseError err;const auto input=QJsonDocument::fromJson(QByteArray(utf8,bytes),&err);if(err.error!=QJsonParseError::NoError||!input.isObject())return fail("invalid JSON");
+    const auto data=input.object();if(!data.value("tools").isArray()||data.value("tools").toArray().size()>200||!data.value("groups").isArray()||data.value("groups").toArray().size()>20)return fail("invalid catalog shape");
+    catalog=data;const QString selected=catalog.value("tab").toString();if(!selected.isEmpty())activeGroup=selected;renderTabs();renderTools();return 1;
+}
+int art81_ribbon_poll(char* out,int cap){
+    if(!onUiThread()||!bar)return -1;if(events.isEmpty())return 0;const int n=writeBytes(events.head(),out,cap);if(n>0)events.dequeue();return n;
+}
+int art81_ribbon_detach(){if(!onUiThread())return fail("not on Qt GUI thread");cleanup();status="detached";return 1;}
+int art81_ribbon_status(char* out,int cap){return writeBytes(status,out,cap);}
