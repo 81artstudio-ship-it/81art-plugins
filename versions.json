@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.11",
+      "version": "1.8.12",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.11.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.11.rbz",
-      "sha256": "efdcca704159607b36c5681eb0f4a5d9e0c181e151d64a2a8cd148247e14fc2a",
-      "size": 208042,
-      "notes": "Bản thử nghiệm Native Ribbon Qt cố định có DLL Windows x64 đã biên dịch và test host Qt mô phỏng. Chỉ nạp trên SketchUp 2026 có Qt 6.8.3, kiểm tra phiên bản và SHA256 trước khi nạp, mở qua Ribbon 81ART, giữ toolbar cũ nếu không khớp; tự khôi phục sau khi bật thành công. Chưa kiểm thử SketchUp thật; 2022/2023 giữ native toolbar cũ. Cần khởi động lại."
+      "filename": "81ART_Tools_v1.8.12.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.12.rbz",
+      "sha256": "26097afca5a14c5752ae08748013545e4c98bd666e37a4bcf920482d0769fc6c",
+      "size": 248060,
+      "notes": "Workspace ghim cố định: 7 nhóm công việc, Yêu thích, 20 lệnh SketchUp gốc, plugin đang nạp, dùng lại dữ liệu bố cục. Dùng DLL Qt 6.8.3 thử nghiệm cũ trên Windows SketchUp 2026, giữ kiểm tra ABI/SHA và fallback native cũ, không thay DLL. Cần mở lại SketchUp. Chưa kiểm chứng native trên SketchUp thật."
     },
     {
       "id": "styles",
@@ -341,14 +341,14 @@
     {
       "id": "workspace",
       "name": "81ART Workspace",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "loader": "art81_workspace.rb",
-      "filename": "81ART_Workspace_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Workspace_v1.0.0.rbz",
-      "sha256": "87e853fdb589157b88d2d7c5d7be69d114a5584804782693eaab289048eec26d",
-      "size": 41177,
-      "min_core": "1.8.10",
-      "notes": "Thanh ngang Workspace thử nghiệm: 7 nhóm, yêu thích, 20 lệnh SketchUp gốc, danh mục plugin đang nạp, tìm không dấu, kéo thả đổi thứ tự, nhớ bố cục, mở cùng SketchUp tùy chọn, thu gọn. Giữ Ribbon/toolbar cũ. Cài lần đầu cần mở lại SketchUp; hỗ trợ nạp nóng các bản kế tiếp. Chưa thử native."
+      "filename": "81ART_Workspace_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Workspace_v1.1.0.rbz",
+      "sha256": "f93919f81279beb28e95cfa1f2d1a2dec6f8c02207ecbb5b506a6d2410a2cab6",
+      "size": 4688,
+      "min_core": "1.8.12",
+      "notes": "Thay Workspace nổi bằng nút mở Workspace cố định của Tools 1.8.12. Không mở cửa sổ nổi; nếu Qt không tương thích, dùng toolbar native cũ. Cập nhật Tools trước rồi mở lại SketchUp; hỗ trợ nạp nóng launcher."
     }
   ]
 }
