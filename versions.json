@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.13.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.13.rbz",
-      "sha256": "3f631ce290911360f136438a86cfdcf58751b3a422a7c6feb09b7ca9f7ba59d9",
-      "size": 277806,
-      "notes": "Sửa lỗi Workspace cố định báo Qt 6.9.1 khác DLL 6.8.3: thêm DLL Windows x64 biên dịch đúng Qt SDK 6.9.1, GitHub Actions Windows build và host mô phỏng PASS. Giữ DLL 6.8.3, tự chọn đúng Qt của SketchUp 2026 và kiểm tra SHA256, không bỏ guard. Nếu không tương thích giữ native cũ. Cần khởi động lại SketchUp; chưa thử trực tiếp host SketchUp."
+      "filename": "81ART_Tools_v1.8.14.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.14.rbz",
+      "sha256": "c22467405eb33f6a92886672f4aee7a4d6efff1d4d8ae9170a29df4920b9d74f",
+      "size": 281217,
+      "notes": "Qt 6.9.1: sửa lỗi nhận diện QMainWindow, hỗ trợ khung Qt lồng trong cửa sổ native và tạo top toolbar khi chưa có anchor. Xác minh nhận diện SketchUp; nếu không tìm thấy hoặc mơ hồ, báo số lượng cửa sổ để chẩn đoán, không ép gắn. Windows CI biên dịch và host mô phỏng mở rộng PASS. Giữ DLL 6.8.3 và kiểm tra hash/Qt. Chưa kiểm chứng trong SketchUp thật; cần khởi động lại."
     },
     {
       "id": "styles",
