@@ -7,7 +7,7 @@ on:
     inputs:
       qt_version:
         description: 'Exact Qt SDK version for compile test (not host compatibility certification)'
-        default: '6.8.3'
+        default: '6.9.1'
         required: true
         type: string
 permissions:
@@ -17,7 +17,7 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 18
     env:
-      QT_VERSION: ${{ inputs.qt_version || '6.8.3' }}
+      QT_VERSION: ${{ inputs.qt_version || '6.9.1' }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Validate requested Qt version
