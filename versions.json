@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.14.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.14.rbz",
-      "sha256": "c22467405eb33f6a92886672f4aee7a4d6efff1d4d8ae9170a29df4920b9d74f",
-      "size": 281217,
-      "notes": "Qt 6.9.1: sửa lỗi nhận diện QMainWindow, hỗ trợ khung Qt lồng trong cửa sổ native và tạo top toolbar khi chưa có anchor. Xác minh nhận diện SketchUp; nếu không tìm thấy hoặc mơ hồ, báo số lượng cửa sổ để chẩn đoán, không ép gắn. Windows CI biên dịch và host mô phỏng mở rộng PASS. Giữ DLL 6.8.3 và kiểm tra hash/Qt. Chưa kiểm chứng trong SketchUp thật; cần khởi động lại."
+      "filename": "81ART_Tools_v1.8.15.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.15.rbz",
+      "sha256": "2591585f94d98d86829c240672d76be215971bacebbe71fd8ac49d4a6a61760d",
+      "size": 276343,
+      "notes": "Thư viện SKP: lưu danh mục cục bộ theo thư mục gốc, tái sử dụng khi mở lại/kể cả khởi động lại SketchUp; ảnh xem trước lưu cục bộ. Làm mới thủ công, giữ danh mục cũ trong lúc cập nhật. Giữ nguyên Workspace native và các DLL. Lần đầu quét một lần; cần khởi động lại để nạp Tools."
     },
     {
       "id": "styles",
