@@ -10,9 +10,9 @@
       "loader": "art81_tools.rb",
       "filename": "81ART_Tools_v1.8.8.rbz",
       "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.8.rbz",
-      "sha256": "8833a31fbd75f27f423f46bf211bc92181594a02a5bd17dabe3c5741142a1d57",
-      "size": 127826,
-      "notes": "Ribbon 81ART: nhóm công cụ, tìm kiếm, yêu thích, tuỳ chỉnh hiển thị. Dùng danh mục lệnh và Runtime có sẵn. Giữ nguyên plugin con; cần khởi động lại SketchUp. Bản kiểm thử, chỉ phát hành sau nghiệm thu SketchUp native."
+      "sha256": "23d42a1b7bc3d87ce24c4d29b8e1ed94099f5fa3e8eddab79628b8fd0a51c4ca",
+      "size": 127834,
+      "notes": "Ribbon 81ART: nhóm công cụ, tìm kiếm, yêu thích, tuỳ chỉnh hiển thị. Dùng danh mục lệnh và Runtime có sẵn; tự đóng Ribbon khi cập nhật lõi. Giữ nguyên plugin con; cần khởi động lại SketchUp. Bản kiểm thử, chỉ phát hành sau nghiệm thu SketchUp native."
     },
     {
       "id": "styles",
