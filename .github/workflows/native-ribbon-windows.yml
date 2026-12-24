@@ -1,0 +1,61 @@
+name: Native Ribbon Windows compile (development only)
+on:
+  push:
+    branches: [native-ribbon-windows-ci]
+    paths: ['native_ribbon_engine/**', '.github/workflows/native-ribbon-windows.yml']
+  workflow_dispatch:
+    inputs:
+      qt_version:
+        description: 'Exact Qt SDK version for compile test (not host compatibility certification)'
+        default: '6.8.3'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  windows-native-smoke:
+    runs-on: windows-2022
+    timeout-minutes: 18
+    env:
+      QT_VERSION: ${{ inputs.qt_version || '6.8.3' }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate requested Qt version
+        shell: pwsh
+        run: |
+          if ($env:QT_VERSION -notmatch '^6\.\d{1,2}\.\d{1,2}$') { throw 'Invalid Qt version' }
+      - name: Install matching development SDK for smoke test
+        shell: pwsh
+        run: |
+          python -m pip install aqtinstall==3.3.0
+          if ($LASTEXITCODE -ne 0) { throw 'aqt install failed' }
+          python -m aqt install-qt windows desktop $env:QT_VERSION win64_msvc2022_64 -O "$env:RUNNER_TEMP/Qt"
+          if ($LASTEXITCODE -ne 0) { throw 'Qt SDK download failed' }
+          $qt = Join-Path "$env:RUNNER_TEMP/Qt" "$env:QT_VERSION/msvc2022_64"
+          if (-not (Test-Path "$qt/lib/cmake/Qt6/Qt6Config.cmake")) { throw 'Qt SDK path not found' }
+          "QT_ROOT=$qt" >> $env:GITHUB_ENV
+          "$qt/bin" >> $env:GITHUB_PATH
+          "QT_PLUGIN_PATH=$qt/plugins" >> $env:GITHUB_ENV
+      - name: Build native DLL and simulated native host tests
+        shell: pwsh
+        run: |
+          cmake -S native_ribbon_engine -B build/native -A x64 "-DART81_HOST_QT_VERSION=$env:QT_VERSION" "-DCMAKE_PREFIX_PATH=$env:QT_ROOT" -DBUILD_TESTING=ON
+          if ($LASTEXITCODE -ne 0) { throw 'CMake configure failed' }
+          cmake --build build/native --config Release --parallel
+          if ($LASTEXITCODE -ne 0) { throw 'Native compilation failed' }
+          ctest --test-dir build/native -C Release --output-on-failure
+          if ($LASTEXITCODE -ne 0) { throw 'Simulated host layout tests failed' }
+      - name: Write development artifact metadata
+        shell: pwsh
+        run: |
+          $dll = 'build/native/Release/art81_native_ribbon.dll'
+          if (-not (Test-Path $dll)) { throw 'DLL missing' }
+          New-Item -ItemType Directory -Force build/preview | Out-Null
+          Copy-Item $dll build/preview/
+          @{ qt_sdk=$env:QT_VERSION; sha256=(Get-FileHash -Algorithm SHA256 $dll).Hash.ToLower(); status='simulated_host_only_not_for_installation'; commit=$env:GITHUB_SHA } | ConvertTo-Json | Set-Content build/preview/build.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-ribbon-compile-preview-${{ env.QT_VERSION }}
+          path: build/preview/
+          if-no-files-found: error
+          retention-days: 7
