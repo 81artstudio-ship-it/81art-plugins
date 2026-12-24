@@ -8,9 +8,10 @@
 #include <QtCore/QDebug>
 #include <QtCore/QEvent>
 #include <cstring>
+#include <cstdio>
 int main(int argc,char** argv){
  QApplication app(argc,argv);QMainWindow w;w.setWindowTitle("SketchUp 2026 — simulated native host");w.menuBar()->addMenu("File");w.setCentralWidget(new QWidget);auto* old=w.addToolBar("Existing SketchUp toolbar");old->addAction("Existing action");w.resize(1280,720);w.show();app.processEvents();
- auto check=[](bool pass,const char* msg){if(!pass)qCritical()<<msg;return pass;};
+ auto check=[](bool pass,const char* msg){if(!pass){char detail[512]={};art81_ribbon_status(detail,512);std::fprintf(stderr,"FAIL: %s | %s\n",msg,detail);std::fflush(stderr);}return pass;};
  int failures=0;if(!check(art81_ribbon_attach()==1,"attach"))return 1;app.processEvents();
  auto* bar=w.findChild<QToolBar*>("ART81_NativeRibbon_2026");if(!check(bar!=nullptr,"native bar"))return 1;
  failures+=!check(!bar->isMovable()&&!bar->isFloatable()&&w.toolBarArea(bar)==Qt::TopToolBarArea,"lock and top dock");
@@ -32,7 +33,7 @@ int main(int argc,char** argv){
  art81_ribbon_detach();empty.hide();app.processEvents();QCoreApplication::sendPostedEvents(nullptr,QEvent::DeferredDelete);
  // Embedded Qt main window within a named native/Qt model-size wrapper.
  QWidget wrapper;wrapper.setWindowTitle("SketchUp 2026 — embedded");wrapper.resize(1100,700);
- auto* embedded=new QMainWindow(&wrapper);embedded->setGeometry(0,0,1100,700);embedded->setCentralWidget(new QWidget);
+ auto* embedded=new QMainWindow(&wrapper);embedded->setWindowFlags(Qt::Widget);embedded->setGeometry(0,0,1100,700);embedded->setCentralWidget(new QWidget);
  wrapper.show();embedded->show();app.processEvents();
  failures+=!check(art81_ribbon_attach()==1,"attach embedded main window");
  failures+=!check(embedded->findChild<QToolBar*>("ART81_NativeRibbon_2026")!=nullptr,"embedded dock");
