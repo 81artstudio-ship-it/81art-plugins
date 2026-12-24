@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.7",
+      "version": "1.8.8",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.7.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.7.rbz",
-      "sha256": "a7813afdec701a9d1238dd80b4276ba47d339c324c10fb57c376d25883b95034",
-      "size": 119337,
-      "notes": "Thư viện: nhớ thư mục gốc, quét lại khi mở, giữ cây thư mục và yêu thích; chọn mẫu SKP cho công cụ đặt đèn. Cần khởi động lại SketchUp sau cập nhật lõi."
+      "filename": "81ART_Tools_v1.8.8.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.8.rbz",
+      "sha256": "23d42a1b7bc3d87ce24c4d29b8e1ed94099f5fa3e8eddab79628b8fd0a51c4ca",
+      "size": 127834,
+      "notes": "Ribbon 81ART: nhóm công cụ, tìm kiếm, yêu thích, tuỳ chỉnh hiển thị. Dùng danh mục lệnh và Runtime có sẵn; tự đóng Ribbon khi cập nhật lõi. Giữ nguyên plugin con; cần khởi động lại SketchUp. Đã kiểm tra cấu trúc, manifest và logic mô phỏng; chưa kiểm thử trực tiếp trong SketchUp native."
     },
     {
       "id": "styles",
