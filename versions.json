@@ -329,14 +329,14 @@
     {
       "id": "electrical",
       "name": "81ART Điện – ổ cắm, công tắc, tủ điện",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.0.1.rbz",
-      "sha256": "a07103892492b5fbba39003cf9cbcea0d7b267125444638c1239b0ee801b3278",
-      "size": 11209,
+      "filename": "81ART_Electrical_v1.0.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.0.2.rbz",
+      "sha256": "1c7cf8cd3ac94ce6392f3e46e8d879c91f17c4d37ca25cf458af348b02eeadc7",
+      "size": 12790,
       "min_core": "1.8.7",
-      "notes": "Dùng kho SKP 81ART, nhớ mẫu và cao độ theo loại, chọn sàn, bám mặt tường, căn hàng 20 mm, đặt liên tục. Cài lần đầu hoặc nâng từ v1.0.0 cần mở lại SketchUp; hỗ trợ nạp nóng từ v1.0.1. Chưa chạy thử SketchUp native."
+      "notes": "Nhập trực tiếp Measurements: khoảng cách hoặc khoảng cách;cao độ (mm), Enter để đặt. Hiện số đo từ hai mép đoạn mặt tường, Tab đổi mốc, S bật/tắt căn hàng. Hỗ trợ nạp nóng từ v1.0.1; chưa thử SketchUp native."
     }
   ]
 }
