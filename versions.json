@@ -329,14 +329,14 @@
     {
       "id": "electrical",
       "name": "81ART Điện – ổ cắm, công tắc, tủ điện",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.0.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.0.2.rbz",
-      "sha256": "1c7cf8cd3ac94ce6392f3e46e8d879c91f17c4d37ca25cf458af348b02eeadc7",
-      "size": 12790,
+      "filename": "81ART_Electrical_v1.0.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.0.3.rbz",
+      "sha256": "5f571e6ef13e7ad0603a36f88828c55417f2af6a2c638e20e88604726e1b428d",
+      "size": 14414,
       "min_core": "1.8.7",
-      "notes": "Nhập trực tiếp Measurements: khoảng cách hoặc khoảng cách;cao độ (mm), Enter để đặt. Hiện số đo từ hai mép đoạn mặt tường, Tab đổi mốc, S bật/tắt căn hàng. Hỗ trợ nạp nóng từ v1.0.1; chưa thử SketchUp native."
+      "notes": "F lật mặt 180°, mũi tên xoay 90°, nhớ hướng và kiểu lắp theo từng file SKP sau khi đặt. Xem trước nét hình học phía trước, M đổi lắp nổi hoặc lắp âm (mặt trước nhô 5 mm, không khoét). Giữ nhập số trực tiếp, cập nhật nóng từ v1.0.1. Chưa chạy thử SketchUp native."
     }
   ]
 }
