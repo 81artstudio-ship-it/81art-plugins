@@ -325,6 +325,18 @@
       "size": 17003,
       "notes": "Nhóm mã ván màu trơn theo màu thực tế, nhóm trắng gần nhau; xem tấm theo mã, tự chọn mã chuẩn để gộp toàn model có Undo, bảo vệ nhóm khóa; không tự gộp vật liệu có map. Giữ tìm tấm lỗi. Hỗ trợ cập nhật nóng từ phiên bản 1.1.0 trở lên, lần nâng từ 1.0.2 cần mở lại SketchUp. 26 kiểm thử mô phỏng, chưa chạy SketchUp native.",
       "min_core": "1.8.7"
+    },
+    {
+      "id": "electrical",
+      "name": "81ART Điện – ổ cắm, công tắc, tủ điện",
+      "version": "1.0.1",
+      "loader": "art81_electrical.rb",
+      "filename": "81ART_Electrical_v1.0.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.0.1.rbz",
+      "sha256": "a07103892492b5fbba39003cf9cbcea0d7b267125444638c1239b0ee801b3278",
+      "size": 11209,
+      "min_core": "1.8.7",
+      "notes": "Dùng kho SKP 81ART, nhớ mẫu và cao độ theo loại, chọn sàn, bám mặt tường, căn hàng 20 mm, đặt liên tục. Cài lần đầu hoặc nâng từ v1.0.0 cần mở lại SketchUp; hỗ trợ nạp nóng từ v1.0.1. Chưa chạy thử SketchUp native."
     }
   ]
 }
