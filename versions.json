@@ -12,7 +12,7 @@
       "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.8.rbz",
       "sha256": "23d42a1b7bc3d87ce24c4d29b8e1ed94099f5fa3e8eddab79628b8fd0a51c4ca",
       "size": 127834,
-      "notes": "Ribbon 81ART: nhóm công cụ, tìm kiếm, yêu thích, tuỳ chỉnh hiển thị. Dùng danh mục lệnh và Runtime có sẵn; tự đóng Ribbon khi cập nhật lõi. Giữ nguyên plugin con; cần khởi động lại SketchUp. Bản kiểm thử, chỉ phát hành sau nghiệm thu SketchUp native."
+      "notes": "Ribbon 81ART: nhóm công cụ, tìm kiếm, yêu thích, tuỳ chỉnh hiển thị. Dùng danh mục lệnh và Runtime có sẵn; tự đóng Ribbon khi cập nhật lõi. Giữ nguyên plugin con; cần khởi động lại SketchUp. Đã kiểm tra cấu trúc, manifest và logic mô phỏng; chưa kiểm thử trực tiếp trong SketchUp native."
     },
     {
       "id": "styles",
