@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.7",
+      "version": "1.5.8",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.7.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.7.rbz",
-      "sha256": "bca434e400935361f450c7e60abf6c417cb2affb4560bfb63ef94b75df0584f6",
-      "size": 49507,
+      "filename": "81ART_Tile_v1.5.8.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.8.rbz",
+      "sha256": "dd33216230d2f2e6587751aea269ded3e88e36f73f0d8642b0af93187e1fc12b",
+      "size": 50150,
       "min_core": "1.8.7",
-      "notes": "Quạt hút: tự nhập rộng/dài mặt, sâu tổng, rộng/dài lỗ; nhớ kích thước lần trước. Mặc định 320×320×175, lỗ 250×250. Mô hình 3D, preview và lỗ đồng bộ kích thước; kiểm tra mép che; nạp nóng tương thích. Kiểm tra tĩnh và 1004 trường hợp công thức kích thước, chưa chạy Ruby/SketchUp native."
+      "notes": "Quạt hút: viền và vỏ âm liền khối, lưới đục lỗ vuông liền khối hơi âm, giấu cạnh chiều sâu lưới, làm mượt trục cánh; tránh hình học chồng nhau. Giữ kích thước tùy chỉnh, khoét trần và nạp nóng. Áp dụng cho quạt đặt mới. Kiểm tra tĩnh và 504 trường hợp công thức lưới; chưa chạy Ruby/SketchUp native."
     },
     {
       "id": "unfillet",
