@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.9",
+      "version": "1.8.10",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.9.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.9.rbz",
-      "sha256": "d9383677d4a3273d66400b0cf56ca244d997ae1a4ee0a2efcbdec083b323ddff",
-      "size": 168945,
-      "notes": "Ribbon native: thanh chọn nhóm và các thanh lệnh UI::Toolbar có thể ghim vào SketchUp, nhớ vị trí qua cơ chế gốc; mở nhóm bằng icon. Tìm kiếm/Tùy chỉnh vẫn mở bảng nổi. Không can thiệp Win32; cần khởi động lại SketchUp và kéo ghim từng thanh lần đầu. Chưa kiểm thử trực tiếp SketchUp native."
+      "filename": "81ART_Tools_v1.8.10.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.10.rbz",
+      "sha256": "8ec6aa57ef26f5557c29e7a3619d65af438ee360d58e31a4baef5266a4ab8be6",
+      "size": 175078,
+      "notes": "Thử nghiệm ghim Ribbon HTML vào vùng trống dành riêng trên Windows SketchUp 2022/2023/2026, có kiểm tra DPI và viewport; cần kéo thanh vùng ghim vào hàng riêng lần đầu mỗi phiên. Native Ribbon giữ nguyên, không reparent cửa sổ SketchUp; chưa kiểm thử SketchUp thật. Cần khởi động lại."
     },
     {
       "id": "styles",
