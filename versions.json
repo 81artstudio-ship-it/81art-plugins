@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.10",
+      "version": "1.8.11",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.10.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.10.rbz",
-      "sha256": "8ec6aa57ef26f5557c29e7a3619d65af438ee360d58e31a4baef5266a4ab8be6",
-      "size": 175078,
-      "notes": "Thử nghiệm ghim Ribbon HTML vào vùng trống dành riêng trên Windows SketchUp 2022/2023/2026, có kiểm tra DPI và viewport; cần kéo thanh vùng ghim vào hàng riêng lần đầu mỗi phiên. Native Ribbon giữ nguyên, không reparent cửa sổ SketchUp; chưa kiểm thử SketchUp thật. Cần khởi động lại."
+      "filename": "81ART_Tools_v1.8.11.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.11.rbz",
+      "sha256": "efdcca704159607b36c5681eb0f4a5d9e0c181e151d64a2a8cd148247e14fc2a",
+      "size": 208042,
+      "notes": "Bản thử nghiệm Native Ribbon Qt cố định có DLL Windows x64 đã biên dịch và test host Qt mô phỏng. Chỉ nạp trên SketchUp 2026 có Qt 6.8.3, kiểm tra phiên bản và SHA256 trước khi nạp, mở qua Ribbon 81ART, giữ toolbar cũ nếu không khớp; tự khôi phục sau khi bật thành công. Chưa kiểm thử SketchUp thật; 2022/2023 giữ native toolbar cũ. Cần khởi động lại."
     },
     {
       "id": "styles",
