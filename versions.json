@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.16",
+      "version": "1.8.17",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.16.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.16.rbz",
-      "sha256": "5ff41d868601cbc2d8256bd6dc1c95262a2eb595126571a0ab7069628ee2f74b",
-      "size": 285878,
-      "notes": "Workspace native Windows SketchUp 2026: bỏ thanh cuộn ngang che nút, thêm nút trái/phải và cuộn con lăn; chọn lệnh plugin ngoài đã nạp; phân nhóm, đổi thứ tự và lưu bố cục cá nhân. Giữ nguyên thư viện SKP và dữ liệu cũ. DLL Qt 6.8.3/6.9.1 qua kiểm thử mô phỏng; cần khởi động lại SketchUp."
+      "filename": "81ART_Tools_v1.8.17.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.17.rbz",
+      "sha256": "bd0ee44a49402a179490d19223cfac78f532206c07d9ab23104787caee3c1b4d",
+      "size": 290360,
+      "notes": "Workspace native Windows SketchUp 2026: nền đen toàn bộ hai hàng kể cả vùng trống; nút ▲ thu gọn (chỉ hiện hàng tab), ▼ mở rộng; tự nhớ trạng thái. Giữ toàn bộ phân nhóm, thứ tự, plugin ngoài và thư viện SKP v1.8.16. DLL Qt 6.8.3/6.9.1 qua kiểm thử mô phỏng; cần khởi động lại SketchUp."
     },
     {
       "id": "styles",
