@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "art81.fengshui",
+  "loader": "art81_fengshui.rb",
+  "version": "0.1.0",
+  "runtime_api": 1,
+  "min_core": "1.8.22",
+  "entry_files": ["art81_fengshui/main.rb"],
+  "capabilities": ["ui", "model", "storage"]
+}

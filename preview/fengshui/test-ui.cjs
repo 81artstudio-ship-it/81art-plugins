@@ -1,0 +1,17 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict'),path=require('path');
+const base=path.join(__dirname,'source/art81_fengshui');
+const html=fs.readFileSync(base+'/index.html','utf8');
+const nodes={};for(const id of html.matchAll(/\bid="([^"]+)"/g))nodes[id[1]]={value:'',disabled:false,textContent:'',innerHTML:'',addEventListener(t,fn){this.input=fn;}};
+Object.assign(nodes.year,{value:'1985'});nodes.sex.value='male';nodes.north.value='0';nodes.house.value='73';nodes.diameter.value='12000';nodes.targetType.value='Cửa chính';
+const calls=[];const sandbox={window:{FengCore:require(base+'/core.js'),sketchup:{pick:(...args)=>calls.push(['pick',...args]),place:a=>calls.push(['place',JSON.parse(a)]),export:a=>calls.push(['export',a])}},document:{getElementById:id=>nodes[id]},console};
+vm.createContext(sandbox);vm.runInContext(fs.readFileSync(base+'/ui.js','utf8'),sandbox);
+assert.ok(nodes.summary.innerHTML.includes('Ngũ Quỷ'));assert.ok(nodes.wheel.innerHTML.includes('Giáp'));assert.equal(nodes.place.disabled,true);
+nodes.center.onclick();assert.deepEqual(calls.pop(),['pick','center']);sandbox.window.receivePick({mode:'center',point:[0,0,0]});assert.equal(nodes.place.disabled,false);
+sandbox.window.receivePick({mode:'north',dx:1,dy:0});assert.equal(nodes.north.value,'90.000');
+sandbox.window.receivePick({mode:'house',dx:1,dy:0});assert.equal(nodes.house.value,'0.000');
+sandbox.window.receivePick({mode:'target',dx:0,dy:1});assert.equal(nodes.target.value,'270.000');
+nodes.north.value='0';nodes.north.input();assert.equal(nodes.house.value,'90.000');assert.equal(nodes.target.value,'0.000');
+nodes.place.onclick();const [action,data]=calls.pop();assert.equal(action,'place');assert.equal(data.north,0);assert.equal(data.house,90);assert.equal(data.sectors.length,8);
+nodes.export.onclick();const [action2,svg]=calls.pop();assert.equal(action2,'export');assert.ok(svg.startsWith('<svg '));fs.writeFileSync(path.join(__dirname,'wheel-check.svg'),svg);
+nodes.year.value='190.5';nodes.year.input();assert.equal(nodes.place.disabled,true);assert.equal(nodes.wheel.textContent,'');assert.ok(nodes.error.textContent);
+console.log('PASS: simulated DOM, center gating, bearing recalculation, place/export callbacks, validation.');
