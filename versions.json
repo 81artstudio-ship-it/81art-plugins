@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.10",
+      "version": "1.5.11",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.10.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.10.rbz",
-      "sha256": "fc965f1c2c0a707ed985bbaca9aedc5bae9e6c570490ca709881dabf3f675e6d",
-      "size": 51107,
+      "filename": "81ART_Tile_v1.5.11.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.11.rbz",
+      "sha256": "22a5445dfe1abbd2be774a7f08e9a3e0726c1e6f12e41969e1790c6b2e7ceaa1",
+      "size": 151349,
       "min_core": "1.8.7",
-      "notes": "Thêm Gạch thẻ Stripe Blue: chọn nhanh thanh đứng 12×92 mm, ron 2 mm, dày 8 mm, màu xanh tham khảo; giữ mốc, hỗ trợ tự nhập kích thước và góc. Giữ giới hạn mosaic 800 viên 3D/1.200 viên 2D/lần. Đã kiểm tra Ruby/DOM, chưa thử SketchUp Windows."
+      "notes": "Chuyển giao diện Đặt đèn trần sang 81ART Điện 1.1.1 qua Runtime service dùng chung; vẫn giữ nguyên lõi chọn mẫu/khoét lỗ và Quạt hút. Nếu Điện chưa nạp 1.1.1, nút Đặt đèn cũ vẫn hiện. Giữ tính năng Stripe Blue và các công cụ gạch. Đã kiểm tra cú pháp Ruby, giao diện và bộ kiểm tra RBZ 81ART; chưa thử SketchUp thật."
     },
     {
       "id": "unfillet",
@@ -329,14 +329,14 @@
     {
       "id": "electrical",
       "name": "81ART Điện – thiết bị điện & ray đèn nam châm",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.0.rbz",
-      "sha256": "29ee87420d1a188cfb67853c653f13001aca591c6379b8ab254f88c6edc32892",
-      "size": 72037,
+      "filename": "81ART_Electrical_v1.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.1.rbz",
+      "sha256": "395829cd1fdee289677174521e8b18d2f0bf5b81aa5781c03d542fe5fec1e27a",
+      "size": 74464,
       "min_core": "1.8.7",
-      "notes": "Thêm tab Ray đèn nam châm: ray âm/nổi/thả, tiết diện 63×47 mm (thân 31, lòng 22, dày 2, cánh 11,9), chỉnh kích thước/màu, vẽ điểm hoặc cạnh, I/L/U/O/góc xiên nối vát, nhập chiều dài, đèn lưới/thanh/rọi/thả tự bám tim ray, thống kê mét dài/phụ kiện ước tính. Giữ nguyên công cụ điện cũ và thư viện SKP. Không khoét trần; mẫu đèn/tiết diện minh họa, không phải bản gia công. Đã qua kiểm thử Ruby, hình học, mô phỏng model/DOM và bộ kiểm tra RBZ 81ART; chưa thử SketchUp thật 2022/2023/2026. Lưu model và mở lại SketchUp sau khi cập nhật."
+      "notes": "Tab Đèn & ray bổ sung Đặt đèn trần từ mẫu SKP, giữ nguyên công cụ đặt/khoét lỗ tròn/chữ nhật của Gạch qua dịch vụ chung (cần Gạch 1.5.11+). Giữ nguyên ray nam châm âm/nổi/thả, đặt module, thống kê và toàn bộ thiết bị điện cũ. Cập nhật cả Gạch và Điện, mở lại SketchUp. Đã kiểm thử Runtime, Ruby, DOM, RBZ; chưa thử SketchUp thật."
     },
     {
       "id": "workspace",
