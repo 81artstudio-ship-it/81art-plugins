@@ -329,14 +329,14 @@
     {
       "id": "electrical",
       "name": "81ART Điện – thiết bị điện & ray đèn nam châm",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.1.rbz",
-      "sha256": "395829cd1fdee289677174521e8b18d2f0bf5b81aa5781c03d542fe5fec1e27a",
-      "size": 74464,
+      "filename": "81ART_Electrical_v1.1.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.2.rbz",
+      "sha256": "24024a398831f1762dcc5a15e5c34b1f06e7883f0a53418ea64a805852302835",
+      "size": 90986,
       "min_core": "1.8.7",
-      "notes": "Tab Đèn & ray bổ sung Đặt đèn trần từ mẫu SKP, giữ nguyên công cụ đặt/khoét lỗ tròn/chữ nhật của Gạch qua dịch vụ chung (cần Gạch 1.5.11+). Giữ nguyên ray nam châm âm/nổi/thả, đặt module, thống kê và toàn bộ thiết bị điện cũ. Cập nhật cả Gạch và Điện, mở lại SketchUp. Đã kiểm thử Runtime, Ruby, DOM, RBZ; chưa thử SketchUp thật."
+      "notes": "Ray âm trần: thêm tùy chọn khoét sau khi dựng (bấm chọn mặt dưới trần) và khoét ray đã tạo. Khoét theo thân 31 mm + khe 1 mm mỗi bên = 33 mm mặc định, không khoét cánh; khe chỉnh 0–10 mm. Hỗ trợ biên I/L/U/O/góc xiên trên một mặt ngang hoặc tấm kín đơn giản; giữ phần giữa ray kín. Chặn mặt sai cao độ, mép/lỗ cũ, trần khóa/dùng chung hoặc hình học phức tạp; Undo riêng, lỗi khoét không làm mất ray. Ray nổi/thả không khoét. Giữ đặt đèn trần (Gạch 1.5.11+) và các công cụ điện. Đã kiểm tra Ruby, hình học, mô phỏng tấm trần, DOM và RBZ; chưa thử SketchUp thật, nên thử trên bản sao model. Cần khởi động lại SketchUp."
     },
     {
       "id": "workspace",
