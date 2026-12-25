@@ -43,6 +43,25 @@ int main(int argc,char** argv){
  collapse->click();app.processEvents();app.processEvents();failures+=!check(bottom->isVisible()&&bar->height()>=expanded,"expand restores tool row");
  failures+=!check(art81_ribbon_poll(event,4096)>0&&QJsonDocument::fromJson(event).object().value("id")=="no","expand event persists");
  }
+ // Exercise the icon-only mode independently from collapsed row mode, with a
+ // missing icon that must still render a recognizable, clickable monogram.
+ failures+=!check(art81_ribbon_set_catalog(data,int(strlen(data)))==1,"restore one tool");
+ app.processEvents();QCoreApplication::sendPostedEvents(nullptr,QEvent::DeferredDelete);app.processEvents();
+ auto* icons=bar->findChild<QToolButton*>("art81IconOnly");auto* nameButton=bar->findChild<QToolButton*>("art81Command");
+ failures+=!check(icons&&nameButton,"icon-only toggle and named command");
+ if(icons&&nameButton){const int wide=nameButton->width();icons->click();app.processEvents();QCoreApplication::sendPostedEvents(nullptr,QEvent::DeferredDelete);app.processEvents();
+ auto* tiny=bar->findChild<QToolButton*>("art81Command");
+ failures+=!check(tiny&&tiny->toolButtonStyle()==Qt::ToolButtonIconOnly&&!tiny->icon().isNull()&&tiny->width()<wide&&tiny->toolTip().contains("Library"),"compact command keeps fallback icon and full tooltip");
+ failures+=!check(bar->findChildren<QToolButton*>("art81FavoriteButton").isEmpty(),"icon-only removes separate favorite buttons");
+ char event[4096]={};failures+=!check(art81_ribbon_poll(event,4096)>0&&QJsonDocument::fromJson(event).object().value("action")=="icons_only"&&QJsonDocument::fromJson(event).object().value("id")=="yes","icon-only preference event");
+ const char* savedIcons="{\"tools\":[{\"id\":\"builtin.library\",\"label\":\"Library\",\"group\":\"library\",\"enabled\":true}],\"groups\":[[\"library\",\"Library\"]],\"tab\":\"library\",\"icons_only\":true}";
+ failures+=!check(art81_ribbon_set_catalog(savedIcons,int(strlen(savedIcons)))==1,"saved icons-only catalog");
+ app.processEvents();failures+=!check(icons->isChecked(),"catalog preserves icon-only toggle");
+ icons->click();app.processEvents();QCoreApplication::sendPostedEvents(nullptr,QEvent::DeferredDelete);app.processEvents();
+ auto* normal=bar->findChild<QToolButton*>("art81Command");
+ failures+=!check(normal&&normal->toolButtonStyle()==Qt::ToolButtonTextBesideIcon&&bar->findChild<QToolButton*>("art81FavoriteButton"),"names and favorite buttons restored");
+ failures+=!check(art81_ribbon_poll(event,4096)>0&&QJsonDocument::fromJson(event).object().value("id")=="no","names preference event");
+ }
  QJsonArray many;for(int i=0;i<60;++i)many.append(QJsonObject{{"id",QString("external.%1").arg(i)},{"label",QString("External tool number %1").arg(i)},{"group","external"},{"enabled",true}});
  auto payload=QJsonDocument(QJsonObject{{"tools",many},{"groups",QJsonArray{QJsonArray{"external","External plugins"}}},{"tab","external"}}).toJson(QJsonDocument::Compact);
  failures+=!check(art81_ribbon_set_catalog(payload.constData(),payload.size())==1,"external catalog with overflow");
