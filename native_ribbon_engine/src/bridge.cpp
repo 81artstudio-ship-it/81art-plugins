@@ -24,6 +24,9 @@
 #include <QtGui/QWheelEvent>
 #include <QtGui/QPalette>
 #include <QtGui/QColor>
+#include <QtGui/QPainter>
+#include <QtGui/QImageReader>
+#include <QtCore/QBuffer>
 #include <QtCore/QSignalBlocker>
 #include <QtCore/QTimer>
 #include <QtWidgets/QLayout>
@@ -40,7 +43,8 @@ constexpr auto NAME = "ART81_NativeRibbon_2026";
 QPointer<QMainWindow> host;
 QPointer<QToolBar> bar, firstBelow;
 QPointer<QWidget> panel, tabs, toolRow, bottomRow;
-QPointer<QToolButton> compactButton;
+QPointer<QToolButton> compactButton, iconOnlyButton;
+bool iconsOnly=false;
 QPointer<QLineEdit> search;
 QPointer<QHBoxLayout> tabLayout, toolLayout;
 QPointer<QScrollArea> tabScroll, toolScroll;
@@ -124,11 +128,38 @@ bool isFavorite(const QString& id) {
     for(auto f:catalog.value("favorites").toArray()) if(f.toString()==id) return true;return false;
 }
 QIcon iconFrom(const QString& src) {
-    constexpr auto prefix="data:image/png;base64,";
-    if(!src.startsWith(prefix)||src.size()>180000) return {};
-    const auto raw=QByteArray::fromBase64(src.mid(int(std::strlen(prefix))).toLatin1());
-    QPixmap pm;if(raw.size()>131072||!pm.loadFromData(raw,"PNG")||pm.width()>256||pm.height()>256)return {};
-    return QIcon(pm);
+    // Only in-memory image data; never load arbitrary paths/URLs in the bridge.
+    if(src.size()>180000)return {};
+    const auto at=src.indexOf(QStringLiteral(";base64,"));
+    if(at<0||!src.startsWith("data:image/"))return {};
+    const auto type=src.mid(11,at-11);
+    QByteArray format;
+    if(type=="png")format="PNG";else if(type=="svg+xml")format="SVG";
+    else if(type=="jpeg")format="JPEG";else if(type=="bmp")format="BMP";else if(type=="gif")format="GIF";else return {};
+    QByteArray raw=QByteArray::fromBase64(src.mid(at+8).toLatin1());
+    if(raw.isEmpty()||raw.size()>131072)return {};
+    QBuffer buffer(&raw);if(!buffer.open(QIODevice::ReadOnly))return {};
+    QImageReader reader(&buffer,format);const auto size=reader.size();
+    const int maxSide=format=="SVG"?2048:256;
+    if(!size.isValid()||size.width()>maxSide||size.height()>maxSide)return {};
+    if(format=="SVG")reader.setScaledSize(size.scaled(32,32,Qt::KeepAspectRatio));
+    const auto image=reader.read();if(image.isNull()||image.width()>256||image.height()>256)return {};
+    return QIcon(QPixmap::fromImage(image));
+}
+QIcon monogramIcon(const QString& label) {
+    // No missing or unsupported icons become invisible in icon-only mode.
+    QPixmap pm(32,32);pm.fill(Qt::transparent);QPainter p(&pm);
+    p.setRenderHint(QPainter::Antialiasing);p.setPen(QColor("#696b72"));p.setBrush(QColor("#292b32"));p.drawRoundedRect(QRectF(2,2,28,28),5,5);
+    QString initials;const auto words=label.simplified().split(' ',Qt::SkipEmptyParts);
+    if(words.size()>=2)initials=words[0].left(1)+words[1].left(1);else initials=label.left(2);
+    QFont font=p.font();font.setPixelSize(12);font.setBold(true);p.setFont(font);p.setPen(QColor("#f4a0a8"));p.drawText(QRect(0,0,32,32),Qt::AlignCenter,initials.toUpper());p.end();return QIcon(pm);
+}
+void setIconOnly(bool enabled) {
+    iconsOnly=enabled;
+    if(!iconOnlyButton)return;
+    const QSignalBlocker blocker(iconOnlyButton);iconOnlyButton->setChecked(enabled);
+    iconOnlyButton->setText(enabled?QString::fromUtf8("Hiện tên"):QString::fromUtf8("Chỉ icon"));
+    iconOnlyButton->setToolTip(enabled?QString::fromUtf8("Hiện icon và tên công cụ"):QString::fromUtf8("Chỉ hiện icon công cụ"));
 }
 void setCompact(bool compact) {
     if(!panel||!bottomRow||!compactButton)return;
@@ -150,10 +181,18 @@ void renderTools() {
         if(id.isEmpty()||label.isEmpty()) continue;
         if(query.isEmpty()) { if(activeGroup!="all" && (activeGroup=="favorites" ? !isFavorite(id) : group!=activeGroup))continue; }
         else if(!normalized(label+" "+tip+" "+id).contains(query))continue;
-        auto* cmd=button(label,tip,toolRow);cmd->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);cmd->setIcon(iconFrom(t.value("icon").toString()));cmd->setIconSize(QSize(23,23));cmd->setMinimumHeight(32);cmd->setEnabled(!blocked&&t.value("enabled").toBool(false));
+        QString fullTip=label;if(!tip.isEmpty()&&tip!=label)fullTip+="\n"+tip;
+        if(iconsOnly)fullTip+=QString::fromUtf8("\nChuột phải: thêm/bỏ yêu thích");
+        auto* cmd=button(label,fullTip,toolRow);cmd->setObjectName("art81Command");cmd->setProperty("toolId",id);cmd->setAccessibleName(label);
+        auto image=iconFrom(t.value("preferred_icon").toString());if(image.isNull())image=iconFrom(t.value("icon").toString());
+        if(image.isNull()&&iconsOnly)image=monogramIcon(label);
+        cmd->setToolButtonStyle(iconsOnly?Qt::ToolButtonIconOnly:Qt::ToolButtonTextBesideIcon);cmd->setIcon(image);cmd->setIconSize(QSize(23,23));cmd->setMinimumHeight(34);
+        cmd->setProperty("art81Active",t.value("checked").toBool(false));cmd->setProperty("art81Favorite",iconsOnly&&isFavorite(id));
+        cmd->setEnabled(!blocked&&t.value("enabled").toBool(false));
+        if(iconsOnly){cmd->setFixedWidth(34);cmd->setContextMenuPolicy(Qt::CustomContextMenu);QObject::connect(cmd,&QToolButton::customContextMenuRequested,panel,[id](const QPoint&){queue("favorite",id);});}
         QObject::connect(cmd,&QToolButton::clicked,panel,[id]{queue("invoke",id);});toolLayout->addWidget(cmd);
-        auto* fav=button(isFavorite(id)?QString::fromUtf8("★"):QString::fromUtf8("☆"),QString::fromUtf8("Yêu thích"),toolRow);
-        fav->setMinimumHeight(32);QObject::connect(fav,&QToolButton::clicked,panel,[id]{queue("favorite",id);});toolLayout->addWidget(fav);
+        if(!iconsOnly){auto* fav=button(isFavorite(id)?QString::fromUtf8("★"):QString::fromUtf8("☆"),QString::fromUtf8("Yêu thích"),toolRow);
+        fav->setObjectName("art81FavoriteButton");fav->setMinimumHeight(32);QObject::connect(fav,&QToolButton::clicked,panel,[id]{queue("favorite",id);});toolLayout->addWidget(fav);}
     }
     toolLayout->addStretch();toolLayout->activate();toolRow->updateGeometry();
     if(toolScroll)toolScroll->horizontalScrollBar()->setValue(prior);
@@ -249,7 +288,7 @@ void cleanup() {
         if(addedBreak&&firstBelow&&host->toolBarBreak(firstBelow))host->removeToolBarBreak(firstBelow);
         host->removeToolBar(bar);bar->hide();bar->deleteLater();
     }
-    bar=nullptr;host=nullptr;firstBelow=nullptr;panel=nullptr;tabs=nullptr;toolRow=nullptr;search=nullptr;tabLayout=nullptr;toolLayout=nullptr;tabScroll=nullptr;toolScroll=nullptr;bottomRow=nullptr;compactButton=nullptr;addedBreak=false;events.clear();
+    bar=nullptr;host=nullptr;firstBelow=nullptr;panel=nullptr;tabs=nullptr;toolRow=nullptr;search=nullptr;tabLayout=nullptr;toolLayout=nullptr;tabScroll=nullptr;toolScroll=nullptr;bottomRow=nullptr;compactButton=nullptr;iconOnlyButton=nullptr;iconsOnly=false;addedBreak=false;events.clear();
 }
 }
 int art81_ribbon_attach(){
@@ -270,13 +309,17 @@ int art81_ribbon_attach(){
     bar->setAllowedAreas(Qt::TopToolBarArea);bar->setMovable(false);bar->setFloatable(false);bar->setContextMenuPolicy(Qt::PreventContextMenu);
     bar->setContentsMargins(0,0,0,0);darkSurface(bar);bar->setStyleSheet("QToolBar#ART81_NativeRibbon_2026{background:#191a1e;border:0;spacing:0;}");bar->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);
     panel=new QWidget(bar);panel->setObjectName("art81RibbonPanel");panel->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);panel->setFixedHeight(86);darkSurface(panel);
-    panel->setStyleSheet("#art81RibbonPanel{background:#191a1e;color:#f4f4f7;} QLabel{color:#f4f4f7;} QToolButton{color:#f4f4f7;background:#25262c;border:1px solid #3b3d44;border-radius:4px;padding:4px;} QToolButton:checked{background:#49272d;border-bottom:2px solid #df3544;} QToolButton:hover{background:#383941;} QToolButton:disabled{color:#777982;} QLineEdit{color:#f4f4f7;background:#25262c;border:1px solid #555861;padding:4px;} QScrollArea{background:#191a1e;border:0;} QWidget#art81TabsContent,QWidget#art81TabsViewport,QWidget#art81ToolsContent,QWidget#art81ToolsViewport,QWidget#art81BottomRow{background:#191a1e;border:0;}");
+    panel->setStyleSheet("#art81RibbonPanel{background:#191a1e;color:#f4f4f7;} QLabel{color:#f4f4f7;} QToolButton{color:#f4f4f7;background:#25262c;border:1px solid #3b3d44;border-radius:4px;padding:4px;} QToolButton:checked{background:#49272d;border-bottom:2px solid #df3544;} QToolButton:hover{background:#383941;} QToolButton:disabled{color:#777982;} QToolButton[art81Favorite=\"true\"]{border:1px solid #d9ae58;} QToolButton[art81Active=\"true\"]{background:#49272d;border:1px solid #df3544;} QLineEdit{color:#f4f4f7;background:#25262c;border:1px solid #555861;padding:4px;} QScrollArea{background:#191a1e;border:0;} QWidget#art81TabsContent,QWidget#art81TabsViewport,QWidget#art81ToolsContent,QWidget#art81ToolsViewport,QWidget#art81BottomRow{background:#191a1e;border:0;}");
     auto* vertical=new QVBoxLayout(panel);vertical->setContentsMargins(7,4,7,4);vertical->setSpacing(3);
     auto* top=new QHBoxLayout();top->setContentsMargins(0,0,0,0);top->setSpacing(4);vertical->addLayout(top);
     auto* brand=new QLabel(QStringLiteral("81ART WORKSPACE"),panel);brand->setStyleSheet("color:#fff;background:#cf3448;border-radius:4px;padding:4px;font-weight:bold;");top->addWidget(brand);
     QWidget* tabsWidget=nullptr;QHBoxLayout* tabsRow=nullptr;tabScroll=addRail(top,panel,"art81Tabs",tabsWidget,tabsRow);tabs=tabsWidget;tabLayout=tabsRow;
     auto* settings=button(QString::fromUtf8("Tùy chỉnh"),QString::fromUtf8("Quản lý công cụ"),panel);QObject::connect(settings,&QToolButton::clicked,panel,[]{queue("manage");});top->addWidget(settings);
     auto* refresh=button(QString::fromUtf8("↻"),QString::fromUtf8("Làm mới"),panel);QObject::connect(refresh,&QToolButton::clicked,panel,[]{queue("refresh");});top->addWidget(refresh);
+    iconOnlyButton=button(QString::fromUtf8("Chỉ icon"),QString::fromUtf8("Chỉ hiện icon công cụ"),panel);
+    iconOnlyButton->setObjectName("art81IconOnly");iconOnlyButton->setCheckable(true);iconOnlyButton->setMinimumHeight(28);
+    QObject::connect(iconOnlyButton,&QToolButton::clicked,panel,[](bool checked){setIconOnly(checked);renderTools();queue("icons_only",checked?"yes":"no");});
+    top->addWidget(iconOnlyButton);
     compactButton=button(QString::fromUtf8("▲"),QString::fromUtf8("Thu gọn thanh công cụ"),panel);
     compactButton->setObjectName("art81Compact");compactButton->setCheckable(true);compactButton->setFixedWidth(28);compactButton->setMinimumHeight(28);
     QObject::connect(compactButton,&QToolButton::clicked,panel,[](bool checked){setCompact(checked);queue("compact",checked?"yes":"no");});
@@ -295,13 +338,13 @@ int art81_ribbon_attach(){
     }
     bar->show();if(mw->toolBarArea(bar)!=Qt::TopToolBarArea||bar->isFloating()){cleanup();return fail("Qt did not attach Ribbon to top area");}
     QObject::connect(qApp,&QCoreApplication::aboutToQuit,bar,[]{cleanup();});
-    renderTabs();renderTools();setCompact(catalog.value("compact").toBool(false));status="attached; awaiting native geometry acceptance test";return 1;
+    setIconOnly(catalog.value("icons_only").toBool(false));renderTabs();renderTools();setCompact(catalog.value("compact").toBool(false));status="attached; awaiting native geometry acceptance test";return 1;
 }
 int art81_ribbon_set_catalog(const char* utf8,int bytes){
     if(!onUiThread()||!bar||!utf8||bytes<=0||bytes>LIMIT)return fail("invalid catalog request");
     QJsonParseError err;const auto input=QJsonDocument::fromJson(QByteArray(utf8,bytes),&err);if(err.error!=QJsonParseError::NoError||!input.isObject())return fail("invalid JSON");
     const auto data=input.object();if(!data.value("tools").isArray()||data.value("tools").toArray().size()>200||!data.value("groups").isArray()||data.value("groups").toArray().size()>20)return fail("invalid catalog shape");
-    catalog=data;const QString selected=catalog.value("tab").toString();const bool changed=!selected.isEmpty()&&selected!=activeGroup;if(!selected.isEmpty())activeGroup=selected;renderTabs();renderTools();if(changed&&toolScroll)toolScroll->horizontalScrollBar()->setValue(0);setCompact(catalog.value("compact").toBool(false));return 1;
+    catalog=data;const QString selected=catalog.value("tab").toString();const bool changed=!selected.isEmpty()&&selected!=activeGroup;if(!selected.isEmpty())activeGroup=selected;setIconOnly(catalog.value("icons_only").toBool(false));renderTabs();renderTools();if(changed&&toolScroll)toolScroll->horizontalScrollBar()->setValue(0);setCompact(catalog.value("compact").toBool(false));return 1;
 }
 int art81_ribbon_poll(char* out,int cap){
     if(!onUiThread()||!bar)return -1;if(events.isEmpty())return 0;const int n=writeBytes(events.head(),out,cap);if(n>0)events.dequeue();return n;
