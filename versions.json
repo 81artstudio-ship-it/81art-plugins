@@ -328,15 +328,15 @@
     },
     {
       "id": "electrical",
-      "name": "81ART Điện – ổ cắm, công tắc, tủ điện",
-      "version": "1.0.3",
+      "name": "81ART Điện – thiết bị điện & ray đèn nam châm",
+      "version": "1.1.0",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.0.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.0.3.rbz",
-      "sha256": "5f571e6ef13e7ad0603a36f88828c55417f2af6a2c638e20e88604726e1b428d",
-      "size": 14414,
+      "filename": "81ART_Electrical_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.0.rbz",
+      "sha256": "29ee87420d1a188cfb67853c653f13001aca591c6379b8ab254f88c6edc32892",
+      "size": 72037,
       "min_core": "1.8.7",
-      "notes": "F lật mặt 180°, mũi tên xoay 90°, nhớ hướng và kiểu lắp theo từng file SKP sau khi đặt. Xem trước nét hình học phía trước, M đổi lắp nổi hoặc lắp âm (mặt trước nhô 5 mm, không khoét). Giữ nhập số trực tiếp, cập nhật nóng từ v1.0.1. Chưa chạy thử SketchUp native."
+      "notes": "Thêm tab Ray đèn nam châm: ray âm/nổi/thả, tiết diện 63×47 mm (thân 31, lòng 22, dày 2, cánh 11,9), chỉnh kích thước/màu, vẽ điểm hoặc cạnh, I/L/U/O/góc xiên nối vát, nhập chiều dài, đèn lưới/thanh/rọi/thả tự bám tim ray, thống kê mét dài/phụ kiện ước tính. Giữ nguyên công cụ điện cũ và thư viện SKP. Không khoét trần; mẫu đèn/tiết diện minh họa, không phải bản gia công. Đã qua kiểm thử Ruby, hình học, mô phỏng model/DOM và bộ kiểm tra RBZ 81ART; chưa thử SketchUp thật 2022/2023/2026. Lưu model và mở lại SketchUp sau khi cập nhật."
     },
     {
       "id": "workspace",
