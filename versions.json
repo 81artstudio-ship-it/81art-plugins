@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.18",
+      "version": "1.8.19",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.18.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.18.rbz",
-      "sha256": "15a42b25fed18d4ea40d705c180ea720ba00989a54e26f2dd9478438e31ec329",
-      "size": 292341,
-      "notes": "Workspace: tự thêm tối đa 12 mục riêng (tổng 20 nhóm), đổi tên/xóa/đổi thứ tự mục; phân công cụ 81ART và plugin ngoài vào mục tự tạo. Xóa mục trả lệnh về nhóm gốc, không gỡ plugin. Lưu bố cục cá nhân, giữ nền đen/thu gọn/DLL Qt đã kiểm thử của v1.8.17. Khởi động lại SketchUp sau cập nhật."
+      "filename": "81ART_Tools_v1.8.19.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.19.rbz",
+      "sha256": "33cc7dd3a6262c75cf12eb085ab9ae6d4cc8418c50b70a99575efe09d8fadf44",
+      "size": 294043,
+      "notes": "Workspace: tìm kiếm 52 lệnh SketchUp gốc theo tên tiếng Anh/Vietnamese, bộ lọc nguồn SketchUp/81ART/plugin ngoài. Đầy đủ Section Plane, Display Section Planes/Cuts/Fill; chọn, phân nhóm tự tạo, đổi thứ tự, bật/tắt. Giữ 20 lệnh gốc đang hiện khi nâng cấp, không thay đổi toolbar SketchUp. Giữ DLL Qt, nhóm tự tạo và dữ liệu 1.8.18. Cần khởi động lại SketchUp."
     },
     {
       "id": "styles",
