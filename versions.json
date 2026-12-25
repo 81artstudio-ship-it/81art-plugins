@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.9",
+      "version": "1.5.10",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.9.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.9.rbz",
-      "sha256": "74d8d61ebb40d667b27dd5a7df3f4a7d614be1175be771af84b8558ea3637cfc",
-      "size": 50927,
+      "filename": "81ART_Tile_v1.5.10.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.10.rbz",
+      "sha256": "fc965f1c2c0a707ed985bbaca9aedc5bae9e6c570490ca709881dabf3f675e6d",
+      "size": 51107,
       "min_core": "1.8.7",
-      "notes": "Quạt hút: chọn nhanh 5 cỡ tham khảo (lỗ 150, 200, 250 hai mẫu, 300 mm), dùng lại lần trước hoặc tự nhập 5 thông số. Tự đồng bộ model và lỗ khoét, giữ mặt lưới sạch và nạp nóng. Kiểm tra tĩnh thông số và gói; chưa chạy SketchUp native."
+      "notes": "Thêm Gạch thẻ Stripe Blue: chọn nhanh thanh đứng 12×92 mm, ron 2 mm, dày 8 mm, màu xanh tham khảo; giữ mốc, hỗ trợ tự nhập kích thước và góc. Giữ giới hạn mosaic 800 viên 3D/1.200 viên 2D/lần. Đã kiểm tra Ruby/DOM, chưa thử SketchUp Windows."
     },
     {
       "id": "unfillet",
