@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.21",
+      "version": "1.8.22",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.21.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.21.rbz",
-      "sha256": "8f070334d6340b083ba7951f12dee940f6087cfdbe32cf6cbfdc39974e102d3b",
-      "size": 315312,
-      "notes": "Workspace native: chế độ Chỉ icon / Hiện tên, giữ tooltip và tìm kiếm, chuột phải đổi yêu thích; độc lập với thu gọn cả hàng. Ưu tiên icon tại bộ cài SketchUp/extension nếu nhận diện được; Section có bốn icon 81ART riêng dự phòng. Không đóng gói icon SketchUp. Giữ bố cục, nhóm và các bộ plugin. DLL Qt 6.8.3/6.9.1 đã qua kiểm thử mô phỏng. Cần khởi động lại SketchUp."
+      "filename": "81ART_Tools_v1.8.22.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.22.rbz",
+      "sha256": "576a4d8dd0538eaf6a2ee1da4e03dc0d3354e2409280be1ddbadca8290d253f0",
+      "size": 318712,
+      "notes": "Workspace: mở rộng phát hiện lệnh Ruby trên toolbar, kể cả tên trống/trùng nhưng có metadata phân biệt; tìm theo plugin, tên thanh, tooltip, tên icon; danh sách extension đã cài và trạng thái chưa nạp/chưa thấy lệnh; quét muộn, phân trang và tải icon khi cần. Không tự bật plugin ngoài, giữ bố cục và lựa chọn; giữ nguyên DLL. Đã kiểm thử Ruby/DOM mô phỏng, chưa thử SketchUp thật. Cần khởi động lại SketchUp."
     },
     {
       "id": "styles",
