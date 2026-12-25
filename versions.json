@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.17",
+      "version": "1.8.18",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.17.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.17.rbz",
-      "sha256": "bd0ee44a49402a179490d19223cfac78f532206c07d9ab23104787caee3c1b4d",
-      "size": 290360,
-      "notes": "Workspace native Windows SketchUp 2026: nền đen toàn bộ hai hàng kể cả vùng trống; nút ▲ thu gọn (chỉ hiện hàng tab), ▼ mở rộng; tự nhớ trạng thái. Giữ toàn bộ phân nhóm, thứ tự, plugin ngoài và thư viện SKP v1.8.16. DLL Qt 6.8.3/6.9.1 qua kiểm thử mô phỏng; cần khởi động lại SketchUp."
+      "filename": "81ART_Tools_v1.8.18.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.18.rbz",
+      "sha256": "15a42b25fed18d4ea40d705c180ea720ba00989a54e26f2dd9478438e31ec329",
+      "size": 292341,
+      "notes": "Workspace: tự thêm tối đa 12 mục riêng (tổng 20 nhóm), đổi tên/xóa/đổi thứ tự mục; phân công cụ 81ART và plugin ngoài vào mục tự tạo. Xóa mục trả lệnh về nhóm gốc, không gỡ plugin. Lưu bố cục cá nhân, giữ nền đen/thu gọn/DLL Qt đã kiểm thử của v1.8.17. Khởi động lại SketchUp sau cập nhật."
     },
     {
       "id": "styles",
