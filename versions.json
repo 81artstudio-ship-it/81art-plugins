@@ -349,6 +349,18 @@
       "size": 4688,
       "min_core": "1.8.12",
       "notes": "Thay Workspace nổi bằng nút mở Workspace cố định của Tools 1.8.12. Không mở cửa sổ nổi; nếu Qt không tương thích, dùng toolbar native cũ. Cập nhật Tools trước rồi mở lại SketchUp; hỗ trợ nạp nóng launcher."
+    },
+    {
+      "id": "fengshui",
+      "name": "81ART Phong Thủy (Bản thử nghiệm)",
+      "version": "0.1.0",
+      "loader": "art81_fengshui.rb",
+      "filename": "81ART_FengShui_v0.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_FengShui_v0.1.0.rbz",
+      "sha256": "1676e36cface4be43badc96b0cbb51963e1616d39b009178e2b5f5d0121478ae",
+      "size": 11666,
+      "min_core": "1.8.22",
+      "notes": "Bản thử: Bát Trạch theo năm sinh, 8 hướng, 24 sơn, xác định tâm nhà/Bắc/hướng nhà/vị trí, đặt la bàn vào model và xuất SVG. Chưa có vòng 24 sao Phúc Đức; chưa kiểm thử Ruby/SketchUp thật. Đã kiểm tra thuật toán 400 tổ hợp năm sinh/giới tính và mô phỏng giao diện; trình cài 81ART kiểm tra cú pháp Ruby trước khi cài. Lưu model và mở lại SketchUp sau khi cài."
     }
   ]
 }
