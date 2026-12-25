@@ -329,14 +329,14 @@
     {
       "id": "electrical",
       "name": "81ART Điện – thiết bị điện & ray đèn nam châm",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.1.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.2.rbz",
-      "sha256": "24024a398831f1762dcc5a15e5c34b1f06e7883f0a53418ea64a805852302835",
-      "size": 90986,
+      "filename": "81ART_Electrical_v1.1.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.1.3.rbz",
+      "sha256": "15610138210c5f7cac8c55705873bbc8e6b41c57bbbd01e3fa7653a441cc51ba",
+      "size": 93602,
       "min_core": "1.8.7",
-      "notes": "Ray âm trần: thêm tùy chọn khoét sau khi dựng (bấm chọn mặt dưới trần) và khoét ray đã tạo. Khoét theo thân 31 mm + khe 1 mm mỗi bên = 33 mm mặc định, không khoét cánh; khe chỉnh 0–10 mm. Hỗ trợ biên I/L/U/O/góc xiên trên một mặt ngang hoặc tấm kín đơn giản; giữ phần giữa ray kín. Chặn mặt sai cao độ, mép/lỗ cũ, trần khóa/dùng chung hoặc hình học phức tạp; Undo riêng, lỗi khoét không làm mất ray. Ray nổi/thả không khoét. Giữ đặt đèn trần (Gạch 1.5.11+) và các công cụ điện. Đã kiểm tra Ruby, hình học, mô phỏng tấm trần, DOM và RBZ; chưa thử SketchUp thật, nên thử trên bản sao model. Cần khởi động lại SketchUp."
+      "notes": "Sửa chặn nhầm hình học trung gian khi khoét ray âm: kiểm tra mesh thực theo biên rãnh và chiều dày tấm, không dùng khung chữ nhật để kết luận giao nhau. Hỗ trợ trần xiên mép, vùng giữa ray U/O; vẫn chặn vách thực sự giao rãnh, mép/lỗ cũ, sai cao độ, Group khóa/dùng chung. Mặc định 33 mm (thân 31 + khe 1 mỗi bên), khoét ray mới hoặc đã tạo, Undo riêng; giữ chức năng điện và đặt đèn trần. Đã kiểm tra Ruby, mô phỏng hình học và gói RBZ; chưa thử trực tiếp SketchUp, cần khởi động lại."
     },
     {
       "id": "workspace",
