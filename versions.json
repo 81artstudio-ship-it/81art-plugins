@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.19",
+      "version": "1.8.20",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.19.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.19.rbz",
-      "sha256": "33cc7dd3a6262c75cf12eb085ab9ae6d4cc8418c50b70a99575efe09d8fadf44",
-      "size": 294043,
-      "notes": "Workspace: tìm kiếm 52 lệnh SketchUp gốc theo tên tiếng Anh/Vietnamese, bộ lọc nguồn SketchUp/81ART/plugin ngoài. Đầy đủ Section Plane, Display Section Planes/Cuts/Fill; chọn, phân nhóm tự tạo, đổi thứ tự, bật/tắt. Giữ 20 lệnh gốc đang hiện khi nâng cấp, không thay đổi toolbar SketchUp. Giữ DLL Qt, nhóm tự tạo và dữ liệu 1.8.18. Cần khởi động lại SketchUp."
+      "filename": "81ART_Tools_v1.8.20.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.20.rbz",
+      "sha256": "1849a2eb091650becf61f048b7d5fad20d37eb87108cf116fb98e6ff96cae38b",
+      "size": 297481,
+      "notes": "Workspace: chọn theo tên thanh công cụ Ruby/plugin, xem trước icon PNG/JPEG/BMP/GIF, tìm cả tên toolbar và tooltip. Thêm nguyên bộ lệnh đã phát hiện theo thứ tự toolbar gốc vào mục riêng tự tạo hoặc mục có sẵn; không trùng lệnh, không sửa toolbar gốc. Có bộ Section SketchUp gốc. Giữ nhóm, nền đen, thu gọn, DLL Qt và dữ liệu v1.8.19. Cần khởi động lại SketchUp."
     },
     {
       "id": "styles",
