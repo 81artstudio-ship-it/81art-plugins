@@ -365,14 +365,14 @@
     {
       "id": "loban",
       "name": "81ART Thước Lỗ Ban",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "loader": "art81_loban.rb",
-      "filename": "81ART_LoBan_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.1.0.rbz",
-      "sha256": "4383ad740f46b3c042118e5e152a8b73076f2640b10647485b4d2926198b811b",
-      "size": 10523,
+      "filename": "81ART_LoBan_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.2.0.rbz",
+      "sha256": "6889e13871b002114875218364b99e1cad55811ef9ba8116ea5fa5b0a8d25ef2",
+      "size": 14069,
       "min_core": "1.8.22",
-      "notes": "Thước cuộn ngang dạng thước thật, ba dải 522/429/388 mm đồng bộ, vạch đỏ cố định ở giữa; kéo, click, cuộn chuột, phím mũi tên, zoom. Giữ tra số đo, đo 2 điểm, gợi ý đỏ. Giữ nguyên thuật toán cung đã kiểm tra. Kiểm thử tương tác DOM mô phỏng; chưa chạy trực tiếp trong SketchUp. Cập nhật rồi khởi động lại."
+      "notes": "Công cụ đo trực tiếp: click-kéo-click hoặc giữ kéo thả, thước 3 dải đỏ/đen bám đoạn đo và hiển thị cung/tiểu cung trực tiếp tại con trỏ; Tab đổi thước ưu tiên, click phải mở bảng tra cũ. Không tạo hình học. Đăng ký lifecycle nạp nóng (bản cũ chưa đăng ký, cần kích hoạt tương thích trước cập nhật hoặc khởi động lại một lần). Đã đối chiếu 2010 ranh cung với JS và xác minh hợp đồng; chưa chạy trong SketchUp thật."
     }
   ]
 }
