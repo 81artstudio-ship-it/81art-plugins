@@ -365,14 +365,14 @@
     {
       "id": "loban",
       "name": "81ART Thước Lỗ Ban",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "loader": "art81_loban.rb",
-      "filename": "81ART_LoBan_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.2.0.rbz",
-      "sha256": "6889e13871b002114875218364b99e1cad55811ef9ba8116ea5fa5b0a8d25ef2",
-      "size": 14069,
+      "filename": "81ART_LoBan_v1.2.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.2.1.rbz",
+      "sha256": "b4e1fe3a2a80cd6843f675d65f07f87371da339c548c6db4620b2364e9379188",
+      "size": 13849,
       "min_core": "1.8.22",
-      "notes": "Công cụ đo trực tiếp: click-kéo-click hoặc giữ kéo thả, thước 3 dải đỏ/đen bám đoạn đo và hiển thị cung/tiểu cung trực tiếp tại con trỏ; Tab đổi thước ưu tiên, click phải mở bảng tra cũ. Không tạo hình học. Đăng ký lifecycle nạp nóng (bản cũ chưa đăng ký, cần kích hoạt tương thích trước cập nhật hoặc khởi động lại một lần). Đã đối chiếu 2010 ranh cung với JS và xác minh hợp đồng; chưa chạy trong SketchUp thật."
+      "notes": "Tối giản thước trong model: một nét mảnh 2px theo thước đang chọn, vạch vừa đủ; bỏ 3 dải màu dày và bảng đen. Hai dòng kích thước/cung tại đầu thước, Tab đổi 522/429/388. Giữ nguyên cách đo, thuật toán, profile hot reload từ 1.2.0. Đã xác minh ZIP, hash, hợp đồng nạp nóng; chưa kiểm tra hình ảnh trong SketchUp thật."
     }
   ]
 }
