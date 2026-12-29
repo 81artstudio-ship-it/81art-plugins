@@ -365,14 +365,14 @@
     {
       "id": "loban",
       "name": "81ART Thước Lỗ Ban",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "loader": "art81_loban.rb",
-      "filename": "81ART_LoBan_v1.0.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.0.0.rbz",
-      "sha256": "f4387eeee760ea4dd46709ef311ed8d8725c612fb673fa7e209342baef945ce8",
-      "size": 9667,
+      "filename": "81ART_LoBan_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.1.0.rbz",
+      "sha256": "4383ad740f46b3c042118e5e152a8b73076f2640b10647485b4d2926198b811b",
+      "size": 10523,
       "min_core": "1.8.22",
-      "notes": "Tra 3 thước 522/429/388 mm theo chu kỳ chính xác, cung lớn/tiểu cung, số đo nhập mm/cm/m, đo liên tục 2 điểm trên model, gợi ý số mm nguyên cách ranh cung 2 mm. Không sửa hình học. Kiểm thử JS 18.209 mẫu, ranh giới, giao diện mô phỏng; chưa kiểm thử Ruby/SketchUp thật. Cài rồi khởi động lại SketchUp."
+      "notes": "Thước cuộn ngang dạng thước thật, ba dải 522/429/388 mm đồng bộ, vạch đỏ cố định ở giữa; kéo, click, cuộn chuột, phím mũi tên, zoom. Giữ tra số đo, đo 2 điểm, gợi ý đỏ. Giữ nguyên thuật toán cung đã kiểm tra. Kiểm thử tương tác DOM mô phỏng; chưa chạy trực tiếp trong SketchUp. Cập nhật rồi khởi động lại."
     }
   ]
 }
