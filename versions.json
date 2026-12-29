@@ -361,6 +361,18 @@
       "size": 11666,
       "min_core": "1.8.22",
       "notes": "Bản thử: Bát Trạch theo năm sinh, 8 hướng, 24 sơn, xác định tâm nhà/Bắc/hướng nhà/vị trí, đặt la bàn vào model và xuất SVG. Chưa có vòng 24 sao Phúc Đức; chưa kiểm thử Ruby/SketchUp thật. Đã kiểm tra thuật toán 400 tổ hợp năm sinh/giới tính và mô phỏng giao diện; trình cài 81ART kiểm tra cú pháp Ruby trước khi cài. Lưu model và mở lại SketchUp sau khi cài."
+    },
+    {
+      "id": "loban",
+      "name": "81ART Thước Lỗ Ban",
+      "version": "1.0.0",
+      "loader": "art81_loban.rb",
+      "filename": "81ART_LoBan_v1.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_LoBan_v1.0.0.rbz",
+      "sha256": "f4387eeee760ea4dd46709ef311ed8d8725c612fb673fa7e209342baef945ce8",
+      "size": 9667,
+      "min_core": "1.8.22",
+      "notes": "Tra 3 thước 522/429/388 mm theo chu kỳ chính xác, cung lớn/tiểu cung, số đo nhập mm/cm/m, đo liên tục 2 điểm trên model, gợi ý số mm nguyên cách ranh cung 2 mm. Không sửa hình học. Kiểm thử JS 18.209 mẫu, ranh giới, giao diện mô phỏng; chưa kiểm thử Ruby/SketchUp thật. Cài rồi khởi động lại SketchUp."
     }
   ]
 }
