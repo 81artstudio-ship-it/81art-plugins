@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.10.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.10.rbz",
-      "sha256": "6060263f9936fffb27cbba7ed0c5d3d92964aa5b120f29febaf57cb397e60fa2",
-      "size": 6884,
+      "filename": "81ART_Drawer_Box_v1.0.11.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.11.rbz",
+      "sha256": "5c7fe2d77a0bc8a48653f3b9ba4e8b93c7c7f776e17a527590917144cbb8144e",
+      "size": 6832,
       "min_core": "1.8.2",
-      "notes": "Tạo thùng tủ: hậu 9 mm âm 17 mm, soi rãnh 9 mm vào cả hai hông/nóc/đáy 17 mm; còn 8 mm thành ngoài. Tấm hậu ăn vào rãnh, không chồng vật liệu, giữ phủ bì và cách chọn mặt trước. Giữ ngăn kéo/Pegboard, giới hạn rãnh đúng trong tấm. Mô phỏng hình học 104 kích thước không giao khối, lưới kín; chưa thử trong SketchUp. Giữ profile cập nhật nóng từ 1.0.7."
+      "notes": "Theo yêu cầu: KHÔNG SOI RÃNH. Hậu tủ 9 mm lùi 17 mm, lọt lòng giữa hai hông/nóc/đáy 17 mm; đáy ngăn kéo 9 mm lùi 17 mm, lọt lòng giữa bốn thành. Các tấm chữ nhật nguyên vẹn, không chồng vật liệu; giữ kích thước phủ bì, chọn mặt trước và Pegboard. Mô phỏng 104 kích thước; chưa thử SketchUp thật. Giữ profile cập nhật nóng từ 1.0.7."
     },
     {
       "id": "wc_glass",
