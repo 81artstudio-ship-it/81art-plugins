@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.11.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.11.rbz",
-      "sha256": "5c7fe2d77a0bc8a48653f3b9ba4e8b93c7c7f776e17a527590917144cbb8144e",
-      "size": 6832,
+      "filename": "81ART_Drawer_Box_v1.0.12.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.12.rbz",
+      "sha256": "a650b8c92ff866104024957676125c1a8471e92f130e85a5c7b7524b02778cc8",
+      "size": 7282,
       "min_core": "1.8.2",
-      "notes": "Theo yêu cầu: KHÔNG SOI RÃNH. Hậu tủ 9 mm lùi 17 mm, lọt lòng giữa hai hông/nóc/đáy 17 mm; đáy ngăn kéo 9 mm lùi 17 mm, lọt lòng giữa bốn thành. Các tấm chữ nhật nguyên vẹn, không chồng vật liệu; giữ kích thước phủ bì, chọn mặt trước và Pegboard. Mô phỏng 104 kích thước; chưa thử SketchUp thật. Giữ profile cập nhật nóng từ 1.0.7."
+      "notes": "Đáy/hậu 9 mm lùi 17 mm, ăn vào 4 tấm bao 9 mm mỗi cạnh (lọt lòng +18 mm theo 2 chiều), KHÔNG soi rãnh; giao khối có chủ đích để giữ tấm chữ nhật. Mỗi group mới kế thừa vật liệu khối gốc hoặc mặt ngoài tương ứng theo hướng tủ, không sao chép UV tùy chỉnh. Giữ Pegboard và profile nạp nóng. Mô phỏng 104 kích thước và ánh xạ hướng; chưa thử SketchUp thật."
     },
     {
       "id": "wc_glass",
