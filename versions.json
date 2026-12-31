@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.26",
+      "version": "1.8.27",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.26.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.26.rbz",
-      "sha256": "c10ddd83927059490756bdcf16f647197edf92296e61b2f293c482e1ad5df696",
-      "size": 458696,
-      "notes": "Workspace native: 9 nhóm công việc + Chưa phân loại; tích hợp toàn bộ lệnh plugin ngoài đã nạp theo lựa chọn Có/Không ghi nhớ, tự nhận lệnh mới, giữ toolbar gốc và icon; tối đa 200 nút Workspace (có thông báo khi vượt). Giữ thiết lập cũ. Cập nhật lõi cần mở lại SketchUp một lần."
+      "filename": "81ART_Tools_v1.8.27.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.27.rbz",
+      "sha256": "6c11422b955946266f68d3db82b3098575bb2f06e138791d92cc43994381c815",
+      "size": 459598,
+      "notes": "Workspace: tab hệ sinh thái LU và SuQ tự gom lệnh đã nhận diện theo thông tin hãng/extension/toolbar/thư mục, giữ các nhóm tự tạo và gán thủ công khác mặc định. Tái sử dụng mục LU/SuQ sẵn có. Quản lý hỗ trợ Gom cả bộ plugin ngoài vào mục riêng, không thay đổi lựa chọn tích hợp hay bật extension. Giữ giới hạn native 20 mục/200 nút, DLL và các công cụ khác. Ruby/DOM mô phỏng đạt, chưa chạy SketchUp thật; mở lại SketchUp sau khi cập nhật."
     },
     {
       "id": "styles",
