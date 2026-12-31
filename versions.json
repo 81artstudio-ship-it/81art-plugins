@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.29",
+      "version": "1.8.30",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.29.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.29.rbz",
-      "sha256": "c6f0f65227be93c7a269ee08eaf0bd6b33c2135a933604086c8bc4382909f1d0",
-      "size": 472110,
-      "notes": "Workspace: bổ sung Tài khoản và Kiểm tra cập nhật ngay đầu thanh nhóm 2022/2023, đầu hàng công cụ mọi mục 2026. Dùng hộp tài khoản/updater sẵn có, khóa an toàn lúc bảo trì; không sửa lựa chọn plugin. Dành hai vị trí trong giới hạn 200 nút. Giữ DLL nguyên trạng. Ruby và mô phỏng đạt, chưa chạy SketchUp thật."
+      "filename": "81ART_Tools_v1.8.30.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.30.rbz",
+      "sha256": "fbfa71c321867a1b974830c6bc7fc4c180335aab108c984533ae528ecd3e2677",
+      "size": 479036,
+      "notes": "Windows SketchUp 2022/2023: giao diện Workspace nền đen đồng bộ 2026, tab ngang, nhóm tự tạo/LU/SuQ, icon, tìm kiếm, yêu thích, tài khoản/cập nhật, ẩn tên và thu gọn. Mở Workspace, bấm Ghim và bố trí Vùng ghim, xác nhận; chỉ lưu và khôi phục ghim nếu vùng dành riêng đủ, tự về native toolbar khi không xác định được. HtmlDialog vùng dành riêng, chưa phải native khóa cứng Qt/MFC; thu gọn không thu hồi vùng đã dành. Giữ nguyên DLL 2026. Đạt mô phỏng Ruby/DOM, chưa chạy SketchUp thật."
     },
     {
       "id": "styles",
