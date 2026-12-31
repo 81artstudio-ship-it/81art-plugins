@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.32",
+      "version": "1.8.33",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.32.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.32.rbz",
-      "sha256": "40dacfc629cc8f3d953ba1f29e02225d3103ab72fbce5615521acd8ff7ca167f",
-      "size": 483231,
-      "notes": "Windows SketchUp 2022/2023: không tự mở hai toolbar native nổi cùng Workspace đồ họa, chuyển chế độ loại trừ; nút Workspace trên Tools. Bổ sung menu Chẩn đoán Workspace 2022/2023 chỉ đọc phiên bản Qt/MFC, class cửa sổ, không đọc nội dung model/tài khoản, không gửi mạng. Chưa có backend Qt5/MFC khóa cứng, vẫn cần ghim vùng dành riêng. Giữ nguyên DLL 2026 và icon gốc. Mô phỏng đạt, chưa chạy SketchUp thật."
+      "filename": "81ART_Tools_v1.8.33.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.33.rbz",
+      "sha256": "c91ad8f6f7cf6077b66883147bdf211a91f41c2172294f17dcd0ad555d0a060b",
+      "size": 522546,
+      "notes": "SketchUp 2023 Windows Qt 5.15.5 x64: bổ sung Ribbon native cố định THỬ NGHIỆM từ DLL build Windows và kiểm thử mô phỏng; lần đầu cần bấm Workspace, chỉ nạp khi đúng Qt và SHA-256, nếu lỗi quay về giao diện đồ họa, không lặp nạp sau lỗi khởi động. SketchUp 2022 giữ cơ chế ghim vùng dành riêng (MFC native còn nghiên cứu); 2026 giữ nguyên hai DLL. Chưa kiểm thử SketchUp thật."
     },
     {
       "id": "styles",

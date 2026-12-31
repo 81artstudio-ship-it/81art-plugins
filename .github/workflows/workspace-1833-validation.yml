@@ -1,0 +1,31 @@
+name: Workspace 1.8.33 preview package validation
+on:
+  push:
+    branches: [workspace-1833-validation]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check package and Ruby syntax
+        run: |
+          ruby --version
+          mkdir rbz_check
+          unzip -q 81ART_Tools_v1.8.33.rbz -d rbz_check
+          find rbz_check -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/workspace_1833_route.rb "$(pwd)/rbz_check"
+          python - <<'PY'
+          import json,hashlib,pathlib,zipfile
+          m=json.loads(pathlib.Path('versions.json').read_text())
+          p=next(x for x in m['plugins'] if x['id']=='tools')
+          f=pathlib.Path(p['filename'])
+          assert p['version']=='1.8.33' and f.stat().st_size==p['size']
+          assert hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_tools/art81_contract.json'))
+              assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+          print('PASS RBZ manifest and package contract')
+          PY
