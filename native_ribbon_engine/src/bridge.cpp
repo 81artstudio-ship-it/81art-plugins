@@ -39,7 +39,7 @@
 
 namespace {
 constexpr int LIMIT = 2*1024*1024;
-constexpr auto NAME = "ART81_NativeRibbon_2026";
+constexpr auto NAME = "ART81_NativeRibbon_2023";
 QPointer<QMainWindow> host;
 QPointer<QToolBar> bar, firstBelow;
 QPointer<QWidget> panel, tabs, toolRow, bottomRow;
@@ -307,7 +307,7 @@ int art81_ribbon_attach(){
     if(!anchor)anchor=hiddenAnchor;
     host=mw;firstBelow=anchor;bar=new QToolBar(QStringLiteral("81ART Ribbon"),mw);bar->setObjectName(NAME);
     bar->setAllowedAreas(Qt::TopToolBarArea);bar->setMovable(false);bar->setFloatable(false);bar->setContextMenuPolicy(Qt::PreventContextMenu);
-    bar->setContentsMargins(0,0,0,0);darkSurface(bar);bar->setStyleSheet("QToolBar#ART81_NativeRibbon_2026{background:#191a1e;border:0;spacing:0;}");bar->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);
+    bar->setContentsMargins(0,0,0,0);darkSurface(bar);bar->setStyleSheet("QToolBar#ART81_NativeRibbon_2023{background:#191a1e;border:0;spacing:0;}");bar->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);
     panel=new QWidget(bar);panel->setObjectName("art81RibbonPanel");panel->setSizePolicy(QSizePolicy::Expanding,QSizePolicy::Fixed);panel->setFixedHeight(86);darkSurface(panel);
     panel->setStyleSheet("#art81RibbonPanel{background:#191a1e;color:#f4f4f7;} QLabel{color:#f4f4f7;} QToolButton{color:#f4f4f7;background:#25262c;border:1px solid #3b3d44;border-radius:4px;padding:4px;} QToolButton:checked{background:#49272d;border-bottom:2px solid #df3544;} QToolButton:hover{background:#383941;} QToolButton:disabled{color:#777982;} QToolButton[art81Favorite=\"true\"]{border:1px solid #d9ae58;} QToolButton[art81Active=\"true\"]{background:#49272d;border:1px solid #df3544;} QLineEdit{color:#f4f4f7;background:#25262c;border:1px solid #555861;padding:4px;} QScrollArea{background:#191a1e;border:0;} QWidget#art81TabsContent,QWidget#art81TabsViewport,QWidget#art81ToolsContent,QWidget#art81ToolsViewport,QWidget#art81BottomRow{background:#191a1e;border:0;}");
     auto* vertical=new QVBoxLayout(panel);vertical->setContentsMargins(7,4,7,4);vertical->setSpacing(3);

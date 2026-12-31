@@ -1,0 +1,75 @@
+name: Workspace 2023 — Qt 5.15.5 source SDK and native smoke
+on:
+  push:
+    branches: [workspace-2023-qt5155-ci]
+    paths: ['native_ribbon_engine/**', '.github/workflows/workspace-2023-native.yml']
+permissions:
+  contents: read
+jobs:
+  windows-qt5155:
+    runs-on: windows-2022
+    timeout-minutes: 90
+    env:
+      QT_VERSION: '5.15.5'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch official LGPL QtBase 5.15.5 source and verify SHA-256
+        shell: pwsh
+        run: |
+          $source = 'https://download.qt.io/archive/qt/5.15/5.15.5/submodules/qtbase-everywhere-opensource-src-5.15.5.zip'
+          $expected = '6ecc40fe8d5b3c66924f1ff7f00877e20aa4be7efaa0476d8b5ca687d7b2367a'
+          $zip = "$env:RUNNER_TEMP/qtbase-5.15.5.zip"
+          curl.exe --fail --location --retry 3 --output $zip $source
+          if ($LASTEXITCODE -ne 0) { throw 'Qt source download failed' }
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash.ToLower() -ne $expected) { throw 'Qt source checksum mismatch' }
+          $srcDir = 'D:/qt-src-5155'
+          Expand-Archive $zip -DestinationPath $srcDir -Force
+          $src = Get-ChildItem $srcDir -Directory | Where-Object { Test-Path "$($_.FullName)/configure.bat" }
+          if (@($src).Count -ne 1) { throw 'QtBase source not found' }
+          "QT_SRC=$($src.FullName)" >> $env:GITHUB_ENV
+          "QT_ROOT=D:/qt-5155" >> $env:GITHUB_ENV
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (-not $vs) { throw 'MSVC installation not found' }
+          "VSINSTALL=$vs" >> $env:GITHUB_ENV
+      - name: Build matching shared QtBase SDK with MSVC x64
+        shell: cmd
+        run: |
+          if not defined VSINSTALL exit /b 1
+          call "%VSINSTALL%\VC\Auxiliary\Build\vcvarsall.bat" x64
+          if errorlevel 1 exit /b 1
+          mkdir D:\qt-build-5155
+          cd /d D:\qt-build-5155
+          call "%QT_SRC%\configure.bat" -prefix "%QT_ROOT%" -opensource -confirm-license -release -shared -platform win32-msvc -nomake examples -nomake tests -opengl desktop -no-openssl -no-dbus -no-icu -mp
+          if errorlevel 1 exit /b 1
+          nmake
+          if errorlevel 1 exit /b 1
+          nmake install
+          if errorlevel 1 exit /b 1
+      - name: Build native Workspace bridge and simulated Windows host
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "$env:QT_ROOT/lib/cmake/Qt5/Qt5Config.cmake")) { throw 'Qt5 SDK not installed' }
+          $env:PATH = "$env:QT_ROOT/bin;$env:PATH"
+          $env:QT_PLUGIN_PATH = "$env:QT_ROOT/plugins"
+          & "$env:QT_ROOT/bin/qmake.exe" -query QT_VERSION
+          if ($LASTEXITCODE -ne 0 -or (& "$env:QT_ROOT/bin/qmake.exe" -query QT_VERSION) -ne '5.15.5') { throw 'Qt SDK version mismatch' }
+          cmake -S native_ribbon_engine -B build/native -A x64 "-DART81_HOST_QT_VERSION=5.15.5" "-DCMAKE_PREFIX_PATH=$env:QT_ROOT" -DBUILD_TESTING=ON
+          if ($LASTEXITCODE -ne 0) { throw 'CMake configure failed' }
+          cmake --build build/native --config Release --parallel
+          if ($LASTEXITCODE -ne 0) { throw 'Native bridge compile failed' }
+          ctest --test-dir build/native -C Release --output-on-failure
+          if ($LASTEXITCODE -ne 0) { throw 'Simulated host layout test failed' }
+      - name: Record exact-version development artifact
+        shell: pwsh
+        run: |
+          $dll = 'build/native/Release/art81_native_ribbon.dll'
+          if (-not (Test-Path $dll)) { throw 'DLL missing' }
+          New-Item -ItemType Directory -Force build/preview | Out-Null
+          Copy-Item $dll build/preview/
+          @{ qt_sdk='5.15.5'; qt_source_sha256='6ecc40fe8d5b3c66924f1ff7f00877e20aa4be7efaa0476d8b5ca687d7b2367a'; architecture='x64'; sha256=(Get-FileHash -Algorithm SHA256 $dll).Hash.ToLower(); status='simulated_host_only_not_for_installation'; commit=$env:GITHUB_SHA } | ConvertTo-Json | Set-Content build/preview/build.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: workspace-2023-qt-5.15.5
+          path: build/preview/
+          if-no-files-found: error
+          retention-days: 7
