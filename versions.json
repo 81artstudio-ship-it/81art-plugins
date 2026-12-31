@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.25",
+      "version": "1.8.26",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.25.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.25.rbz",
-      "sha256": "d2c17c7fe7b3379358d5e51c519c61611b202e9e39d2beeeba90ae0ac419d756",
-      "size": 455636,
-      "notes": "Bỏ nút Mở Ribbon 81ART trên toolbar chính 81ART Tools, giữ lệnh trong menu Extensions và các Ribbon hiện có; giữ bộ icon đen–đỏ và bỏ nhóm Tất cả như 1.8.24. Lõi cần mở lại SketchUp một lần để dựng toolbar."
+      "filename": "81ART_Tools_v1.8.26.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.26.rbz",
+      "sha256": "c10ddd83927059490756bdcf16f647197edf92296e61b2f293c482e1ad5df696",
+      "size": 458696,
+      "notes": "Workspace native: 9 nhóm công việc + Chưa phân loại; tích hợp toàn bộ lệnh plugin ngoài đã nạp theo lựa chọn Có/Không ghi nhớ, tự nhận lệnh mới, giữ toolbar gốc và icon; tối đa 200 nút Workspace (có thông báo khi vượt). Giữ thiết lập cũ. Cập nhật lõi cần mở lại SketchUp một lần."
     },
     {
       "id": "styles",
