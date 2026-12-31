@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.30",
+      "version": "1.8.31",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.30.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.30.rbz",
-      "sha256": "fbfa71c321867a1b974830c6bc7fc4c180335aab108c984533ae528ecd3e2677",
-      "size": 479036,
-      "notes": "Windows SketchUp 2022/2023: giao diện Workspace nền đen đồng bộ 2026, tab ngang, nhóm tự tạo/LU/SuQ, icon, tìm kiếm, yêu thích, tài khoản/cập nhật, ẩn tên và thu gọn. Mở Workspace, bấm Ghim và bố trí Vùng ghim, xác nhận; chỉ lưu và khôi phục ghim nếu vùng dành riêng đủ, tự về native toolbar khi không xác định được. HtmlDialog vùng dành riêng, chưa phải native khóa cứng Qt/MFC; thu gọn không thu hồi vùng đã dành. Giữ nguyên DLL 2026. Đạt mô phỏng Ruby/DOM, chưa chạy SketchUp thật."
+      "filename": "81ART_Tools_v1.8.31.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.31.rbz",
+      "sha256": "0f992c9823aa700f04d50fe9cebd23f13f65169c7969d3647c88a8c4f2c7cb80",
+      "size": 480835,
+      "notes": "Icon Workspace và toolbar 2022/2023/2026: ưu tiên icon gốc của từng lệnh và plugin, không ép đỏ đen; dùng icon nhiều màu dự phòng khi thiếu hoặc không đọc được ảnh gốc. Giữ nền đen, logo 81ART và cấu hình nhóm/yêu thích; DLL nguyên trạng. Mở lại SketchUp để khôi phục icon gốc. Đạt kiểm thử Ruby mô phỏng, chưa kiểm thử SketchUp thật."
     },
     {
       "id": "styles",
