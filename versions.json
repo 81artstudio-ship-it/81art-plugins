@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.3.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.3.0.rbz",
-      "sha256": "b5ab96de25ba1b546760fc49981f199f8dd6b0b360e113aa42713956b36e4e5e",
-      "size": 20353,
-      "notes": "Tự tách định nghĩa Group/Component dùng chung có nhãn ABF, kiểm tra số đường dẫn nhãn trước/sau, Undo và bảo vệ nhóm khóa. Sau khi tách gọi Gắn nhãn ABF nếu nhận diện được. Không phá Group hay sửa ID nội bộ. Hot reload từ 1.1.0 trở lên; đã kiểm tra gói, JS và mô phỏng, chưa chạy ABF native.",
+      "filename": "81ART_Panel_Finder_v1.4.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.4.0.rbz",
+      "sha256": "8659665f9ea0162103b7b3aaed4b68564ce4fca2f0bfbe2c7f8040bd72f97a55",
+      "size": 22006,
+      "notes": "Đọc ID ABF thực tế (board-index/is-board/is-label) từ cấu trúc xác minh trên SKP mẫu. Sửa ID trùng của Solid Group mất nhãn; giữ ID tấm có nhãn, đổi tiền tố ID tương ứng, không đổi hình học hoặc cờ gia công. Báo tấm thiếu nhãn, Undo; không khẳng định Nesting/CNC đã hoàn tất. Hot reload từ 1.1.0+, hỗ trợ API Solid Group 2026.0.",
       "min_core": "1.8.7"
     },
     {
