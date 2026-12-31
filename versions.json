@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.23",
+      "version": "1.8.24",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.23.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.23.rbz",
-      "sha256": "394e2610197c75684bfae0f41c347201e3c1a6d8cb51febeb22ca48f88500c52",
-      "size": 319991,
-      "notes": "Tools 1.8.23: giảm lag Xuất Scene. Không tự chuyển/render tất cả scene khi mở; xem trước từng view hoặc tối đa 12 view đã chọn/lượt, JPG 224 px không khử răng cưa. Chuyển scene nhanh mặc định tạm tắt Animation, khôi phục khi hoàn tất/hủy/lỗi; tránh refresh cưỡng bức trước mỗi ảnh, nhường vòng lặp giữa ảnh. Giữ PNG/JPG, độ phân giải và chất lượng xuất mặc định; thêm tùy chọn tắt khử răng cưa. Giữ Workspace, DLL native, các plugin khác. Kiểm thử timer, Ruby/DOM mô phỏng, chưa đo trên SketchUp thật; cần khởi động lại."
+      "filename": "81ART_Tools_v1.8.24.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.24.rbz",
+      "sha256": "f4a9c2250fb9062d79ea5c331775b72d57afd7a6995ff2d32221f62a9bca454a",
+      "size": 455606,
+      "notes": "Bỏ nút Tất cả khỏi 81ART Ribbon - Nhóm native; chuyển tab cũ sang nhóm khả dụng. Bộ 40 kiểu icon đen–đỏ 24/32 px dùng chung cho 81ART Tools, Ribbon và Workspace, không đổi icon plugin ngoài. Không thay đổi DLL native hoặc logic công cụ. Cập nhật lõi cần lưu model và mở lại SketchUp một lần."
     },
     {
       "id": "styles",
