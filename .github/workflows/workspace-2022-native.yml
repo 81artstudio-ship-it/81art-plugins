@@ -1,0 +1,33 @@
+name: Workspace 2022 MFC reserved dock proof
+on:
+  push:
+    branches: [workspace-2022-mfc-ci]
+    paths: ['native_mfc_engine/**', '.github/workflows/workspace-2022-native.yml']
+permissions:
+  contents: read
+jobs:
+  mfc-host:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify MSVC x64 MFC SDK
+        shell: pwsh
+        run: |
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.VisualStudio.Component.VC.ATLMFC -property installationPath
+          if (-not $vs) { throw 'MFC SDK unavailable on runner' }
+      - name: Compile and test MFC simulated host
+        shell: pwsh
+        run: |
+          cmake -S native_mfc_engine -B build/mfc -A x64
+          if ($LASTEXITCODE -ne 0) { throw 'CMake configure failed' }
+          cmake --build build/mfc --config Release --parallel
+          if ($LASTEXITCODE -ne 0) { throw 'MFC compilation failed' }
+          ctest --test-dir build/mfc -C Release --output-on-failure
+          if ($LASTEXITCODE -ne 0) { throw 'MFC layout test failed' }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: workspace-2022-mfc-layout-proof-not-for-installation
+          path: build/mfc/Release/art81_mfc_probe.dll
+          if-no-files-found: error
+          retention-days: 7
