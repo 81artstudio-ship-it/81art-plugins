@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.31",
+      "version": "1.8.32",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.31.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.31.rbz",
-      "sha256": "0f992c9823aa700f04d50fe9cebd23f13f65169c7969d3647c88a8c4f2c7cb80",
-      "size": 480835,
-      "notes": "Icon Workspace và toolbar 2022/2023/2026: ưu tiên icon gốc của từng lệnh và plugin, không ép đỏ đen; dùng icon nhiều màu dự phòng khi thiếu hoặc không đọc được ảnh gốc. Giữ nền đen, logo 81ART và cấu hình nhóm/yêu thích; DLL nguyên trạng. Mở lại SketchUp để khôi phục icon gốc. Đạt kiểm thử Ruby mô phỏng, chưa kiểm thử SketchUp thật."
+      "filename": "81ART_Tools_v1.8.32.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.32.rbz",
+      "sha256": "40dacfc629cc8f3d953ba1f29e02225d3103ab72fbce5615521acd8ff7ca167f",
+      "size": 483231,
+      "notes": "Windows SketchUp 2022/2023: không tự mở hai toolbar native nổi cùng Workspace đồ họa, chuyển chế độ loại trừ; nút Workspace trên Tools. Bổ sung menu Chẩn đoán Workspace 2022/2023 chỉ đọc phiên bản Qt/MFC, class cửa sổ, không đọc nội dung model/tài khoản, không gửi mạng. Chưa có backend Qt5/MFC khóa cứng, vẫn cần ghim vùng dành riêng. Giữ nguyên DLL 2026 và icon gốc. Mô phỏng đạt, chưa chạy SketchUp thật."
     },
     {
       "id": "styles",
