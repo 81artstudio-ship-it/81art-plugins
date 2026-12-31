@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.28",
+      "version": "1.8.29",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.28.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.28.rbz",
-      "sha256": "9e9a66576fa1a759da684ab1ccd24826a616db9de34a41bfa9d4a6d0c9a9dd8d",
-      "size": 471345,
-      "notes": "Windows SketchUp 2022/2023: Workspace dùng toolbar dock gốc; đồng bộ nhóm công việc, LU/SuQ, nhóm tự tạo, yêu thích, thu gọn và công cụ ngoài. Kéo toolbar lên trên lần đầu, mở lại SketchUp để dọn thứ tự/nút đã bỏ. Không nạp DLL Qt 2026 vào bản cũ; giữ nguyên backend 2026. Kiểm thử Ruby/mô phỏng, chưa kiểm thử SketchUp thật."
+      "filename": "81ART_Tools_v1.8.29.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.29.rbz",
+      "sha256": "c6f0f65227be93c7a269ee08eaf0bd6b33c2135a933604086c8bc4382909f1d0",
+      "size": 472110,
+      "notes": "Workspace: bổ sung Tài khoản và Kiểm tra cập nhật ngay đầu thanh nhóm 2022/2023, đầu hàng công cụ mọi mục 2026. Dùng hộp tài khoản/updater sẵn có, khóa an toàn lúc bảo trì; không sửa lựa chọn plugin. Dành hai vị trí trong giới hạn 200 nút. Giữ DLL nguyên trạng. Ruby và mô phỏng đạt, chưa chạy SketchUp thật."
     },
     {
       "id": "styles",
