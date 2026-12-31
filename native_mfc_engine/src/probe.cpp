@@ -7,6 +7,7 @@
 #include <algorithm>
 #include <cstdlib>
 #include <cwchar>
+#include <cstdio>
 
 namespace {
 constexpr wchar_t cls[]=L"ART81_MFC_Reserved_Dock_Proof";
@@ -14,7 +15,8 @@ HWND parent=nullptr, pane=nullptr, rail=nullptr;
 HMODULE module=nullptr;
 const char* status="not attached";
 bool compact=false;
-unsigned layoutPasses=0;
+unsigned layoutPasses=0, sizeParentCalls=0, visibleCalls=0, queryCalls=0;
+char diagnostic[384]{};
 int fail(const char* why){status=why;return 0;}
 bool onThread(HWND hwnd){
     DWORD pid=0; const DWORD tid=GetWindowThreadProcessId(hwnd,&pid);
@@ -35,8 +37,11 @@ void requestLayout(HWND hwnd){
 LRESULT CALLBACK windowProc(HWND hwnd,UINT msg,WPARAM wp,LPARAM lp){
     switch(msg){
     case WM_SIZEPARENT:{
+        ++sizeParentCalls;
         auto* layout=reinterpret_cast<AFX_SIZEPARENTPARAMS*>(lp);
         if(!layout || !IsWindowVisible(hwnd))return 0;
+        ++visibleCalls;
+        if(!layout->hDWP)++queryCalls;
         auto r=layout->rect;
         const int size=height(hwnd);
         if(w(r)<100||h(r)<size+100)return 0;
@@ -101,12 +106,18 @@ int art81_mfc_probe_attach(HWND frame){
     UINT id=0;
     for(UINT i=0xE8F0;i<=0xE8FE;++i)if(!GetDlgItem(frame,i)){id=i;break;}
     if(!id||!registerClass())return fail("no free control-bar ID or class registration failed");
-    parent=frame;pane=view;compact=false;layoutPasses=0;
+    parent=frame;pane=view;compact=false;layoutPasses=0;sizeParentCalls=0;visibleCalls=0;queryCalls=0;
     rail=CreateWindowExW(0,cls,L"",WS_CHILD|WS_CLIPSIBLINGS|WS_CLIPCHILDREN,0,0,0,0,frame,reinterpret_cast<HMENU>(static_cast<UINT_PTR>(id)),module,nullptr);
     if(!rail){rollback();return fail("child creation failed");}
     SetWindowPos(rail,HWND_TOP,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_NOACTIVATE|SWP_SHOWWINDOW);
     requestLayout(frame);
-    if(!verified(before,height(frame),0)){rollback();return fail("host did not reserve verified pane space; rolled back");}
+    if(!verified(before,height(frame),0)){
+        const auto after=bounds(pane), bar=bounds(rail);
+        std::snprintf(diagnostic,sizeof(diagnostic),
+            "MFC layout rejected; messages=%u visible=%u queries=%u deferred=%u before=%d after=%d bar=%dx%d expected=%d overlap=%d; rolled back",
+            sizeParentCalls,visibleCalls,queryCalls,layoutPasses,h(before),h(after),w(bar),h(bar),height(frame),overlaps(after,bar)?1:0);
+        rollback();return fail(diagnostic);
+    }
     status="MFC layout reserved; proof only";return 1;
 }
 int art81_mfc_probe_compact(int value){
