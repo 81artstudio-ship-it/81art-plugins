@@ -341,14 +341,14 @@
     {
       "id": "workspace",
       "name": "81ART Workspace",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "loader": "art81_workspace.rb",
-      "filename": "81ART_Workspace_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Workspace_v1.1.0.rbz",
-      "sha256": "f93919f81279beb28e95cfa1f2d1a2dec6f8c02207ecbb5b506a6d2410a2cab6",
-      "size": 4688,
-      "min_core": "1.8.12",
-      "notes": "Thay Workspace nổi bằng nút mở Workspace cố định của Tools 1.8.12. Không mở cửa sổ nổi; nếu Qt không tương thích, dùng toolbar native cũ. Cập nhật Tools trước rồi mở lại SketchUp; hỗ trợ nạp nóng launcher."
+      "filename": "81ART_Workspace_v1.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Workspace_v1.1.1.rbz",
+      "sha256": "d9ff2270db747b536831a48757314873b8cce1bf47628e4d4cbf509127de4e90",
+      "size": 5652,
+      "min_core": "1.8.32",
+      "notes": "Thống nhất launcher Workspace với 81ART Tools: không gọi toolbar native cũ riêng. Windows SketchUp 2022/2023 chỉ giữ nút launcher của Tools sau khởi động lại; alias menu Extensions vẫn dùng chung. 2026 giữ launcher native. Yêu cầu Tools 1.8.32+. Kiểm thử Ruby mô phỏng; không thay đổi cơ chế ghim. Yêu cầu khởi động lại để bỏ nút launcher cũ."
     },
     {
       "id": "fengshui",
