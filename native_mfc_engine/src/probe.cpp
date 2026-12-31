@@ -33,6 +33,8 @@ bool overlaps(const RECT& a,const RECT& b){RECT r{};return IntersectRect(&r,&a,&
 void requestLayout(HWND hwnd){
     RECT r{};GetClientRect(hwnd,&r);
     SendMessageW(hwnd,WM_SIZE,IsZoomed(hwnd)?SIZE_MAXIMIZED:SIZE_RESTORED,MAKELPARAM(w(r),h(r)));
+    // MFC can defer frame layout until its idle-update pass.
+    SendMessageW(hwnd,WM_IDLEUPDATECMDUI,TRUE,0);
 }
 LRESULT CALLBACK windowProc(HWND hwnd,UINT msg,WPARAM wp,LPARAM lp){
     switch(msg){
@@ -104,7 +106,7 @@ int art81_mfc_probe_attach(HWND frame){
     if(!view||GetParent(view)!=frame||!IsWindowVisible(view))return fail("no direct MFC leftover pane; no changes made");
     const auto before=bounds(view);if(w(before)<500||h(before)<300)return fail("pane too small");
     UINT id=0;
-    for(UINT i=0xE8F0;i<=0xE8FE;++i)if(!GetDlgItem(frame,i)){id=i;break;}
+    for(UINT i=AFX_IDW_CONTROLBAR_FIRST+40;i<=AFX_IDW_CONTROLBAR_FIRST+79 && i<=AFX_IDW_CONTROLBAR_LAST;++i)if(!GetDlgItem(frame,i)){id=i;break;}
     if(!id||!registerClass())return fail("no free control-bar ID or class registration failed");
     parent=frame;pane=view;compact=false;layoutPasses=0;sizeParentCalls=0;visibleCalls=0;queryCalls=0;
     rail=CreateWindowExW(0,cls,L"",WS_CHILD|WS_CLIPSIBLINGS|WS_CLIPCHILDREN,0,0,0,0,frame,reinterpret_cast<HMENU>(static_cast<UINT_PTR>(id)),module,nullptr);
