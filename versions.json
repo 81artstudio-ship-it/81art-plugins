@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.0.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.2.rbz",
-      "sha256": "1629109df728019cd5d2fba31c0aef25ad5889b75a1fee9eb5e768c006615ab0",
-      "size": 38543,
+      "filename": "81ART_AI_Assistant_v2.0.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.3.rbz",
+      "sha256": "4454ddfc02b298f93a22b8f8f3defb864ccbb0c9d6310399b2268081cda18a11",
+      "size": 41478,
       "min_core": "1.8.36",
-      "notes": "Ctrl+V trong ô chat: dán chữ bình thường hoặc đính kèm ảnh clipboard PNG/JPG/WEBP (8 MB/ảnh, tối đa 4 tệp); không tự gửi, ảnh tạm dọn khi bỏ hoặc đóng. Enter gửi, Shift+Enter xuống dòng; giữ ảnh/PDF/DXF, Agent và nạp nóng. Đã kiểm tra mô phỏng UI paste/Enter và CRC; chưa chạy SketchUp Windows thật."
+      "notes": "Đọc liên kết mặt bằng/mặt cắt/cao độ, tính chuỗi dim; ưu tiên compose dựng phần đủ dữ liệu, đánh dấu chi tiết tạm, chỉ hỏi khi thực sự thiếu dữ liệu chặn việc dựng. 72 bước, 300 giây cho hồ sơ, giữ 4 lượt chat cùng model/bộ hồ sơ trong RAM. Giữ Ctrl+V, Enter, PDF/DXF, nạp nóng, duyệt và Undo. Đã kiểm tra tĩnh JS, hợp đồng, CRC; chưa thử Codex/SketchUp trên Windows."
     }
   ]
 }
