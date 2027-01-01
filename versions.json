@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v0.1.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.4.rbz",
-      "sha256": "82668cb52581dac220a94c3c44d5c00c36ff5729b8af2c1db9d81992c0594116",
-      "size": 21871,
+      "filename": "81ART_AI_Assistant_v0.1.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.5.rbz",
+      "sha256": "bafc005215102a0c20199788a04db6408bc8a13652e4859887ffc78deb7b7f3e",
+      "size": 21729,
       "min_core": "1.8.36",
-      "notes": "Trợ lý dựng phụ: Codex chạy Windows ẩn console (CreateProcessW, chỉ truyền handle I/O); ghi nhớ quyền gửi và có thể bỏ tick; thêm dựng tủ ván rời 17 mm, hậu 9 mm lùi 9 mm, khoang/đợt/cánh tùy chọn; tạo khối/tấm có tên, vị trí tự động hoặc bắt điểm trực tiếp với khung bao. Vẫn duyệt thao tác, Undo, không tự tạo phụ kiện CNC. Đã kiểm tra mô phỏng UI, công thức tấm không chồng lấn, CRC và hợp đồng tĩnh. Chưa chạy Windows/SketchUp thật. Giữ profile nạp nóng v1."
+      "notes": "Bỏ hẳn ô checkbox cho phép gửi dữ liệu. Chỉ gửi câu hỏi và thông tin vùng chọn khi người dùng chủ động bấm Gửi tới Codex; không tự gửi khi click chọn hoặc gõ. Hiển thị dòng thông tin ngắn, không gửi SKP/ảnh. Giữ chức năng dựng phụ và profile nạp nóng v1. Đã thử mô phỏng giao diện và đối chiếu gói, chưa chạy SketchUp Windows."
     }
   ]
 }
