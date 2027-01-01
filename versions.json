@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.33",
+      "version": "1.8.34",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.33.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.33.rbz",
-      "sha256": "c91ad8f6f7cf6077b66883147bdf211a91f41c2172294f17dcd0ad555d0a060b",
-      "size": 522546,
-      "notes": "SketchUp 2023 Windows Qt 5.15.5 x64: bổ sung Ribbon native cố định THỬ NGHIỆM từ DLL build Windows và kiểm thử mô phỏng; lần đầu cần bấm Workspace, chỉ nạp khi đúng Qt và SHA-256, nếu lỗi quay về giao diện đồ họa, không lặp nạp sau lỗi khởi động. SketchUp 2022 giữ cơ chế ghim vùng dành riêng (MFC native còn nghiên cứu); 2026 giữ nguyên hai DLL. Chưa kiểm thử SketchUp thật."
+      "filename": "81ART_Tools_v1.8.34.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.34.rbz",
+      "sha256": "8448f59f43767c9ccc3ae3928ba28bf103340f4621ab7b718f5d92a0256982ac",
+      "size": 521095,
+      "notes": "Loại bỏ hai thanh 81ART Ribbon - Nhóm và các thanh Ribbon nhóm cũ; không tự tạo khi khởi động hoặc khi Native Qt lỗi. Giữ Workspace cố định 2026/2023, chế độ tương thích Workspace 2022/2023 và công cụ 81ART. Không đổi DLL. Cập nhật lõi cần mở lại SketchUp một lần."
     },
     {
       "id": "styles",
