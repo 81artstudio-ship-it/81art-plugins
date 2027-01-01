@@ -329,14 +329,14 @@
     {
       "id": "electrical",
       "name": "81ART Điện – thiết bị điện & ray đèn nam châm",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "loader": "art81_electrical.rb",
-      "filename": "81ART_Electrical_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.2.0.rbz",
-      "sha256": "394d6295c11645eab39cf559ef3e37600250ced0a2707b31ecb1c2dc40b22f10",
-      "size": 128519,
+      "filename": "81ART_Electrical_v1.2.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Electrical_v1.2.1.rbz",
+      "sha256": "0f2b56d7596faf3555a933bff2986727d2f216848534b07233841a0c39c3a49d",
+      "size": 52784,
       "min_core": "1.8.7",
-      "notes": "81ART Điện 1.2.0: bổ sung thiết kế cụm thiết bị 1–8 mô-đun công tắc/ổ cắm/USB/LAN/nắp trống, ghép ngang/dọc, chỉnh thứ tự, màu, cao độ, phòng và đặt lên tường. Lưu/mở/xóa mẫu cục bộ; đổi màu/thay thiết kế hàng loạt cụm quản lý, giữ vị trí, bỏ qua khóa; thống kê theo phòng, đếm bản sao, xuất Excel XLSX thật. Mô hình minh họa nguyên bản, không phải mẫu hãng. Giữ nguyên đặt SKP, đèn và ray 1.1.5; lỗi khoét trên model cụ thể chưa xác minh. Đã kiểm tra Ruby mô phỏng, DOM, XLSX, RBZ; chưa chạy trực tiếp SketchUp. Mở lại SketchUp."
+      "notes": "Thêm Khối lượng LED theo tấm ván (chọn Group/Component, quét cả nhóm lồng, tính theo chiều dài/cạnh ngắn/chu vi/đường cong mặt lớn, số dải và chừa đầu). Gợi ý cắt cây nhôm 2m/3m, cuộn LED 5m và dư dự phòng; dự toán nguồn 5A/10A theo điện áp và W/m nhập thực tế, báo dải quá tải. Không sửa model; không tự xác định rãnh chưa đánh dấu. Giữ đặt điện, ray, ghép cụm và thống kê cũ. Chưa chạy SketchUp thật."
     },
     {
       "id": "workspace",
