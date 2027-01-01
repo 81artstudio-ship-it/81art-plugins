@@ -1,0 +1,28 @@
+name: Panel Finder 1.5.3 selection material validation
+on:
+  push:
+    branches: [panel-finder-153-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check Ruby and selection material behavior
+        run: |
+          mkdir rbz_check
+          unzip -q 81ART_Panel_Finder_v1.5.3.rbz -d rbz_check
+          find rbz_check -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/panel_finder_153_selection.rb rbz_check/art81_panel_finder/main.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=next(x for x in json.loads(pathlib.Path('versions.json').read_text())['plugins'] if x['id']=='panel_finder')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_panel_finder/art81_contract.json'))
+              assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+          print('PASS manifest and RBZ contract')
+          PY
