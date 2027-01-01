@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.4.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.4.0.rbz",
-      "sha256": "8659665f9ea0162103b7b3aaed4b68564ce4fca2f0bfbe2c7f8040bd72f97a55",
-      "size": 22006,
-      "notes": "Đọc ID ABF thực tế (board-index/is-board/is-label) từ cấu trúc xác minh trên SKP mẫu. Sửa ID trùng của Solid Group mất nhãn; giữ ID tấm có nhãn, đổi tiền tố ID tương ứng, không đổi hình học hoặc cờ gia công. Báo tấm thiếu nhãn, Undo; không khẳng định Nesting/CNC đã hoàn tất. Hot reload từ 1.1.0+, hỗ trợ API Solid Group 2026.0.",
+      "filename": "81ART_Panel_Finder_v1.5.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.0.rbz",
+      "sha256": "649758962fdeefe0fad043fe60e78bc04a1610f23cb07017e24be1d9bd502d27",
+      "size": 27878,
+      "notes": "Thêm Explode để Nesting: tháo các lớp Group/Component thuần chứa nhóm con trong vùng chọn cấp gốc, giữ nguyên chi tiết có hình học, nhãn và ID ABF; bỏ qua nhóm hỗn hợp/khóa/ẩn, kiểm tra biến đổi và vật liệu, Undo một bước. Giữ chức năng sửa ID và gom vật liệu cũ. Hot reload từ 1.4.0; cần kiểm thử trên SketchUp thực tế.",
       "min_core": "1.8.7"
     },
     {
