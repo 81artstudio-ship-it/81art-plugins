@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.12.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.12.rbz",
-      "sha256": "a650b8c92ff866104024957676125c1a8471e92f130e85a5c7b7524b02778cc8",
-      "size": 7282,
+      "filename": "81ART_Drawer_Box_v1.0.13.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.13.rbz",
+      "sha256": "99e83acf5558d28f2fc707e53c9331ae787e5f9272af4f94d4e9a9aea77988ea",
+      "size": 11137,
       "min_core": "1.8.2",
-      "notes": "Đáy/hậu 9 mm lùi 17 mm, ăn vào 4 tấm bao 9 mm mỗi cạnh (lọt lòng +18 mm theo 2 chiều), KHÔNG soi rãnh; giao khối có chủ đích để giữ tấm chữ nhật. Mỗi group mới kế thừa vật liệu khối gốc hoặc mặt ngoài tương ứng theo hướng tủ, không sao chép UV tùy chỉnh. Giữ Pegboard và profile nạp nóng. Mô phỏng 104 kích thước và ánh xạ hướng; chưa thử SketchUp thật."
+      "notes": "Tạo thùng tủ 17 mm từ khối đùn thẳng có biên dạng đa giác đứng (vát, bậc, gầm cầu thang). Chọn mặt trước; từng tấm bao có trục riêng, góc vuông nối hông chạy suốt, góc xiên nối vát; hậu 9 mm lùi 17 mm, ăn vào bao 9 mm không soi rãnh. Giữ vật liệu, không sao chép UV tùy chỉnh. Kiểm tra biên dạng và Solid, từ chối khối hẹp hoặc không đùn thẳng. Giữ thuật toán hộp chữ nhật, Pegboard và hot reload. Mô phỏng 6 biên dạng, chưa thử SketchUp thật; kiểm tra mối vát trước CNC."
     },
     {
       "id": "wc_glass",
