@@ -373,6 +373,18 @@
       "size": 13849,
       "min_core": "1.8.22",
       "notes": "Tối giản thước trong model: một nét mảnh 2px theo thước đang chọn, vạch vừa đủ; bỏ 3 dải màu dày và bảng đen. Hai dòng kích thước/cung tại đầu thước, Tab đổi 522/429/388. Giữ nguyên cách đo, thuật toán, profile hot reload từ 1.2.0. Đã xác minh ZIP, hash, hợp đồng nạp nóng; chưa kiểm tra hình ảnh trong SketchUp thật."
+    },
+    {
+      "id": "ai_assistant",
+      "name": "81ART AI Assistant (Bản thử nghiệm)",
+      "version": "0.1.0",
+      "loader": "art81_ai_assistant.rb",
+      "filename": "81ART_AI_Assistant_v0.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.0.rbz",
+      "sha256": "413522b5916a001da2c179f9a703815319cfd47869197422c78380c6bee7ac5b",
+      "size": 12249,
+      "min_core": "1.8.36",
+      "notes": "Trợ lý AI v0.1.0: đọc tối đa 40 đối tượng vùng chọn, kích thước bao/vật liệu/Tag/số Scene. Chat qua Codex CLI do người dùng cài và đăng nhập, gửi dữ liệu có đồng ý; yêu cầu độc lập. Lập phương án JSON và duyệt trước khi đổi tên, dịch, sao chép, xoay Z, tạo hộp đặc hoặc gọi công cụ 81ART cho phép. Không thực thi Ruby do AI sinh; kiểm tra vùng chọn, tham số, Undo; tiến trình riêng có timeout và dừng timer khi xong. Chưa có ảnh, dựng tủ tự động, Smart Library hoặc AI Render. Kiểm tra JS và RBZ; chưa thử Ruby/SketchUp/Codex thật. Cần mở lại SketchUp lần cài đầu."
     }
   ]
 }
