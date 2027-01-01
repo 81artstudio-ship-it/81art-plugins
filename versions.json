@@ -316,14 +316,14 @@
     },
     {
       "id": "panel_finder",
-      "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.5.4",
+      "name": "81ART Gia công",
+      "version": "1.5.5",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.5.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.4.rbz",
-      "sha256": "88c209747398e80c80f0f33c109c15326f2136652d898dbe1dc3189e3291ec0f",
-      "size": 35243,
-      "notes": "Thêm Bóc bản lề cánh tủ: nhấp từng cánh hoặc đọc nhiều Group/Component đang chọn; đọc kích thước, đếm theo từng instance, nhấp lại bỏ cánh. Ước khối lượng theo mật độ ván và phụ kiện; dự toán 2–5 bản lề theo chiều cao/tải tham khảo Onsys/Intermat, chỉnh ngưỡng và số lượng riêng; cánh rộng/vượt bảng phải chốt tay. Không khoan, không sửa model; giữ các công cụ Nesting cũ. Chưa kiểm thử SketchUp thật.",
+      "filename": "81ART_Panel_Finder_v1.5.5.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.5.rbz",
+      "sha256": "1d35aaf068198a0b96f6347f8f9084e9ed587ae046dd9acd5b6f8b1bee048793",
+      "size": 41812,
+      "notes": "Đổi tên 81ART Gia công, giữ ID panel_finder/loader; bố cục tab Tìm tấm, ABF, Chuẩn bị CNC, Vật liệu, Phụ kiện. Bản lề: A/B/C, góc 155/165/170, tủ góc, kính/nhôm, cánh dày; thường/giảm chấn/nhấn mở. Ray ngăn kéo: nhấp thùng hoặc đọc vùng chọn, 10 loại ray, chiều dài 250–500 mm gợi ý theo chiều sâu; chỉnh trục, số bộ/cặp. Tổng hợp theo mã, quy cách, ĐVT, CSV; chưa chốt báo riêng. Giữ các tính năng cũ. Mở lại SketchUp để đổi tên menu. Chưa kiểm thử SketchUp thật.",
       "min_core": "1.8.7"
     },
     {
