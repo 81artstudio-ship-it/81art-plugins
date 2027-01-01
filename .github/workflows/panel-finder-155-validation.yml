@@ -1,0 +1,40 @@
+name: Gia cong 1.5.5 hardware and layout validation
+on:
+  push:
+    branches: [panel-finder-155-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify Ruby, hardware scan, quantity and HTML
+        run: |
+          mkdir rbz_check
+          unzip -q 81ART_Panel_Finder_v1.5.5.rbz -d rbz_check
+          find rbz_check -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/panel_finder_155_hardware.rb rbz_check/art81_panel_finder/main.rb
+          find rbz_check -name '*.js' -print0 | xargs -0 -n1 node --check
+          node tests/panel_finder_155_hardware.js "$(pwd)/rbz_check/art81_panel_finder/hardware_calc.js"
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          from html.parser import HTMLParser
+          p=next(x for x in json.loads(pathlib.Path('versions.json').read_text())['plugins'] if x['id']=='panel_finder')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          class Parser(HTMLParser):
+              def __init__(self): super().__init__(); self.ids=[]; self.src=[]
+              def handle_starttag(self,tag,attrs):
+                  d=dict(attrs)
+                  if 'id' in d:self.ids.append(d['id'])
+                  if tag=='script' and 'src' in d:self.src.append(d['src'])
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_panel_finder/art81_contract.json'))
+              assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+              parser=Parser();parser.feed(z.read('art81_panel_finder/dialog.html').decode())
+              assert len(parser.ids)==len(set(parser.ids))
+              assert all('art81_panel_finder/'+x in z.namelist() for x in parser.src)
+              assert set(['hingeRows','rayRows','hardwareRows','hardwareExport','query','flatten','abfFix','selectionMaterialScan']).issubset(parser.ids)
+          PY
