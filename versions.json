@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.14.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.14.rbz",
-      "sha256": "d7f364bcd3fd83640b597b337d950d3b1054c7e5cea517052de731b1fed605d6",
-      "size": 13470,
+      "filename": "81ART_Drawer_Box_v1.0.15.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.15.rbz",
+      "sha256": "f4c18714fdd85e0d4037af1e7277b810346a29ca4a10cfa811ab5c19528f6303",
+      "size": 14756,
       "min_core": "1.8.2",
-      "notes": "Thêm Căn trục tấm tự động theo cạnh dài mặt chính và Căn trục tấm theo cạnh bấm chọn: đổi hệ tọa độ cục bộ tấm Solid, không dựng lại hình học, kiểm tra vị trí đỉnh/thể tích kín và tách riêng Component dùng chung. Từ chối khối có nhóm con, trục phản chiếu/xiên, Dynamic Component, cụm cha dùng chung. Giữ chức năng thùng tủ vát, Pegboard và profile cập nhật nóng; sau cập nhật nóng hiện menu riêng 81ART Tạo tủ • Chỉnh trục, sau lần mở bình thường nằm trong Tạo hộp / thùng tủ. Mô phỏng 144 trường hợp, chưa kiểm thử SketchUp thật hoặc UV tùy chỉnh."
+      "notes": "Sửa lỗi hoàn tác Căn trục tấm: kiểm tra tọa độ đỉnh mới thay vì tham chiếu Vertex cũ, dung sai 0,05 mm; kiểm tra số cạnh/mặt, liên kết và vật liệu; cập nhật bounds ngay trong operation. Nếu cách đổi toàn bộ mặt/cạnh không đạt, hoàn tác rồi thử đổi cạnh một lần; nếu vẫn lỗi báo chi tiết và giữ tấm nguyên. Giữ chức năng thùng tủ và cập nhật nóng. Mô phỏng 144 trường hợp đỉnh đổi thứ tự, kiểm tra từ chối sai lệch 0,1 mm; chưa kiểm thử SketchUp/UV trực tiếp."
     },
     {
       "id": "wc_glass",
