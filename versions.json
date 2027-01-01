@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v0.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.1.rbz",
-      "sha256": "7df2c7d8fd909ffc9e386b946478ddb2c265a07e387fa621ae2fbbe704273c20",
-      "size": 12549,
+      "filename": "81ART_AI_Assistant_v0.1.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.2.rbz",
+      "sha256": "3c8ca91e0f00cef947f7a75322640c167619657cd208da7d4ea30caef4d372a1",
+      "size": 15458,
       "min_core": "1.8.36",
-      "notes": "Sửa lỗi 'Phiên bản bộ nạp và gói không khớp': chuẩn hóa extension.version theo bộ kiểm tra Tools 1.8.36, đồng bộ manifest, hợp đồng và runtime. Bổ sung profile nạp nóng cho các bản sau. Giữ chức năng v0.1.0 và xác nhận dữ liệu trước khi gửi. Kiểm tra CRC và tất cả điều kiện hợp đồng tĩnh (bản cũ tái hiện lỗi regex, bản mới đạt); chưa chạy SketchUp thật. Cài lần đầu cần mở lại SketchUp."
+      "notes": "Tự nhận vùng chọn SketchUp (Group/Component/mặt/cạnh), bỏ chọn và chuyển model; xóa phương án cũ khi vùng chọn đổi. Tự dò Codex CLI, cài chính thức trên Windows bằng một nút, kiểm tra đăng nhập, không cần tự tìm EXE. Observer chỉ khi mở cửa sổ; gỡ khi đóng. Giữ profile nạp nóng v1. Đã kiểm tra mô phỏng giao diện, hợp đồng gói và CRC; chưa chạy thực tế Windows/SketchUp."
     }
   ]
 }
