@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.13.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.13.rbz",
-      "sha256": "99e83acf5558d28f2fc707e53c9331ae787e5f9272af4f94d4e9a9aea77988ea",
-      "size": 11137,
+      "filename": "81ART_Drawer_Box_v1.0.14.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.14.rbz",
+      "sha256": "d7f364bcd3fd83640b597b337d950d3b1054c7e5cea517052de731b1fed605d6",
+      "size": 13470,
       "min_core": "1.8.2",
-      "notes": "Tạo thùng tủ 17 mm từ khối đùn thẳng có biên dạng đa giác đứng (vát, bậc, gầm cầu thang). Chọn mặt trước; từng tấm bao có trục riêng, góc vuông nối hông chạy suốt, góc xiên nối vát; hậu 9 mm lùi 17 mm, ăn vào bao 9 mm không soi rãnh. Giữ vật liệu, không sao chép UV tùy chỉnh. Kiểm tra biên dạng và Solid, từ chối khối hẹp hoặc không đùn thẳng. Giữ thuật toán hộp chữ nhật, Pegboard và hot reload. Mô phỏng 6 biên dạng, chưa thử SketchUp thật; kiểm tra mối vát trước CNC."
+      "notes": "Thêm Căn trục tấm tự động theo cạnh dài mặt chính và Căn trục tấm theo cạnh bấm chọn: đổi hệ tọa độ cục bộ tấm Solid, không dựng lại hình học, kiểm tra vị trí đỉnh/thể tích kín và tách riêng Component dùng chung. Từ chối khối có nhóm con, trục phản chiếu/xiên, Dynamic Component, cụm cha dùng chung. Giữ chức năng thùng tủ vát, Pegboard và profile cập nhật nóng; sau cập nhật nóng hiện menu riêng 81ART Tạo tủ • Chỉnh trục, sau lần mở bình thường nằm trong Tạo hộp / thùng tủ. Mô phỏng 144 trường hợp, chưa kiểm thử SketchUp thật hoặc UV tùy chỉnh."
     },
     {
       "id": "wc_glass",
