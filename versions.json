@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v0.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.0.rbz",
-      "sha256": "413522b5916a001da2c179f9a703815319cfd47869197422c78380c6bee7ac5b",
-      "size": 12249,
+      "filename": "81ART_AI_Assistant_v0.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.1.rbz",
+      "sha256": "7df2c7d8fd909ffc9e386b946478ddb2c265a07e387fa621ae2fbbe704273c20",
+      "size": 12549,
       "min_core": "1.8.36",
-      "notes": "Trợ lý AI v0.1.0: đọc tối đa 40 đối tượng vùng chọn, kích thước bao/vật liệu/Tag/số Scene. Chat qua Codex CLI do người dùng cài và đăng nhập, gửi dữ liệu có đồng ý; yêu cầu độc lập. Lập phương án JSON và duyệt trước khi đổi tên, dịch, sao chép, xoay Z, tạo hộp đặc hoặc gọi công cụ 81ART cho phép. Không thực thi Ruby do AI sinh; kiểm tra vùng chọn, tham số, Undo; tiến trình riêng có timeout và dừng timer khi xong. Chưa có ảnh, dựng tủ tự động, Smart Library hoặc AI Render. Kiểm tra JS và RBZ; chưa thử Ruby/SketchUp/Codex thật. Cần mở lại SketchUp lần cài đầu."
+      "notes": "Sửa lỗi 'Phiên bản bộ nạp và gói không khớp': chuẩn hóa extension.version theo bộ kiểm tra Tools 1.8.36, đồng bộ manifest, hợp đồng và runtime. Bổ sung profile nạp nóng cho các bản sau. Giữ chức năng v0.1.0 và xác nhận dữ liệu trước khi gửi. Kiểm tra CRC và tất cả điều kiện hợp đồng tĩnh (bản cũ tái hiện lỗi regex, bản mới đạt); chưa chạy SketchUp thật. Cài lần đầu cần mở lại SketchUp."
     }
   ]
 }
