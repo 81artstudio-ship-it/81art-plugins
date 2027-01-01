@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.34",
+      "version": "1.8.35",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.34.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.34.rbz",
-      "sha256": "8448f59f43767c9ccc3ae3928ba28bf103340f4621ab7b718f5d92a0256982ac",
-      "size": 521095,
-      "notes": "Loại bỏ hai thanh 81ART Ribbon - Nhóm và các thanh Ribbon nhóm cũ; không tự tạo khi khởi động hoặc khi Native Qt lỗi. Giữ Workspace cố định 2026/2023, chế độ tương thích Workspace 2022/2023 và công cụ 81ART. Không đổi DLL. Cập nhật lõi cần mở lại SketchUp một lần."
+      "filename": "81ART_Tools_v1.8.35.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.35.rbz",
+      "sha256": "8740dd9a06d1e4cb958c601b90abf7360f3dc0b3e50f0ad6c2135b2a92307a6a",
+      "size": 521605,
+      "notes": "Tối ưu tác vụ nền: Workspace dựng lại danh mục theo ngữ cảnh hoặc 15 giây, giữ phản hồi nút 150 ms; cache icon/tùy chọn; quét plugin ngoài mỗi 120 giây khi bật; thư viện chia lát nhẹ và giãn thumbnail; dừng làm mới tài khoản sau 5 phút không dùng hoặc đăng xuất. Giữ bố cục, cache thư viện, DLL và chức năng. Cập nhật lõi cần mở lại SketchUp một lần; đã kiểm tra CRC và hợp đồng gói, chưa kiểm thử SketchUp thật."
     },
     {
       "id": "styles",
