@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.5.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.1.rbz",
-      "sha256": "3d0c30193e2748d8ad27082828499c2be1e5230f1da7604eeebf101f35019fdf",
-      "size": 28245,
-      "notes": "Sửa lỗi Explode hoàn tác do danh sách trả về khác dự kiến. Đưa chi tiết lá lên cấp gốc bằng definition và transform tích lũy; kiểm tra loại, tên, vật liệu, Tag, thuộc tính ABF trước khi xóa cụm bao. Giữ hình học, nhãn trong definition; ID đối tượng SketchUp có thể đổi. Undo một bước. Hỗ trợ hot reload; chưa kiểm thử SketchUp thật.",
+      "filename": "81ART_Panel_Finder_v1.5.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.2.rbz",
+      "sha256": "5c885bc2ea33b5b4fff827f550f01ea5f18b0cee2016180c5e14727b2399e9f0",
+      "size": 29008,
+      "notes": "Tìm ván bằng số (ví dụ 130) và Enter: ưu tiên board-index ABF chính xác; nếu không có, tìm số đúng trong tiền tố tên, Group#/Component# hoặc tên thuần số. Không khớp 1300/1130; tự chọn/zoom nếu duy nhất và quét đầy đủ, hiển thị danh sách nếu nhiều. Giữ Explode và sửa ID hiện tại. Hỗ trợ hot reload; chưa kiểm thử SketchUp thực tế.",
       "min_core": "1.8.7"
     },
     {
