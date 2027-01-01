@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.0.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.3.rbz",
-      "sha256": "4454ddfc02b298f93a22b8f8f3defb864ccbb0c9d6310399b2268081cda18a11",
-      "size": 41478,
+      "filename": "81ART_AI_Assistant_v2.0.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.4.rbz",
+      "sha256": "03b0693f4e9abe74331088f3ac2eafe198ac9914d7adb4051be936759262f2fe",
+      "size": 48539,
       "min_core": "1.8.36",
-      "notes": "Đọc liên kết mặt bằng/mặt cắt/cao độ, tính chuỗi dim; ưu tiên compose dựng phần đủ dữ liệu, đánh dấu chi tiết tạm, chỉ hỏi khi thực sự thiếu dữ liệu chặn việc dựng. 72 bước, 300 giây cho hồ sơ, giữ 4 lượt chat cùng model/bộ hồ sơ trong RAM. Giữ Ctrl+V, Enter, PDF/DXF, nạp nóng, duyệt và Undo. Đã kiểm tra tĩnh JS, hợp đồng, CRC; chưa thử Codex/SketchUp trên Windows."
+      "notes": "Chế độ build_layout riêng cho mặt bằng trực giao. Ruby sinh tường/ô cửa, lanh tô, bậu từ tọa độ; kiểm tra khung, tường chồng, ô cửa bị chắn, thiết bị lấn tường và kích thước nhóm sau dựng. Sơ đồ mặt bằng và nguồn kích thước để duyệt; thiết bị mô phỏng theo hướng. Một lượt tự sửa phương án nếu kiểm tra lỗi. Giữ Agent chung, Ctrl+V, PDF/DXF, nạp nóng, Undo. Đã kiểm tra JS, tính toán độc lập và CRC; chưa chạy Ruby/SketchUp Windows."
     }
   ]
 }
