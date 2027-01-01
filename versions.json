@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.1.rbz",
-      "sha256": "efbf323a755d7271233cdf1c2186d6e7b9e93d47497d98daf36ea587af45ef18",
-      "size": 36950,
+      "filename": "81ART_AI_Assistant_v2.0.2.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.2.rbz",
+      "sha256": "1629109df728019cd5d2fba31c0aef25ad5889b75a1fee9eb5e768c006615ab0",
+      "size": 38543,
       "min_core": "1.8.36",
-      "notes": "Enter gửi, Shift+Enter xuống dòng, không gửi khi IME đang tổ hợp. Đính kèm tối đa 4 tệp: ảnh PNG/JPEG/WEBP qua Codex --image; PDF render Windows theo trang (tối đa 3/tệp, tổng 6 ảnh/trang), đọc text nếu sẵn pdftotext; DXF ASCII đọc đơn vị, DIMENSION, tọa độ LINE/LWPOLYLINE/CIRCLE/ARC và text có giới hạn. Không đoán tỷ lệ pixel/đơn vị, DWG cần xuất DXF hoặc import rồi chọn CAD trong SketchUp. Không sửa model trong bước đọc file; chỉ gửi khi chủ động gửi, tệp giữ trong dialog và bỏ được. Giữ nạp nóng và v2 Agent. Kiểm tra mô phỏng UI Enter/IME/đính kèm, CRC và hợp đồng; chưa chạy Ruby/WinRT/Codex trên Windows thật."
+      "notes": "Ctrl+V trong ô chat: dán chữ bình thường hoặc đính kèm ảnh clipboard PNG/JPG/WEBP (8 MB/ảnh, tối đa 4 tệp); không tự gửi, ảnh tạm dọn khi bỏ hoặc đóng. Enter gửi, Shift+Enter xuống dòng; giữ ảnh/PDF/DXF, Agent và nạp nóng. Đã kiểm tra mô phỏng UI paste/Enter và CRC; chưa chạy SketchUp Windows thật."
     }
   ]
 }
