@@ -6,13 +6,13 @@
     {
       "id": "tools",
       "name": "81ART Tools",
-      "version": "1.8.35",
+      "version": "1.8.36",
       "loader": "art81_tools.rb",
-      "filename": "81ART_Tools_v1.8.35.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.35.rbz",
-      "sha256": "8740dd9a06d1e4cb958c601b90abf7360f3dc0b3e50f0ad6c2135b2a92307a6a",
-      "size": 521605,
-      "notes": "Tối ưu tác vụ nền: Workspace dựng lại danh mục theo ngữ cảnh hoặc 15 giây, giữ phản hồi nút 150 ms; cache icon/tùy chọn; quét plugin ngoài mỗi 120 giây khi bật; thư viện chia lát nhẹ và giãn thumbnail; dừng làm mới tài khoản sau 5 phút không dùng hoặc đăng xuất. Giữ bố cục, cache thư viện, DLL và chức năng. Cập nhật lõi cần mở lại SketchUp một lần; đã kiểm tra CRC và hợp đồng gói, chưa kiểm thử SketchUp thật."
+      "filename": "81ART_Tools_v1.8.36.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tools_v1.8.36.rbz",
+      "sha256": "907cb9adcf8929daf5bab5fe59c6937eef7848a7af4fb365035df8c46b77a295",
+      "size": 522912,
+      "notes": "Sửa lỗi Windows Permission denied khi File.rename ghi đè preferences.json: lưu bản phục hồi tên riêng nếu bị khóa, đọc bản mới nhất khi mở lại; giữ file gốc và cấu hình hiện có, không đổi thư viện hoặc DLL. Giữ tối ưu nền 1.8.35. Cập nhật lõi cần mở lại SketchUp một lần. Đã kiểm tra CRC và hợp đồng gói; chưa thử trên SketchUp Windows thật."
     },
     {
       "id": "styles",
