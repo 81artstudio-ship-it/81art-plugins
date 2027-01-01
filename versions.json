@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "0.1.5",
+      "version": "2.0.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v0.1.5.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v0.1.5.rbz",
-      "sha256": "bafc005215102a0c20199788a04db6408bc8a13652e4859887ffc78deb7b7f3e",
-      "size": 21729,
+      "filename": "81ART_AI_Assistant_v2.0.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.0.rbz",
+      "sha256": "f33326652d87616672056e3deefc9484b42e4002736da6134fe90025f2fbd5c9",
+      "size": 29261,
       "min_core": "1.8.36",
-      "notes": "Bỏ hẳn ô checkbox cho phép gửi dữ liệu. Chỉ gửi câu hỏi và thông tin vùng chọn khi người dùng chủ động bấm Gửi tới Codex; không tự gửi khi click chọn hoặc gõ. Hiển thị dòng thông tin ngắn, không gửi SKP/ảnh. Giữ chức năng dựng phụ và profile nạp nóng v1. Đã thử mô phỏng giao diện và đối chiếu gói, chưa chạy SketchUp Windows."
+      "notes": "AI Agent v2.0 thử nghiệm: đọc cây Group/Component giới hạn và tọa độ/trục cục bộ; lập tối đa 32 bước dựng hình chung (nhóm, box, đùn đa giác, trụ, move/rotate/scale/copy/rename), thêm chi tiết vào cụm và chỉnh instance con nhận diện duy nhất. Kiểm tra tham số, make_unique, kiểm tra khối kín, xác nhận trước khi chạy, 1 Undo; phương án tạo cụm mới có khung bao chọn điểm đặt. Không chạy Ruby tùy ý, không xóa hoặc Boolean trên model gốc; chưa hỗ trợ chỉnh mặt/cạnh trực tiếp và CNC. Giữ tính năng v0.1.5, profile nạp nóng v1 và gói cũ trên GitHub. Kiểm tra mô phỏng UI, ví dụ hình học 7 bước, CRC và hợp đồng tĩnh; chưa chạy thực tế SketchUp/Windows hoặc kiểm tra Ruby runtime."
     }
   ]
 }
