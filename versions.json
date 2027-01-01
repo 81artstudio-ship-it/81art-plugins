@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.5.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.3.rbz",
-      "sha256": "6e77fdff06caaa4145afc0a0dfbc8a252f0632b2075c995fe836084d5d185554",
-      "size": 31359,
-      "notes": "Thêm Đồng nhất vật liệu vùng chọn: chọn nhóm/tấm/mặt ở cấp gốc, đọc mã vật liệu và chọn mã chuẩn; gán nhóm lồng và hai mặt, tách định nghĩa dùng chung khi cần, bỏ qua cụm khóa/ẩn và nhãn ABF, Undo một lần, không xóa vật liệu gốc. Giữ Tìm tấm lỗi, gộp mã toàn model, ABF và Explode.",
+      "filename": "81ART_Panel_Finder_v1.5.4.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.4.rbz",
+      "sha256": "88c209747398e80c80f0f33c109c15326f2136652d898dbe1dc3189e3291ec0f",
+      "size": 35243,
+      "notes": "Thêm Bóc bản lề cánh tủ: nhấp từng cánh hoặc đọc nhiều Group/Component đang chọn; đọc kích thước, đếm theo từng instance, nhấp lại bỏ cánh. Ước khối lượng theo mật độ ván và phụ kiện; dự toán 2–5 bản lề theo chiều cao/tải tham khảo Onsys/Intermat, chỉnh ngưỡng và số lượng riêng; cánh rộng/vượt bảng phải chốt tay. Không khoan, không sửa model; giữ các công cụ Nesting cũ. Chưa kiểm thử SketchUp thật.",
       "min_core": "1.8.7"
     },
     {
