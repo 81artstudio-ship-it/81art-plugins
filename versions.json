@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Tìm tấm lỗi Nesting",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.5.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.0.rbz",
-      "sha256": "649758962fdeefe0fad043fe60e78bc04a1610f23cb07017e24be1d9bd502d27",
-      "size": 27878,
-      "notes": "Thêm Explode để Nesting: tháo các lớp Group/Component thuần chứa nhóm con trong vùng chọn cấp gốc, giữ nguyên chi tiết có hình học, nhãn và ID ABF; bỏ qua nhóm hỗn hợp/khóa/ẩn, kiểm tra biến đổi và vật liệu, Undo một bước. Giữ chức năng sửa ID và gom vật liệu cũ. Hot reload từ 1.4.0; cần kiểm thử trên SketchUp thực tế.",
+      "filename": "81ART_Panel_Finder_v1.5.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.1.rbz",
+      "sha256": "3d0c30193e2748d8ad27082828499c2be1e5230f1da7604eeebf101f35019fdf",
+      "size": 28245,
+      "notes": "Sửa lỗi Explode hoàn tác do danh sách trả về khác dự kiến. Đưa chi tiết lá lên cấp gốc bằng definition và transform tích lũy; kiểm tra loại, tên, vật liệu, Tag, thuộc tính ABF trước khi xóa cụm bao. Giữ hình học, nhãn trong definition; ID đối tượng SketchUp có thể đổi. Undo một bước. Hỗ trợ hot reload; chưa kiểm thử SketchUp thật.",
       "min_core": "1.8.7"
     },
     {
