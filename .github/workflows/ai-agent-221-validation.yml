@@ -1,0 +1,30 @@
+name: AI Agent automatic execution validation
+on:
+  push:
+    branches: [ai-agent-221-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir ai
+          unzip -q 81ART_AI_Assistant_v2.2.1.rbz -d ai
+          find ai -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/ai_agent_221.rb ai/art81_ai_assistant/main.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile,re
+          p=next(x for x in json.loads(pathlib.Path('versions.json').read_text())['plugins'] if x['id']=='ai_assistant')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_ai_assistant/art81_contract.json'))
+              assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+          html=pathlib.Path('ai/art81_ai_assistant/index.html').read_text()
+          assert 'Thao tác cần duyệt' not in html and 'id="apply"' not in html
+          pathlib.Path('check.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',html,re.S)))
+          PY
+          node --check check.js
