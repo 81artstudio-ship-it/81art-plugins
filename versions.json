@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.15.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.15.rbz",
-      "sha256": "f4c18714fdd85e0d4037af1e7277b810346a29ca4a10cfa811ab5c19528f6303",
-      "size": 14756,
+      "filename": "81ART_Drawer_Box_v1.0.16.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.16.rbz",
+      "sha256": "d0de56c29df533cc45e36eff32797bf99ea5c199b462d5b4ce93371f7412f2e2",
+      "size": 15495,
       "min_core": "1.8.2",
-      "notes": "Sửa lỗi hoàn tác Căn trục tấm: kiểm tra tọa độ đỉnh mới thay vì tham chiếu Vertex cũ, dung sai 0,05 mm; kiểm tra số cạnh/mặt, liên kết và vật liệu; cập nhật bounds ngay trong operation. Nếu cách đổi toàn bộ mặt/cạnh không đạt, hoàn tác rồi thử đổi cạnh một lần; nếu vẫn lỗi báo chi tiết và giữ tấm nguyên. Giữ chức năng thùng tủ và cập nhật nóng. Mô phỏng 144 trường hợp đỉnh đổi thứ tự, kiểm tra từ chối sai lệch 0,1 mm; chưa kiểm thử SketchUp/UV trực tiếp."
+      "notes": "Thêm API AI dựng hộp ngăn kéo, 4 thành hoặc thùng tủ đơn giản từ khối chọn hoặc kích thước mới, dùng thuật toán gốc 17/9 mm. Một Undo, giữ thao tác thủ công."
     },
     {
       "id": "wc_glass",
@@ -317,13 +317,13 @@
     {
       "id": "panel_finder",
       "name": "81ART Gia công",
-      "version": "1.5.6",
+      "version": "1.5.7",
       "loader": "art81_panel_finder.rb",
-      "filename": "81ART_Panel_Finder_v1.5.6.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.6.rbz",
-      "sha256": "edb381e303d6266e905611a7b597c9ae576a3211ba4d2e9e225ab3858225dae0",
-      "size": 41807,
-      "notes": "Bóc ray theo một tấm ván lắp ray (Group/Component), mặc định 1 bộ/cặp mỗi tấm; chiều dài gợi ý theo kích thước ngang của tấm hông, đổi trục/chỉnh tay; chỉnh số bộ nếu nhiều ngăn dùng chung tấm. Giữ bảng tổng hợp, bản lề và các chức năng cũ. Chưa kiểm thử SketchUp thật.",
+      "filename": "81ART_Panel_Finder_v1.5.7.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Panel_Finder_v1.5.7.rbz",
+      "sha256": "4411fbd7a7b918c0b3ae23a5f7a223985a331d2a71a5eb684afb11b122cc43c7",
+      "size": 43250,
+      "notes": "Thêm API AI đọc vùng chọn bóc bản lề/ray; tính theo quy tắc mặc định, báo riêng chưa chốt; không sửa hình học. Giữ toàn bộ giao diện và chức năng cũ.",
       "min_core": "1.8.7"
     },
     {
@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.1.0.rbz",
-      "sha256": "debd4fc8e10c30a65593a98c92fa64b2dcbc1d26b9c57575b2b916849314f5e4",
-      "size": 50327,
+      "filename": "81ART_AI_Assistant_v2.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.2.0.rbz",
+      "sha256": "fecd03737e6f18728caae28e989d85720b6f7884ffa881a0fabfcb7d405501d3",
+      "size": 51922,
       "min_core": "1.8.36",
-      "notes": "AI Agent tự động gọi plugin Gạch 1.5.13+ với Face đang chọn, thông số được kiểm tra, gửi lệnh là chạy không duyệt lần hai; kiểm tra vùng chọn và hình học trước khi chạy; giao diện báo kết quả thực. Các lệnh cũ vẫn duyệt. Chưa kiểm thử SketchUp/Codex thật."
+      "notes": "AI Agent: thêm tự động dựng hộp/thùng tủ bằng Drawer 1.0.16+, bóc bản lề/ray theo tấm chọn bằng Gia công 1.5.7+, trả dự toán trong chat, giữ tự động Gạch. Các chức năng chưa tích hợp vẫn duyệt. Chưa chạy SketchUp/Codex thật."
     }
   ]
 }
