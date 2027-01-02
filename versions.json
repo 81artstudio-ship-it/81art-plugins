@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.3.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.3.0.rbz",
-      "sha256": "f9999656458dd7f82e92c749ce2ad7b0d7992e918c51d32d3f7ad99665464d6a",
-      "size": 53898,
+      "filename": "81ART_AI_Assistant_v2.3.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.3.1.rbz",
+      "sha256": "5c5e26716226283fc60f6e1bfd4b482bd88be3d18cccb369509801fda39dd19d",
+      "size": 55021,
       "min_core": "1.8.36",
-      "notes": "AI Agent gọi Kết cấu tủ 1.1.0+ dựng nội thất hoàn chỉnh theo cấu hình nhiều khoang/hộc/đợt/cánh; dùng khối hộp chọn hoặc kích thước, tự thực hiện, trả kích thước tấm và ray. Giữ lệnh tự động cũ. Chưa nghiệm thu SketchUp/Codex thật."
+      "notes": "Khóa PIN cục bộ khi mở AI Agent; khóa lại khi đóng, 5 lần sai tạm khóa 30 giây; kiểm tra callback Ruby. Giữ các chức năng hiện có. PIN không thay thế xác thực tài khoản; chưa nghiệm thu SketchUp thật."
     }
   ]
 }
