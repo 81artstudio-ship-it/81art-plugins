@@ -173,14 +173,14 @@
     {
       "id": "tile",
       "name": "81ART Gạch sàn / tường",
-      "version": "1.5.12",
+      "version": "1.5.13",
       "loader": "art81_tile.rb",
-      "filename": "81ART_Tile_v1.5.12.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.12.rbz",
-      "sha256": "6e7892ecf8e99ef30a407bd8a88630fc10786fa4565339d2f0ff5f0fad5892b0",
-      "size": 157472,
+      "filename": "81ART_Tile_v1.5.13.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Tile_v1.5.13.rbz",
+      "sha256": "ac72f696674ab8d3ad88072e987bdf953ab2d06175be9694b6217746033ed0a2",
+      "size": 53978,
       "min_core": "1.8.7",
-      "notes": "Xoay khi đặt bao thư, tấm thăm, quạt hút và đèn: trái/phải 90°, lên/xuống 15°; Tab đổi góc bắt. Sửa dựng mesh viên cắt, đồng bộ cạnh chung, thử lại ở tỷ lệ lớn hơn và kiểm tra khối kín; giữ hoàn tác an toàn."
+      "notes": "Thêm dịch vụ Runtime tile.create.agent.v1: tự đọc 1–24 Face, kiểm tra tham số, gọi thuật toán tạo gạch gốc, Undo gốc. Giữ giao diện và chức năng thủ công. Chưa kiểm thử SketchUp thật."
     },
     {
       "id": "unfillet",
@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.0.4",
+      "version": "2.1.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.0.4.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.0.4.rbz",
-      "sha256": "03b0693f4e9abe74331088f3ac2eafe198ac9914d7adb4051be936759262f2fe",
-      "size": 48539,
+      "filename": "81ART_AI_Assistant_v2.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.1.0.rbz",
+      "sha256": "debd4fc8e10c30a65593a98c92fa64b2dcbc1d26b9c57575b2b916849314f5e4",
+      "size": 50327,
       "min_core": "1.8.36",
-      "notes": "Chế độ build_layout riêng cho mặt bằng trực giao. Ruby sinh tường/ô cửa, lanh tô, bậu từ tọa độ; kiểm tra khung, tường chồng, ô cửa bị chắn, thiết bị lấn tường và kích thước nhóm sau dựng. Sơ đồ mặt bằng và nguồn kích thước để duyệt; thiết bị mô phỏng theo hướng. Một lượt tự sửa phương án nếu kiểm tra lỗi. Giữ Agent chung, Ctrl+V, PDF/DXF, nạp nóng, Undo. Đã kiểm tra JS, tính toán độc lập và CRC; chưa chạy Ruby/SketchUp Windows."
+      "notes": "AI Agent tự động gọi plugin Gạch 1.5.13+ với Face đang chọn, thông số được kiểm tra, gửi lệnh là chạy không duyệt lần hai; kiểm tra vùng chọn và hình học trước khi chạy; giao diện báo kết quả thực. Các lệnh cũ vẫn duyệt. Chưa kiểm thử SketchUp/Codex thật."
     }
   ]
 }
