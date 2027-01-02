@@ -1,0 +1,32 @@
+name: AI Agent template library validation
+on:
+  push:
+    branches: [ai-learn-240-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir ai
+          unzip -q 81ART_AI_Assistant_v2.4.0.rbz -d ai
+          find ai -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/ai_learn_240.rb ai/art81_ai_assistant/library.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile,re
+          manifest=json.loads(pathlib.Path('versions.json').read_text())
+          p=next(x for x in manifest['plugins'] if x['id']=='ai_assistant')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_ai_assistant/art81_contract.json'))
+              assert c['version']==p['version'] and 'art81_ai_assistant/library.rb' in z.namelist()
+              s=z.read('art81_ai_assistant/main.rb').decode()
+              assert 'PIN_DIGEST=' in s and "when 'template_learn'" in s and "when 'template_use'" in s
+          html=pathlib.Path('ai/art81_ai_assistant/index.html').read_text()
+          pathlib.Path('check.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',html,re.S)))
+          PY
+          node --check check.js

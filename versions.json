@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.3.1",
+      "version": "2.4.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.3.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.3.1.rbz",
-      "sha256": "5c5e26716226283fc60f6e1bfd4b482bd88be3d18cccb369509801fda39dd19d",
-      "size": 55021,
+      "filename": "81ART_AI_Assistant_v2.4.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.4.0.rbz",
+      "sha256": "4f5c93c369077ca64744796f878e9d9cc0458b5682e68d18254235f2c2cea1ed",
+      "size": 61526,
       "min_core": "1.8.36",
-      "notes": "Khóa PIN cục bộ khi mở AI Agent; khóa lại khi đóng, 5 lần sai tạm khóa 30 giây; kiểm tra callback Ruby. Giữ các chức năng hiện có. PIN không thay thế xác thực tài khoản; chưa nghiệm thu SketchUp thật."
+      "notes": "Thư viện AI học mẫu từ Group/Component người dùng duyệt, lưu SKP và siêu dữ liệu cục bộ, tìm kiếm/chèn trực tiếp hoặc qua AI. Giữ mẫu gốc; đổi kích thước thử nghiệm cho cụm ván hộp đơn giản, giữ độ dày/khe nhỏ. Giữ PIN và chức năng cũ. Chưa nghiệm thu SketchUp thật."
     }
   ]
 }
