@@ -1,0 +1,54 @@
+name: 81ART Drawer default template validation
+on:
+  push:
+    branches: [drawer-default-111-validation]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir drawer cabinet core
+          unzip -q 81ART_Drawer_Box_v1.1.1.rbz -d drawer
+          unzip -q 81ART_Cabinet_v1.3.0.rbz -d cabinet
+          unzip -q 81ART_Tools_v1.8.36.rbz -d core
+          find drawer -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/drawer_default_111.rb drawer/art81_drawer/main.rb cabinet/art81_cabinet/templates.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          m=json.loads(pathlib.Path('versions.json').read_text())
+          p=next(x for x in m['plugins'] if x['id']=='drawer')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_drawer/art81_contract.json'))
+              assert c['version']==p['version']
+              assert set(c['entry_files'])=={n for n in z.namelist() if n.endswith('.rb') and n!=p['loader']}
+              assert set(z.namelist())=={'art81_drawer.rb','art81_drawer/main.rb','art81_drawer/art81_contract.json','art81_drawer/standards/lower_kitchen.skp'}
+              assert hashlib.sha256(z.read('art81_drawer/standards/lower_kitchen.skp')).hexdigest()=='5213c958b87ff58889978d01b69c042d56ea2a09caeb24aa5f5e18876b5d266b'
+          PY
+          ruby - <<'RUBY'
+          module ART81
+            module Tools; extend self; end
+            module Runtime
+              def self.require_core!(*); true; end
+              def self.version_at_least?(*); true; end
+              def self.reload_descriptor(*); true; end
+            end
+          end
+          module Sketchup
+            def self.find_support_file(*); File.expand_path('core'); end
+          end
+          source=File.read('core/art81_tools/updater.rb')
+          a=source.index('    def archive_entries(path)')
+          b=source.index('    def update_busy?',a)
+          ART81::Tools.module_eval(source[a...b])
+          require File.expand_path('core/art81_tools/archive_safety.rb')
+          payload=ART81::Tools.archive_payload('81ART_Drawer_Box_v1.1.1.rbz')
+          c=ART81::Tools.check_package_contract(payload,'art81_drawer.rb')
+          raise 'wrong contract' unless c['version']=='1.1.1'
+          puts 'PASS production updater archive parser and contract'
+          RUBY

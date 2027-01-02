@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.1.0.rbz",
-      "sha256": "a2412a254c30bf1298683ba3b9c240b962a22c43a84a4fc29958964f4d10d4e0",
-      "size": 17555,
+      "filename": "81ART_Drawer_Box_v1.1.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.1.1.rbz",
+      "sha256": "6bf5fc66f74f8c82ca63537c0be6b7681c28f4d7c9d515781d077506ea507345",
+      "size": 2290812,
       "min_core": "1.8.2",
-      "notes": "Thêm lệnh Tạo thùng bếp dưới 17 mm và Nạp / đổi mẫu SKP trong menu Tạo hộp / thùng tủ. Chọn file mẫu riêng một lần, chọn khối và mặt trước; giữ chiều dày, khe, tiết diện đà và phân nhóm, hoàn tác khi không đổi được hình học. Cần Kết cấu tủ 1.3.0+, mở lại SketchUp. Chưa nghiệm thu mẫu thực tế trong SketchUp."
+      "notes": "Tích hợp sẵn mẫu SKP thùng bếp dưới 81ART: chọn khối và mặt trước, không mở hộp chọn file. Giữ đổi mẫu riêng và thêm khôi phục mẫu mặc định; giữ các lệnh cũ và cơ chế hoàn tác. Cần Kết cấu tủ 1.3.0+, mở lại SketchUp; chưa nghiệm thu hình học mẫu trên SketchUp thật."
     },
     {
       "id": "wc_glass",
