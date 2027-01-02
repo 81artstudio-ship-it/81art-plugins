@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.0.16",
+      "version": "1.1.0",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.0.16.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.0.16.rbz",
-      "sha256": "d0de56c29df533cc45e36eff32797bf99ea5c199b462d5b4ce93371f7412f2e2",
-      "size": 15495,
+      "filename": "81ART_Drawer_Box_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.1.0.rbz",
+      "sha256": "a2412a254c30bf1298683ba3b9c240b962a22c43a84a4fc29958964f4d10d4e0",
+      "size": 17555,
       "min_core": "1.8.2",
-      "notes": "Thêm API AI dựng hộp ngăn kéo, 4 thành hoặc thùng tủ đơn giản từ khối chọn hoặc kích thước mới, dùng thuật toán gốc 17/9 mm. Một Undo, giữ thao tác thủ công."
+      "notes": "Thêm lệnh Tạo thùng bếp dưới 17 mm và Nạp / đổi mẫu SKP trong menu Tạo hộp / thùng tủ. Chọn file mẫu riêng một lần, chọn khối và mặt trước; giữ chiều dày, khe, tiết diện đà và phân nhóm, hoàn tác khi không đổi được hình học. Cần Kết cấu tủ 1.3.0+, mở lại SketchUp. Chưa nghiệm thu mẫu thực tế trong SketchUp."
     },
     {
       "id": "wc_glass",

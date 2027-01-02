@@ -1,0 +1,30 @@
+name: 81ART Drawer lower cabinet validation
+on:
+  push:
+    branches: [drawer-lower-110-validation]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir drawer cabinet
+          unzip -q 81ART_Drawer_Box_v1.1.0.rbz -d drawer
+          unzip -q 81ART_Cabinet_v1.3.0.rbz -d cabinet
+          find drawer -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/drawer_lower_110.rb drawer/art81_drawer/main.rb cabinet/art81_cabinet/templates.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          m=json.loads(pathlib.Path('versions.json').read_text())
+          p=next(x for x in m['plugins'] if x['id']=='drawer')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read('art81_drawer/art81_contract.json'))
+              assert c['version']==p['version']
+              assert set(c['entry_files'])=={n for n in z.namelist() if n.endswith('.rb') and n!=p['loader']}
+              assert set(z.namelist())=={'art81_drawer.rb','art81_drawer/main.rb','art81_drawer/art81_contract.json'}
+          PY
