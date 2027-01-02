@@ -1,0 +1,59 @@
+name: 81ART shared cabinet library
+on:
+  push:
+    branches: [shared-library-140-validation]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir cabinet drawer ai core
+          unzip -q 81ART_Cabinet_v1.4.0.rbz -d cabinet
+          unzip -q 81ART_Drawer_Box_v1.2.0.rbz -d drawer
+          unzip -q 81ART_AI_Assistant_v2.6.0.rbz -d ai
+          unzip -q 81ART_Tools_v1.8.36.rbz -d core
+          find cabinet drawer ai -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/shared_library_140.rb cabinet drawer/art81_drawer/main.rb ai/art81_ai_assistant/main.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          m=json.loads(pathlib.Path('versions.json').read_text())
+          for p in [x for x in m['plugins'] if x['id'] in ['cabinet','drawer','ai_assistant']]:
+              f=pathlib.Path(p['filename'])
+              assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+              with zipfile.ZipFile(f) as z:
+                  assert z.testzip() is None
+                  c=json.loads(z.read(p['loader'].replace('.rb','/art81_contract.json')))
+                  assert c['version']==p['version']
+                  assert set(c['entry_files'])=={n for n in z.namelist() if n.endswith('.rb') and n!=p['loader']}
+          for folder,fn in [('cabinet','art81_cabinet'),('ai','art81_ai_assistant')]:
+              s=pathlib.Path(folder,fn,'index.html').read_text()
+              pathlib.Path(folder+'.js').write_text(s.split('<script>')[-1].split('</script>')[0])
+          PY
+          node --check cabinet.js
+          node --check ai.js
+          echo 'module Sketchup; def self.version; "26"; end; def self.find_support_file(*); File.expand_path("core"); end; end' > sketchup.rb
+          ruby -I. - <<'RUBY'
+          require File.expand_path('core/art81_tools/runtime.rb')
+          module ART81
+            module Tools; extend self; end
+          end
+          src=File.read('core/art81_tools/updater.rb')
+          a=src.index('    def archive_entries(path)');b=src.index('    def update_busy?',a)
+          ART81::Tools.module_eval(src[a...b])
+          require File.expand_path('core/art81_tools/archive_safety.rb')
+          files={'81ART_Cabinet_v1.4.0.rbz'=>'art81_cabinet.rb','81ART_Drawer_Box_v1.2.0.rbz'=>'art81_drawer.rb','81ART_AI_Assistant_v2.6.0.rbz'=>'art81_ai_assistant.rb'}
+          files.each { |path,loader| c=ART81::Tools.check_package_contract(ART81::Tools.archive_payload(path),loader); puts "PASS #{c['id']}" }
+          r=ART81::Runtime
+          r.register_service('test.fit') { r.with_task('art81.cabinet') { raise 'wrong owner' unless r.active_owner=='cabinet'; :ok } }
+          raise 'service wrong result' unless r.call_service('test.fit')==:ok && !r.active_owner
+          begin
+            r.with_task('art81.drawer') { r.call_service('test.fit') }
+            raise 'cross-owner write accepted'
+          rescue ART81::Runtime::Unavailable
+          end
+          raise 'lock leaked' if r.active_owner
+          puts 'PASS ownership lease rules'
+          RUBY

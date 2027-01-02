@@ -149,13 +149,13 @@
     {
       "id": "cabinet",
       "name": "81ART Kết cấu tủ",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "loader": "art81_cabinet.rb",
-      "filename": "81ART_Cabinet_v1.3.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.3.0.rbz",
-      "sha256": "2e41639be5f179bba9fd20854609ead1f7c8589352cb4bb5c509af683c8ad7f0",
-      "size": 41989,
-      "notes": "Chia 2–8 hộc từ mẫu một hộc kéo nhận diện rõ: giữ một thùng ngoài, nhân riêng hộc/mặt, thêm vách và khe, dự toán cặp ray. Kiểm tra hình học, chồng lấn, hoàn tác khi lỗi; không tự suy đoán mẫu mơ hồ. Giữ thư viện, mẫu gốc và chức năng cũ. Mở lại SketchUp; chưa nghiệm thu SKP thật.",
+      "filename": "81ART_Cabinet_v1.4.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.4.0.rbz",
+      "sha256": "862516b84e53e2492e03055112a981d1735326459db0316da26095b2262ae60c",
+      "size": 2319921,
+      "notes": "Thư viện kết cấu chung: học/nhập SKP, tìm, sửa thông tin, mặc định, xuất/nhập thư viện, xóa phục hồi; áp dụng tại khối, dùng chung thuật toán đổi kích thước; giữ dữ liệu cũ. Mẫu bếp dưới tích hợp. Chưa nghiệm thu SketchUp thật.",
       "min_core": "1.6.0"
     },
     {
@@ -293,14 +293,14 @@
     {
       "id": "drawer",
       "name": "81ART Tạo hộp ngăn kéo",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "loader": "art81_drawer.rb",
-      "filename": "81ART_Drawer_Box_v1.1.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.1.1.rbz",
-      "sha256": "6bf5fc66f74f8c82ca63537c0be6b7681c28f4d7c9d515781d077506ea507345",
-      "size": 2290812,
+      "filename": "81ART_Drawer_Box_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Drawer_Box_v1.2.0.rbz",
+      "sha256": "10d6e01182df27c2da05397064e08feb45105dbadb0d39bbfaa0fa8bf76deb95",
+      "size": 16040,
       "min_core": "1.8.2",
-      "notes": "Tích hợp sẵn mẫu SKP thùng bếp dưới 81ART: chọn khối và mặt trước, không mở hộp chọn file. Giữ đổi mẫu riêng và thêm khôi phục mẫu mặc định; giữ các lệnh cũ và cơ chế hoàn tác. Cần Kết cấu tủ 1.3.0+, mở lại SketchUp; chưa nghiệm thu hình học mẫu trên SketchUp thật."
+      "notes": "Bỏ thư viện mẫu riêng; dùng API Kết cấu tủ 1.4.0. Chọn mẫu thư viện, khối và mặt trước; mở quản lý chung. Giữ các lệnh hộp/thùng cơ bản, Pegboard, chỉnh trục. Cần mở lại SketchUp."
     },
     {
       "id": "wc_glass",
@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.5.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.5.0.rbz",
-      "sha256": "292f2758f7dea219d03a6cd4b754a941b6aa439be81250fdb572d01d1c1c2e98",
-      "size": 59536,
+      "filename": "81ART_AI_Assistant_v2.6.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.6.0.rbz",
+      "sha256": "60d1c772d21788662aa039877c02ee124cf81e2b5ca0d0ba7502038379e5cc33",
+      "size": 58438,
       "min_core": "1.8.36",
-      "notes": "Thêm lệnh chia 1–8 hộc ngang/đứng từ mẫu một hộc, nhận diện lệnh đơn giản trực tiếp và truyền tham số tới Kết cấu tủ 1.3.0. Giữ PIN, thư viện và các lệnh cũ. Cập nhật cả hai và mở lại SketchUp."
+      "notes": "Dùng dịch vụ thư viện Kết cấu tủ 1.4.0 thay vì đọc folder và gọi module nội bộ; giữ AI, PIN, mẫu học, chia hộc và công cụ cũ. Cần mở lại SketchUp; chưa nghiệm thu native."
     }
   ]
 }
