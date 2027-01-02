@@ -1,0 +1,31 @@
+name: AI Agent PIN validation
+on:
+  push:
+    branches: [ai-pin-231-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir ai
+          unzip -q 81ART_AI_Assistant_v2.3.1.rbz -d ai
+          find ai -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/ai_pin_231.rb ai/art81_ai_assistant/main.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile,re
+          manifest=json.loads(pathlib.Path('versions.json').read_text())
+          p=next(x for x in manifest['plugins'] if x['id']=='ai_assistant')
+          f=pathlib.Path(p['filename'])
+          assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+          with zipfile.ZipFile(f) as z:
+              assert z.testzip() is None
+              c=json.loads(z.read(next(x for x in z.namelist() if x.endswith('/art81_contract.json'))))
+              assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+          html=pathlib.Path('ai/art81_ai_assistant/index.html').read_text()
+          assert 'id="app" class="hidden"' in html and 'type="password"' in html
+          pathlib.Path('check.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',html,re.S)))
+          PY
+          node --check check.js
