@@ -1,0 +1,34 @@
+name: 81ART AI Agent tile integration validation
+on:
+  push:
+    branches: [ai-agent-210-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify RBZ, Ruby, JS and typed automation contract
+        run: |
+          mkdir -p ai tile
+          unzip -q 81ART_AI_Assistant_v2.1.0.rbz -d ai
+          unzip -q 81ART_Tile_v1.5.13.rbz -d tile
+          find ai tile -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/ai_agent_210.rb ai/art81_ai_assistant/main.rb tile/art81_tile/main.rb tile/art81_tile/settings.rb
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile,re
+          manifest=json.loads(pathlib.Path('versions.json').read_text())
+          for key in ['ai_assistant','tile']:
+              p=next(x for x in manifest['plugins'] if x['id']==key)
+              f=pathlib.Path(p['filename'])
+              assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+              with zipfile.ZipFile(f) as z:
+                  assert z.testzip() is None
+                  c=json.loads(z.read(next(x for x in z.namelist() if x.endswith('/art81_contract.json'))))
+                  assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+          html=pathlib.Path('ai/art81_ai_assistant/index.html').read_text()
+          pathlib.Path('ai-check.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',html,re.S)))
+          PY
+          node --check ai-check.js
+          node --check tile/art81_tile/app.js
