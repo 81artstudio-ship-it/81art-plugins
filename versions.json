@@ -149,13 +149,13 @@
     {
       "id": "cabinet",
       "name": "81ART Kết cấu tủ",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "loader": "art81_cabinet.rb",
-      "filename": "81ART_Cabinet_v1.0.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.0.1.rbz",
-      "sha256": "cf292a5b02d240cded6b383113da49026f04498b2e64ab9260fbb924eedd0919",
-      "size": 22331,
-      "notes": "Bản đồng bộ chuẩn lõi 1.6.0: điểm vào và thao tác sửa model có kiểm tra tác vụ/bảo trì/khởi động lại; khai báo gói và danh sách mã bắt buộc. Giữ thuật toán/chức năng hiện có. Cài Tools 1.6.0 trước.",
+      "filename": "81ART_Cabinet_v1.1.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.1.0.rbz",
+      "sha256": "6cb0be21c199a711cafb50419e5887db98638fb1bc2fd5d91d9c8ee01a30ab64",
+      "size": 27844,
+      "notes": "Thêm dịch vụ Runtime cabinet.furniture.agent.v1: dựng tủ chữ nhật theo nhiều khoang, hộc dưới, đợt/cánh trên, ván 17/hậu-đáy 9 mặc định; component độc lập, trục dày Z và vân đề xuất X, bảng tấm/ray, kiểm tra chồng tấm. Khe ray thiếu thông số là bản nháp; chưa khoan/rãnh/chỉ cạnh/ABF. Giữ giao diện cũ; cần khởi động lại.",
       "min_core": "1.6.0"
     },
     {
@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.2.1",
+      "version": "2.3.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.2.1.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.2.1.rbz",
-      "sha256": "f4e25b41e9575f8e4025abbbf4e0a1c3541490e81cf632d4befe7671b8270439",
-      "size": 52257,
+      "filename": "81ART_AI_Assistant_v2.3.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.3.0.rbz",
+      "sha256": "f9999656458dd7f82e92c749ce2ad7b0d7992e918c51d32d3f7ad99665464d6a",
+      "size": 53898,
       "min_core": "1.8.36",
-      "notes": "Bỏ bước duyệt thao tác cho mọi lệnh hợp lệ đã gửi; tự tạo/sửa model, hiển thị kết quả và ghi chú sau commit. Giữ kiểm tra vùng chọn, khóa Runtime, Undo, tự hoàn tác khi lỗi; câu hỏi chỉ trả lời. Ưu tiên native hộc thoại/hộc kéo từ khối chọn. Công cụ chưa tích hợp chỉ mở giao diện. Chưa kiểm thử SketchUp/Codex thật."
+      "notes": "AI Agent gọi Kết cấu tủ 1.1.0+ dựng nội thất hoàn chỉnh theo cấu hình nhiều khoang/hộc/đợt/cánh; dùng khối hộp chọn hoặc kích thước, tự thực hiện, trả kích thước tấm và ray. Giữ lệnh tự động cũ. Chưa nghiệm thu SketchUp/Codex thật."
     }
   ]
 }

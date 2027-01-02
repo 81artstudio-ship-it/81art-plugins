@@ -1,0 +1,32 @@
+name: AI Agent furniture assembly validation
+on:
+  push:
+    branches: [ai-furniture-230-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir ai cabinet
+          unzip -q 81ART_AI_Assistant_v2.3.0.rbz -d ai
+          unzip -q 81ART_Cabinet_v1.1.0.rbz -d cabinet
+          find ai cabinet -name '*.rb' -print0 | xargs -0 -n1 ruby -c
+          ruby tests/ai_furniture_230.rb "$(pwd)/cabinet/art81_cabinet/planner.rb" "$(pwd)/cabinet/art81_cabinet/furniture.rb"
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile,re
+          manifest=json.loads(pathlib.Path('versions.json').read_text())
+          for id in ['ai_assistant','cabinet']:
+              p=next(x for x in manifest['plugins'] if x['id']==id)
+              f=pathlib.Path(p['filename'])
+              assert f.stat().st_size==p['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256']
+              with zipfile.ZipFile(f) as z:
+                  assert z.testzip() is None
+                  c=json.loads(z.read(next(x for x in z.namelist() if x.endswith('/art81_contract.json'))))
+                  assert c['version']==p['version'] and set(c['entry_files']).issubset(z.namelist())
+          html=pathlib.Path('ai/art81_ai_assistant/index.html').read_text()
+          pathlib.Path('check.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',html,re.S)))
+          PY
+          node --check check.js
