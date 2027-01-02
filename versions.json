@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.2.0.rbz",
-      "sha256": "fecd03737e6f18728caae28e989d85720b6f7884ffa881a0fabfcb7d405501d3",
-      "size": 51922,
+      "filename": "81ART_AI_Assistant_v2.2.1.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.2.1.rbz",
+      "sha256": "f4e25b41e9575f8e4025abbbf4e0a1c3541490e81cf632d4befe7671b8270439",
+      "size": 52257,
       "min_core": "1.8.36",
-      "notes": "AI Agent: thêm tự động dựng hộp/thùng tủ bằng Drawer 1.0.16+, bóc bản lề/ray theo tấm chọn bằng Gia công 1.5.7+, trả dự toán trong chat, giữ tự động Gạch. Các chức năng chưa tích hợp vẫn duyệt. Chưa chạy SketchUp/Codex thật."
+      "notes": "Bỏ bước duyệt thao tác cho mọi lệnh hợp lệ đã gửi; tự tạo/sửa model, hiển thị kết quả và ghi chú sau commit. Giữ kiểm tra vùng chọn, khóa Runtime, Undo, tự hoàn tác khi lỗi; câu hỏi chỉ trả lời. Ưu tiên native hộc thoại/hộc kéo từ khối chọn. Công cụ chưa tích hợp chỉ mở giao diện. Chưa kiểm thử SketchUp/Codex thật."
     }
   ]
 }
