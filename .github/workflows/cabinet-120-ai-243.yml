@@ -1,0 +1,25 @@
+name: Cabinet 1.2.0 and AI 2.4.3 shared library
+on:
+  push:
+    branches: [cabinet-120-ai-243-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir core ai cabinet
+          unzip -q 81ART_Tools_v1.8.36.rbz -d core
+          unzip -q 81ART_AI_Assistant_v2.4.3.rbz -d ai
+          unzip -q 81ART_Cabinet_v1.2.0.rbz -d cabinet
+          ruby tests/cabinet_120_ai_243.rb
+          python - <<'PY'
+          import re,pathlib
+          for folder,loader in [('ai','art81_ai_assistant'),('cabinet','art81_cabinet')]:
+              html=pathlib.Path(folder,loader,'index.html').read_text()
+              pathlib.Path(folder+'-check.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',html,re.S)))
+          PY
+          node --check ai-check.js
+          node --check cabinet-check.js

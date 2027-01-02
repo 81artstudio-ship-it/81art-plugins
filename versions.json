@@ -149,13 +149,13 @@
     {
       "id": "cabinet",
       "name": "81ART Kết cấu tủ",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "loader": "art81_cabinet.rb",
-      "filename": "81ART_Cabinet_v1.1.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.1.0.rbz",
-      "sha256": "6cb0be21c199a711cafb50419e5887db98638fb1bc2fd5d91d9c8ee01a30ab64",
-      "size": 27844,
-      "notes": "Thêm dịch vụ Runtime cabinet.furniture.agent.v1: dựng tủ chữ nhật theo nhiều khoang, hộc dưới, đợt/cánh trên, ván 17/hậu-đáy 9 mặc định; component độc lập, trục dày Z và vân đề xuất X, bảng tấm/ray, kiểm tra chồng tấm. Khe ray thiếu thông số là bản nháp; chưa khoan/rãnh/chỉ cạnh/ABF. Giữ giao diện cũ; cần khởi động lại.",
+      "filename": "81ART_Cabinet_v1.2.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.2.0.rbz",
+      "sha256": "c2bfd26bf6e097c795671cf379cdfc5b3d9de1743a1b4d4535570a7063fb1572",
+      "size": 36073,
+      "notes": "Thư viện mẫu đã học ngay trong Kết cấu tủ, dùng chung AI Agent, học/chọn/dựng không cần Codex. Đọc tấm kín nhiều mặt, cụm lồng, trục vuông góc lật/scale, khóa vùng biên dạng khi đổi kích thước; báo chi tiết lỗi, giữ mẫu gốc. Kiểm thử trình cập nhật và logic, chưa nghiệm thu SKP thật. Mở lại SketchUp.",
       "min_core": "1.6.0"
     },
     {
@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.4.2",
+      "version": "2.4.3",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.4.2.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.4.2.rbz",
-      "sha256": "f61282ca320f1401f810d3ad5c0aaa4222cc533efd507741516ee283df42b1a9",
-      "size": 62036,
+      "filename": "81ART_AI_Assistant_v2.4.3.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.4.3.rbz",
+      "sha256": "b8ad261bf0e78ff48e6bc74af01e9313526ffefd772ab2b0a7feb25c65e8ed57",
+      "size": 59055,
       "min_core": "1.8.36",
-      "notes": "Sửa đọc thư viện trên Windows bằng đường dẫn literal; tra cứu tên mẫu có/không dấu, gọi mẫu trực tiếp cho lệnh đơn giản, đọc lại mẫu cũ khi đổi kích thước. Hỗ trợ cụm ván hộp vuông góc lồng nhau; giữ mẫu gốc, bề dày và khe nhỏ, không xoá khối chọn. Giữ PIN. Kiểm thử bộ cập nhật và logic; chưa thử với SKP thực tế."
+      "notes": "Dùng chung bộ thư viện kết cấu của Cabinet 1.2.0. Giữ PIN và lệnh AI; dữ liệu mẫu cũ giữ nguyên. Cài cả hai gói rồi mở lại SketchUp. Kiểm thử trình cập nhật và logic, chưa nghiệm thu SKP trong SketchUp."
     }
   ]
 }
