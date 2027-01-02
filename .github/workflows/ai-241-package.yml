@@ -1,0 +1,22 @@
+name: AI 2.4.1 production updater regression
+on:
+  push:
+    branches: [ai-241-package-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir core ai
+          unzip -q 81ART_Tools_v1.8.36.rbz -d core
+          unzip -q 81ART_AI_Assistant_v2.4.1.rbz -d ai
+          ruby tests/ai_241_updater.rb
+          python - <<'PY'
+          import re,pathlib
+          html=pathlib.Path('ai/art81_ai_assistant/index.html').read_text()
+          pathlib.Path('check.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',html,re.S)))
+          PY
+          node --check check.js
