@@ -149,13 +149,13 @@
     {
       "id": "cabinet",
       "name": "81ART Kết cấu tủ",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "loader": "art81_cabinet.rb",
-      "filename": "81ART_Cabinet_v1.2.0.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.2.0.rbz",
-      "sha256": "c2bfd26bf6e097c795671cf379cdfc5b3d9de1743a1b4d4535570a7063fb1572",
-      "size": 36073,
-      "notes": "Thư viện mẫu đã học ngay trong Kết cấu tủ, dùng chung AI Agent, học/chọn/dựng không cần Codex. Đọc tấm kín nhiều mặt, cụm lồng, trục vuông góc lật/scale, khóa vùng biên dạng khi đổi kích thước; báo chi tiết lỗi, giữ mẫu gốc. Kiểm thử trình cập nhật và logic, chưa nghiệm thu SKP thật. Mở lại SketchUp.",
+      "filename": "81ART_Cabinet_v1.3.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_Cabinet_v1.3.0.rbz",
+      "sha256": "2e41639be5f179bba9fd20854609ead1f7c8589352cb4bb5c509af683c8ad7f0",
+      "size": 41989,
+      "notes": "Chia 2–8 hộc từ mẫu một hộc kéo nhận diện rõ: giữ một thùng ngoài, nhân riêng hộc/mặt, thêm vách và khe, dự toán cặp ray. Kiểm tra hình học, chồng lấn, hoàn tác khi lỗi; không tự suy đoán mẫu mơ hồ. Giữ thư viện, mẫu gốc và chức năng cũ. Mở lại SketchUp; chưa nghiệm thu SKP thật.",
       "min_core": "1.6.0"
     },
     {
@@ -377,14 +377,14 @@
     {
       "id": "ai_assistant",
       "name": "81ART AI Assistant (Bản thử nghiệm)",
-      "version": "2.4.3",
+      "version": "2.5.0",
       "loader": "art81_ai_assistant.rb",
-      "filename": "81ART_AI_Assistant_v2.4.3.rbz",
-      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.4.3.rbz",
-      "sha256": "b8ad261bf0e78ff48e6bc74af01e9313526ffefd772ab2b0a7feb25c65e8ed57",
-      "size": 59055,
+      "filename": "81ART_AI_Assistant_v2.5.0.rbz",
+      "url": "https://raw.githubusercontent.com/81artstudio-ship-it/81art-plugins/main/81ART_AI_Assistant_v2.5.0.rbz",
+      "sha256": "292f2758f7dea219d03a6cd4b754a941b6aa439be81250fdb572d01d1c1c2e98",
+      "size": 59536,
       "min_core": "1.8.36",
-      "notes": "Dùng chung bộ thư viện kết cấu của Cabinet 1.2.0. Giữ PIN và lệnh AI; dữ liệu mẫu cũ giữ nguyên. Cài cả hai gói rồi mở lại SketchUp. Kiểm thử trình cập nhật và logic, chưa nghiệm thu SKP trong SketchUp."
+      "notes": "Thêm lệnh chia 1–8 hộc ngang/đứng từ mẫu một hộc, nhận diện lệnh đơn giản trực tiếp và truyền tham số tới Kết cấu tủ 1.3.0. Giữ PIN, thư viện và các lệnh cũ. Cập nhật cả hai và mở lại SketchUp."
     }
   ]
 }

@@ -1,0 +1,25 @@
+name: Cabinet 1.3.0 and AI 2.5.0 parametric drawer repeats
+on:
+  push:
+    branches: [cabinet-130-ai-250-validation]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          mkdir core ai cabinet
+          unzip -q 81ART_Tools_v1.8.36.rbz -d core
+          unzip -q 81ART_AI_Assistant_v2.5.0.rbz -d ai
+          unzip -q 81ART_Cabinet_v1.3.0.rbz -d cabinet
+          ruby tests/cabinet_130_ai_250.rb
+          python - <<'PY'
+          import re,pathlib
+          for folder,loader in [('ai','art81_ai_assistant'),('cabinet','art81_cabinet')]:
+              html=pathlib.Path(folder,loader,'index.html').read_text()
+              pathlib.Path(folder+'-check.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',html,re.S)))
+          PY
+          node --check ai-check.js
+          node --check cabinet-check.js
